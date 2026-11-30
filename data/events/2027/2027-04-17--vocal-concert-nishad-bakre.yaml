@@ -1,6 +1,6 @@
 id: 2027-04-17--vocal-concert-nishad-bakre
-status: needs_attention
-was_published: false
+status: published
+was_published: true
 needs_recheck: false
 scraped:
   title: Vocal Concert – Nishad Bakre
@@ -41,7 +41,7 @@ ai:
   model: claude-opus-5-5
   classified_at: '2026-11-30'
 validation:
-  passed: false
+  passed: true
   checks:
     has_info_url: true
     specific_url: true
@@ -49,16 +49,15 @@ validation:
     date_valid: true
     price_known: false
     in_metro: true
-    classified: false
+    classified: true
   link_checks:
   - url: https://chhandayan.org/calendar/2027/4/17/vocal-concert-nishad-bakre
     ok: true
     status_code: 200
-    checked_at: '2026-11-30T16:48:22.523007-05:00'
+    checked_at: '2026-11-30T16:50:23.549272-05:00'
   problems:
   - no price information
-  - not yet classified (no API key run)
-  validated_at: '2026-11-30T16:48:22.522978-05:00'
+  validated_at: '2026-11-30T16:50:23.549248-05:00'
 curated:
   forms: []
   traditions: []

@@ -1,6 +1,6 @@
 id: 2027-02-06--carnatic-vocal-concert-anirudh
-status: needs_attention
-was_published: false
+status: published
+was_published: true
 needs_recheck: false
 scraped:
   title: Carnatic Vocal Concert – Anirudh Rangaswamy
@@ -42,7 +42,7 @@ ai:
   model: claude-opus-5-5
   classified_at: '2026-11-30'
 validation:
-  passed: false
+  passed: true
   checks:
     has_info_url: true
     specific_url: true
@@ -50,16 +50,15 @@ validation:
     date_valid: true
     price_known: false
     in_metro: true
-    classified: false
+    classified: true
   link_checks:
   - url: https://chhandayan.org/calendar/2027/2/6/carnatic-vocal-concert-anirudh-rangaswamy
     ok: true
     status_code: 200
-    checked_at: '2026-11-30T16:48:19.876843-05:00'
+    checked_at: '2026-11-30T16:50:23.183499-05:00'
   problems:
   - no price information
-  - not yet classified (no API key run)
-  validated_at: '2026-11-30T16:48:19.876815-05:00'
+  validated_at: '2026-11-30T16:50:23.183478-05:00'
 curated:
   forms: []
   traditions: []
