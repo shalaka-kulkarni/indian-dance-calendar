@@ -1,0 +1,59 @@
+id: 2027-01-09-state-theatre-back-to-the-eighties
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Back to the Eighties Show with Jessie's Girl
+  start: '2027-01-09T19:30:00-05:00'
+  end: '2027-01-09T21:30:00-05:00'
+  additional_dates: []
+  venue: State Theatre New Jersey
+  address: 15 Livingston Avenue, New Brunswick
+  region: new_jersey
+  price_min: 30.0
+  price_max: 30.0
+  is_free: false
+  price_note: ''
+  info_url: https://www.stnj.org/events/detail/back-to-the-eighties-show-with-jessies-girl-2027
+  ticket_url: https://my.stnj.org/25258/25259
+  description_snippet: 'Throw on your best neon, use extra hairspray on that hair, and head to the Back
+    To The Eighties Show—because it’s time to party like it’s 1989!Back To The Eighties Show with Jessie’s
+    Girl is the world’s greatest tribute to the music of the ‘80s! Jessie’s Girl’s primary line-up includes
+    a team of NYC''s top rock and pop vocalists: Destinee Monroe, Jerome Bell-Bastien, and Mark Rinzel.
+    Backed by a band comprised of 20+ year veterans of the NYC music scene: Eric Presti on guitar, Drew
+    Mortali on bass, Michael Maenza on drums, and Karlee Bloom on keys and keytar. Each with dozens of
+    credits per'
+  content_hash: 2e0f23d8225021d7
+  sources:
+  - source_id: state_theatre_nj
+    url: https://www.stnj.org/events/detail/back-to-the-eighties-show-with-jessies-girl-2027
+    first_seen: '2026-11-30'
+    last_seen: '2026-11-30'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://my.stnj.org/25258/25259
+    ok: true
+    status_code: 200
+    checked_at: '2026-11-30T16:48:19.623824-05:00'
+  - url: https://www.stnj.org/events/detail/back-to-the-eighties-show-with-jessies-girl-2027
+    ok: true
+    status_code: 406
+    checked_at: '2026-11-30T16:48:19.720802-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-11-30T16:48:19.623800-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

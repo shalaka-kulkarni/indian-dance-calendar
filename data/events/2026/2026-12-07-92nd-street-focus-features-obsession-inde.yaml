@@ -1,0 +1,54 @@
+id: 2026-12-07-92nd-street-focus-features-obsession-inde
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 'Focus Features’ Obsession : Inde Navarrette in Conversation and Scaredy Cat Screening'
+  start: '2026-12-07T18:00:00-05:00'
+  additional_dates: []
+  venue: 92nd Street Y, New York – Geffen Stage at Kaufmann Concert Hall Enter on 92nd St. between Lexington
+    & 3rd Ave.
+  address: 1395 Lexington Ave, New York, NY
+  region: manhattan
+  price_min: 30.0
+  price_max: 30.0
+  is_free: false
+  price_note: ''
+  info_url: https://www.92ny.org/event/focus-features-obsession
+  ticket_url: https://seats.92ny.org/single/211861
+  description_snippet: The summer horror hit is back! Join 92NY for a Scaredy Cat screening of Focus Features’
+    Obsession and a special conversation with star Inde Navarrette.
+  content_hash: 4bdff44126eeb39f
+  sources:
+  - source_id: ninety_second_y
+    url: https://www.92ny.org/event/focus-features-obsession
+    first_seen: '2026-11-30'
+    last_seen: '2026-11-30'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://seats.92ny.org/single/211861
+    ok: true
+    status_code: 200
+    checked_at: '2026-11-30T16:48:14.343129-05:00'
+  - url: https://www.92ny.org/event/focus-features-obsession
+    ok: true
+    status_code: 200
+    checked_at: '2026-11-30T16:48:16.118002-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-11-30T16:48:14.343104-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

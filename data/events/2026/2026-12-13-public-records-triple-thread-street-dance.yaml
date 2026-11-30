@@ -1,0 +1,48 @@
+id: 2026-12-13-public-records-triple-thread-street-dance
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 'Triple Thread: Street Dance x Rap x Beats'
+  start: '2026-12-13T16:00:00-05:00'
+  additional_dates: []
+  venue: Public Records
+  address: ''
+  region: unknown
+  is_free: false
+  price_note: ''
+  info_url: https://dice.fm/partner/tickets/event/k677bq-layerhythm-presents-triple-thread-13th-dec-public-records-new-york-tickets?lng=en-US
+  ticket_url: ''
+  description_snippet: 'Triple Thread: Street Dance x Rap x Beats Public Records Sun. December, 13 @ 4:00pm'
+  content_hash: b96f38e327a494f1
+  sources:
+  - source_id: dance_enthusiast
+    url: https://www.dance-enthusiast.com/dance-listings/events/view/Triple-Thread-Street-Dance-x-Rap-x-Beats-2026-12-13
+    first_seen: '2026-11-30'
+    last_seen: '2026-11-30'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: false
+    classified: false
+  link_checks:
+  - url: https://dice.fm/partner/tickets/event/k677bq-layerhythm-presents-triple-thread-13th-dec-public-records-new-york-tickets?lng=en-US
+    ok: true
+    status_code: 200
+    checked_at: '2026-11-30T16:48:18.200848-05:00'
+  problems:
+  - no price information
+  - region unknown — can't confirm NYC metro
+  - not yet classified (no API key run)
+  validated_at: '2026-11-30T16:48:18.200819-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

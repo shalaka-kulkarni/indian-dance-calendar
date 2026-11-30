@@ -49,9 +49,9 @@ validation:
   - url: https://chhandayan.org/calendar/2026/10/24/chhandayan-2026-all-night-concert
     ok: true
     status_code: 200
-    checked_at: '2026-11-28T15:07:42.736470-05:00'
+    checked_at: '2026-11-30T16:48:04.067298-05:00'
   problems: []
-  validated_at: '2026-11-28T15:07:42.736466-05:00'
+  validated_at: '2026-11-30T16:48:04.067291-05:00'
 curated:
   forms: []
   traditions: []

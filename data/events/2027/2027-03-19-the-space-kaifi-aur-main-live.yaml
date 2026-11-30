@@ -22,7 +22,7 @@ scraped:
   - source_id: sulekha
     url: https://events.sulekha.com/kaifi-aur-main-live-in-new-york_event-in_westbury-ny_402968
     first_seen: '2026-11-23'
-    last_seen: '2026-11-27'
+    last_seen: '2026-11-30'
 ai:
   relevant: true
   kind: performance
@@ -50,10 +50,10 @@ validation:
   - url: https://events.sulekha.com/kaifi-aur-main-live-in-new-york_event-in_westbury-ny_402968
     ok: true
     status_code: 200
-    checked_at: '2026-11-28T15:07:52.980839-05:00'
+    checked_at: '2026-11-30T16:48:22.098609-05:00'
   problems:
   - relevance confidence too low for auto-publish
-  validated_at: '2026-11-28T15:07:52.980819-05:00'
+  validated_at: '2026-11-30T16:48:22.098581-05:00'
 curated:
   forms: []
   traditions: []

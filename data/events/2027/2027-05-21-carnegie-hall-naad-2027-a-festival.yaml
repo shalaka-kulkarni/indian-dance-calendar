@@ -54,10 +54,10 @@ validation:
   - url: https://www.carnegiehall.org/Events/Highlights/Festivals-and-Artistic-Focuses/Naad-2027
     ok: true
     status_code: 200
-    checked_at: '2026-11-28T15:07:53.206483-05:00'
+    checked_at: '2026-11-30T16:48:22.561720-05:00'
   problems:
   - no price information
-  validated_at: '2026-11-28T15:07:53.206463-05:00'
+  validated_at: '2026-11-30T16:48:22.561695-05:00'
 curated:
   forms: []
   art_form: music

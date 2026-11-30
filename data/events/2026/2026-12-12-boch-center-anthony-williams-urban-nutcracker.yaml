@@ -1,0 +1,49 @@
+id: 2026-12-12-boch-center-anthony-williams-urban-nutcracker
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Anthony Williams’ “Urban Nutcracker”
+  start: '2026-12-12T14:00:00-05:00'
+  additional_dates: []
+  venue: Boch Center Shubert Theatre
+  address: ''
+  region: unknown
+  is_free: false
+  price_note: ''
+  info_url: https://www.bochcenter.org/events/detail/urbannutcracker
+  ticket_url: ''
+  description_snippet: Anthony Williams’ “Urban Nutcracker” Boch Center Shubert Theatre Sat. December,
+    12 @ 2:00pm, 7:00pm (+ 8 more)
+  content_hash: 932ba7426e146a59
+  sources:
+  - source_id: dance_enthusiast
+    url: https://www.dance-enthusiast.com/dance-listings/events/view/Anthony-Williams-Urban-Nutcracker-2026-12-12_20
+    first_seen: '2026-11-30'
+    last_seen: '2026-11-30'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: false
+    classified: false
+  link_checks:
+  - url: https://www.bochcenter.org/events/detail/urbannutcracker
+    ok: true
+    status_code: 200
+    checked_at: '2026-11-30T16:48:16.559548-05:00'
+  problems:
+  - no price information
+  - region unknown — can't confirm NYC metro
+  - not yet classified (no API key run)
+  validated_at: '2026-11-30T16:48:16.559520-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

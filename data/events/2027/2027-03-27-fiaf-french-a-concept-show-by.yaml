@@ -1,0 +1,49 @@
+id: 2027-03-27-fiaf-french-a-concept-show-by
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: A Concept Show by Madhur Virli in NY
+  start: '2027-03-27T19:00:00-04:00'
+  end: '2027-03-27T20:30:00-04:00'
+  additional_dates: []
+  venue: 'FIAF French Institute Alliance Francaise: Florence Gould Hall'
+  address: 55 E 59th St, New York, NY
+  region: manhattan
+  price_min: 35.0
+  price_max: 35.0
+  is_free: false
+  price_note: ''
+  info_url: https://events.sulekha.com/a-concept-show-by-madhur-virli-in-ny_event-in_new-york-ny_403048
+  ticket_url: https://events.sulekha.com/a-concept-show-by-madhur-virli-in-ny_event-in_new-york-ny_403048
+  description_snippet: A Concept Show By Madhur Virli In Ny
+  content_hash: e42d48ac82b891d3
+  sources:
+  - source_id: sulekha
+    url: https://events.sulekha.com/a-concept-show-by-madhur-virli-in-ny_event-in_new-york-ny_403048
+    first_seen: '2026-11-30'
+    last_seen: '2026-11-30'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://events.sulekha.com/a-concept-show-by-madhur-virli-in-ny_event-in_new-york-ny_403048
+    ok: true
+    status_code: 200
+    checked_at: '2026-11-30T16:48:22.305369-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-11-30T16:48:22.305342-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

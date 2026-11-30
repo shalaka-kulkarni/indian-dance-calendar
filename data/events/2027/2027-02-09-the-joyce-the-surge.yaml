@@ -1,0 +1,49 @@
+id: 2027-02-09-the-joyce-the-surge
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: The Surge
+  start: '2027-02-09T19:30:00-05:00'
+  additional_dates: []
+  venue: The Joyce Theater
+  address: The Joyce Theater
+  region: manhattan
+  is_free: false
+  price_note: ''
+  info_url: https://www.joyce.org/performances/the-surge-qyst
+  ticket_url: ''
+  description_snippet: Returning to The Joyce after a sold-out run this fall, Tony Award-winning choreographer
+    and director Sonya Tayeh draws on Sinéad O’Connor’s uncompromising spirit to create a powerful meditation
+    on voi…
+  content_hash: 55676df2e96f656f
+  sources:
+  - source_id: joyce
+    url: https://www.joyce.org/performances/the-surge-qyst
+    first_seen: '2026-11-30'
+    last_seen: '2026-11-30'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.joyce.org/performances/the-surge-qyst
+    ok: true
+    status_code: 200
+    checked_at: '2026-11-30T16:48:19.920976-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-11-30T16:48:19.920951-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

@@ -24,7 +24,7 @@ scraped:
   - source_id: ninety_second_y
     url: https://www.92ny.org/event/bravo-s-the-real-housewives-of-new-jersey
     first_seen: '2026-11-25'
-    last_seen: '2026-11-25'
+    last_seen: '2026-11-30'
 ai:
   relevant: false
   kind: performance

@@ -1,0 +1,53 @@
+id: 2027-02-06--carnatic-vocal-concert-anirudh
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Carnatic Vocal Concert – Anirudh Rangaswamy
+  start: '2027-02-06T00:00:00-05:00'
+  additional_dates: []
+  venue: ''
+  address: ''
+  region: manhattan
+  is_free: false
+  price_note: ''
+  info_url: https://chhandayan.org/calendar/2027/2/6/carnatic-vocal-concert-anirudh-rangaswamy
+  ticket_url: ''
+  description_snippet: Feb 6 7:30 PM 19:30 Baithak , New York , Online Carnatic Vocal Concert - Anirudh
+    Rangaswamy Saturday, February 6, 2027 7:30 PM 9:00 PM 19:30 21:00 Jyotsna Hall, Chhandayan Center
+    for Indian Music (map) Google Calendar ICS Anirudh Rangaswamy - Carnatic Vocal Siddarth Ashokkumar
+    - Violin TBD - Mrdangam Come join us at the Chhandayan Center for an evening of Carnatic Vocal Music
+    performed by Anirudh Rangaswamy accompanied by Siddarth Ashokkumar on violin and percussion. The performance
+    will also be streamed live. Purchase Tickets/Streaming Access Anirudh Rangaswamy Anirudh Rangaswamy
+    is a discipl
+  content_hash: da75fe7774bb8ac0
+  sources:
+  - source_id: chhandayan
+    url: https://chhandayan.org/calendar/2027/2/6/carnatic-vocal-concert-anirudh-rangaswamy
+    first_seen: '2026-11-30'
+    last_seen: '2026-11-30'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://chhandayan.org/calendar/2027/2/6/carnatic-vocal-concert-anirudh-rangaswamy
+    ok: true
+    status_code: 200
+    checked_at: '2026-11-30T16:48:19.876843-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-11-30T16:48:19.876815-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}
