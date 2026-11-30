@@ -49,9 +49,9 @@ validation:
   - url: https://ajnadance.com/event/a-night-of-south-asian-performances/
     ok: true
     status_code: 200
-    checked_at: '2026-11-30T16:50:20.356950-05:00'
+    checked_at: '2026-11-30T18:35:57.295185-05:00'
   problems: []
-  validated_at: '2026-11-30T16:50:20.356942-05:00'
+  validated_at: '2026-11-30T18:35:57.295177-05:00'
 curated:
   forms: []
   traditions: []

@@ -49,11 +49,11 @@ validation:
   - url: https://allevents.in/new-york/meghna-das-live-at-the-delancey/100002000052190943
     ok: true
     status_code: 200
-    checked_at: '2026-11-30T16:47:23.163716-05:00'
+    checked_at: '2026-11-30T18:35:15.791098-05:00'
   problems:
   - event date 2026-11-07 is in the past
   - relevance confidence too low for auto-publish
-  validated_at: '2026-11-30T16:47:23.163702-05:00'
+  validated_at: '2026-11-30T18:35:15.791089-05:00'
 curated:
   forms: []
   traditions: []
