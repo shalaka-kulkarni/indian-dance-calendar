@@ -1,5 +1,5 @@
 id: 2027-01-09-state-theatre-back-to-the-eighties
-status: needs_attention
+status: rejected
 was_published: false
 needs_recheck: false
 scraped:
@@ -29,28 +29,33 @@ scraped:
     url: https://www.stnj.org/events/detail/back-to-the-eighties-show-with-jessies-girl-2027
     first_seen: '2026-11-30'
     last_seen: '2026-11-30'
+ai:
+  relevant: false
+  kind: performance
+  art_form: dance
+  traditions: []
+  forms: []
+  music_styles: []
+  presenter_type: unknown
+  confidence: high
+  reasoning: 'Not Indian dance or music: 1980s tribute concert.'
+  model: claude-opus-5-5
+  classified_at: '2026-11-30'
 validation:
   passed: false
   checks:
     has_info_url: true
     specific_url: true
-    links_live: true
+    links_live: false
     date_valid: true
     price_known: true
     in_metro: true
     classified: false
-  link_checks:
-  - url: https://my.stnj.org/25258/25259
-    ok: true
-    status_code: 200
-    checked_at: '2026-11-30T16:48:19.623824-05:00'
-  - url: https://www.stnj.org/events/detail/back-to-the-eighties-show-with-jessies-girl-2027
-    ok: true
-    status_code: 406
-    checked_at: '2026-11-30T16:48:19.720802-05:00'
+  link_checks: []
   problems:
-  - not yet classified (no API key run)
-  validated_at: '2026-11-30T16:48:19.623800-05:00'
+  - links not yet verified (offline run)
+  - classified not-relevant
+  validated_at: '2026-11-30T16:49:15.679893-05:00'
 curated:
   forms: []
   traditions: []

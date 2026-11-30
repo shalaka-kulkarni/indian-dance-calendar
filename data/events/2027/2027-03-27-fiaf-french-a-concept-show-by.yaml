@@ -1,5 +1,5 @@
 id: 2027-03-27-fiaf-french-a-concept-show-by
-status: needs_attention
+status: rejected
 was_published: false
 needs_recheck: false
 scraped:
@@ -23,24 +23,34 @@ scraped:
     url: https://events.sulekha.com/a-concept-show-by-madhur-virli-in-ny_event-in_new-york-ny_403048
     first_seen: '2026-11-30'
     last_seen: '2026-11-30'
+ai:
+  relevant: false
+  kind: performance
+  art_form: dance
+  traditions: []
+  forms: []
+  music_styles: []
+  presenter_type: unknown
+  confidence: high
+  reasoning: 'Not Indian dance or music: solo show with no dance or music indicated; the title points
+    to a stand-up concept show.'
+  model: claude-opus-5-5
+  classified_at: '2026-11-30'
 validation:
   passed: false
   checks:
     has_info_url: true
     specific_url: true
-    links_live: true
+    links_live: false
     date_valid: true
     price_known: true
     in_metro: true
     classified: false
-  link_checks:
-  - url: https://events.sulekha.com/a-concept-show-by-madhur-virli-in-ny_event-in_new-york-ny_403048
-    ok: true
-    status_code: 200
-    checked_at: '2026-11-30T16:48:22.305369-05:00'
+  link_checks: []
   problems:
-  - not yet classified (no API key run)
-  validated_at: '2026-11-30T16:48:22.305342-05:00'
+  - links not yet verified (offline run)
+  - classified not-relevant
+  validated_at: '2026-11-30T16:49:15.708853-05:00'
 curated:
   forms: []
   traditions: []
