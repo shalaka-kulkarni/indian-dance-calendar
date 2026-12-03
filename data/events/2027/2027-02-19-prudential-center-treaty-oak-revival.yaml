@@ -1,0 +1,48 @@
+id: 2027-02-19-prudential-center-treaty-oak-revival
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Treaty Oak Revival
+  start: '2027-02-19T20:00:00-05:00'
+  end: '2027-02-19T21:00:00-05:00'
+  additional_dates: []
+  venue: Prudential Center
+  address: Treaty Oak Revival
+  region: new_jersey
+  is_free: false
+  price_note: ''
+  info_url: https://www.prucenter.com/events/treaty-oak-revival
+  ticket_url: ''
+  description_snippet: ''
+  content_hash: 82e771111028ba4d
+  sources:
+  - source_id: prudential_center
+    url: https://www.prucenter.com/events/treaty-oak-revival
+    first_seen: '2026-12-03'
+    last_seen: '2026-12-03'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.prucenter.com/events/treaty-oak-revival
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-03T07:49:12.270196-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-03T07:49:12.270179-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

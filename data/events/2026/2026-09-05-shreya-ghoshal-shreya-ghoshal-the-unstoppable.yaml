@@ -45,9 +45,9 @@ validation:
   - url: https://www.prucenter.com/events/shreya-ghoshal
     ok: true
     status_code: 200
-    checked_at: '2026-11-30T18:35:36.150616-05:00'
+    checked_at: '2026-12-03T07:48:51.761347-05:00'
   problems: []
-  validated_at: '2026-11-30T18:35:36.150608-05:00'
+  validated_at: '2026-12-03T07:48:51.761340-05:00'
 curated:
   forms: []
   traditions: []

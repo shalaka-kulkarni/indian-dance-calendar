@@ -19,7 +19,7 @@ scraped:
   - source_id: dance_enthusiast
     url: https://www.dance-enthusiast.com/dance-listings/events/view/watercoyote-2026-12-12
     first_seen: '2026-11-30'
-    last_seen: '2026-11-30'
+    last_seen: '2026-12-03'
 ai:
   relevant: false
   kind: performance
