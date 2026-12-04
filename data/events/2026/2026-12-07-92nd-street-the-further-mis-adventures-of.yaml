@@ -1,0 +1,54 @@
+id: 2026-12-07-92nd-street-the-further-mis-adventures-of
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 'The Further Mis-Adventures of Cliff Booth : Screening with Elizabeth Debicki and Carla Gugino
+    in Conversation with Kate Schroeder'
+  start: '2026-12-07T19:30:00-05:00'
+  additional_dates: []
+  venue: 92nd Street Y, New York – Buttenwieser Hall at The Arnhold Center
+  address: 1395 Lexington Ave, New York, NY
+  region: manhattan
+  price_min: 30.0
+  price_max: 30.0
+  is_free: false
+  price_note: ''
+  info_url: https://www.92ny.org/event/the-further-mis-adventures-of-cliff-booth
+  ticket_url: https://seats.92ny.org/single/211884
+  description_snippet: See Netflix’s The Further Mis-Adventures of Cliff Booth , followed by a conversation
+    moderated by Kate Schroeder with stars Elizabeth Debicki and Carla Gugino.
+  content_hash: b777f02b4d0ef621
+  sources:
+  - source_id: ninety_second_y
+    url: https://www.92ny.org/event/the-further-mis-adventures-of-cliff-booth
+    first_seen: '2026-12-04'
+    last_seen: '2026-12-04'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://seats.92ny.org/single/211884
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-04T14:22:57.833424-05:00'
+  - url: https://www.92ny.org/event/the-further-mis-adventures-of-cliff-booth
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-04T14:22:58.113571-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-04T14:22:57.833402-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

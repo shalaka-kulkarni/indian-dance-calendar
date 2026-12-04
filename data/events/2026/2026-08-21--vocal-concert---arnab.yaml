@@ -49,9 +49,9 @@ validation:
   - url: https://chhandayan.org/calendar/2026/8/14/vocal-concert-arnab-chatterjee
     ok: true
     status_code: 200
-    checked_at: '2026-12-03T07:48:50.881673-05:00'
+    checked_at: '2026-12-04T14:22:22.368784-05:00'
   problems: []
-  validated_at: '2026-12-03T07:48:50.881666-05:00'
+  validated_at: '2026-12-04T14:22:22.368777-05:00'
 curated:
   forms: []
   traditions: []

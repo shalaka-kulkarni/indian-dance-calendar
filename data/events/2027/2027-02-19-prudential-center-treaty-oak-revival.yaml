@@ -20,7 +20,7 @@ scraped:
   - source_id: prudential_center
     url: https://www.prucenter.com/events/treaty-oak-revival
     first_seen: '2026-12-03'
-    last_seen: '2026-12-03'
+    last_seen: '2026-12-04'
 validation:
   passed: false
   checks:
@@ -35,11 +35,11 @@ validation:
   - url: https://www.prucenter.com/events/treaty-oak-revival
     ok: true
     status_code: 200
-    checked_at: '2026-12-03T07:49:12.270196-05:00'
+    checked_at: '2026-12-04T14:23:04.436467-05:00'
   problems:
   - no price information
   - not yet classified (no API key run)
-  validated_at: '2026-12-03T07:49:12.270179-05:00'
+  validated_at: '2026-12-04T14:23:04.436450-05:00'
 curated:
   forms: []
   traditions: []

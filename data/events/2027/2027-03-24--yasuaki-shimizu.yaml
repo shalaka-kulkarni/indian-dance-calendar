@@ -1,0 +1,47 @@
+id: 2027-03-24--yasuaki-shimizu
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Yasuaki Shimizu
+  start: '2027-03-24T00:00:00-04:00'
+  additional_dates: []
+  venue: ''
+  address: ''
+  region: brooklyn
+  is_free: false
+  price_note: ''
+  info_url: https://pioneerworks.org/programs/yasuaki-shimizu
+  ticket_url: ''
+  description_snippet: program Wednesday, Mar 24, 2027 Yasuaki Shimizu
+  content_hash: c40c94e3d61084ea
+  sources:
+  - source_id: pioneer_works
+    url: https://pioneerworks.org/programs/yasuaki-shimizu
+    first_seen: '2026-12-04'
+    last_seen: '2026-12-04'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://pioneerworks.org/programs/yasuaki-shimizu
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-04T14:23:06.292767-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-04T14:23:06.292747-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

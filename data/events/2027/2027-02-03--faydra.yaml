@@ -1,0 +1,49 @@
+id: 2027-02-03--faydra
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Faydra
+  start: '2027-02-03T00:00:00Z'
+  end: '2027-04-11T18:00:00Z'
+  additional_dates: []
+  venue: ''
+  address: ''
+  region: manhattan
+  is_free: false
+  price_note: ''
+  info_url: https://www.nycitycenter.org/events/2026-2027-faydra
+  ticket_url: ''
+  description_snippet: Academy Award winner Julianne Moore stars in this world premiere, a fearless take
+    on the classic Greek myth.
+  content_hash: 83a3d4c482ec34f3
+  sources:
+  - source_id: city_center
+    url: https://www.nycitycenter.org/events/2026-2027-faydra
+    first_seen: '2026-12-04'
+    last_seen: '2026-12-04'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.nycitycenter.org/events/2026-2027-faydra
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-04T14:23:03.989071-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-04T14:23:03.989051-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

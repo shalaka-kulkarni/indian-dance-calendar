@@ -1,0 +1,53 @@
+id: 2027-02-18-92nd-street-edmund-de-waal-with
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 'Edmund de Waal with James Wood: How to Begin — Letters to a Young Writer'
+  start: '2027-02-18T19:30:00-05:00'
+  additional_dates: []
+  venue: 92nd Street Y, New York – Warburg Lounge
+  address: 1395 Lexington Ave, New York, NY
+  region: manhattan
+  price_min: 30.0
+  price_max: 30.0
+  is_free: false
+  price_note: ''
+  info_url: https://www.92ny.org/event/edmund-de-waal-with-james-wood
+  ticket_url: https://seats.92ny.org/single/211904
+  description_snippet: Join Edmund de Waal and James Wood for the launch of How to Begin — a conversation
+    on creativity, mentorship, and Rilke’s enduring influence.
+  content_hash: b58a787b7e380a8a
+  sources:
+  - source_id: ninety_second_y
+    url: https://www.92ny.org/event/edmund-de-waal-with-james-wood
+    first_seen: '2026-12-04'
+    last_seen: '2026-12-04'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://seats.92ny.org/single/211904
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-04T14:23:04.310290-05:00'
+  - url: https://www.92ny.org/event/edmund-de-waal-with-james-wood
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-04T14:23:04.351777-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-04T14:23:04.310270-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

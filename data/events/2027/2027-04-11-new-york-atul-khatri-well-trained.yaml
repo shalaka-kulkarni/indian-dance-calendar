@@ -1,0 +1,49 @@
+id: 2027-04-11-new-york-atul-khatri-well-trained
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Atul Khatri Well Trained Stand-up Comedy Show In
+  start: '2027-04-11T17:00:00-04:00'
+  end: '2027-04-11T21:00:00-04:00'
+  additional_dates: []
+  venue: New York Comedy Club
+  address: 241 East 24th Street, New York, NY
+  region: manhattan
+  price_min: 35.0
+  price_max: 35.0
+  is_free: false
+  price_note: ''
+  info_url: https://events.sulekha.com/atul-khatri-well-trained-stand-up-comedy-show-in_event-in_new-york-ny_403122
+  ticket_url: https://events.sulekha.com/atul-khatri-well-trained-stand-up-comedy-show-in_event-in_new-york-ny_403122
+  description_snippet: Atul Khatri Well Trained Stand-up Comedy Show In
+  content_hash: 94da4802252ea9f8
+  sources:
+  - source_id: sulekha
+    url: https://events.sulekha.com/atul-khatri-well-trained-stand-up-comedy-show-in_event-in_new-york-ny_403122
+    first_seen: '2026-12-04'
+    last_seen: '2026-12-04'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://events.sulekha.com/atul-khatri-well-trained-stand-up-comedy-show-in_event-in_new-york-ny_403122
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-04T14:23:06.668058-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-04T14:23:06.668039-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

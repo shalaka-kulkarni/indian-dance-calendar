@@ -1,0 +1,48 @@
+id: 2026-12-18-colden-auditorium-spanish-harlem-orchestra-salsa
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 'Spanish Harlem Orchestra: Salsa Navidad'
+  start: '2026-12-18T20:00:00-05:00'
+  additional_dates: []
+  venue: Colden Auditorium, Kupferberg Center for the Arts
+  address: ''
+  region: queens
+  is_free: false
+  price_note: ''
+  info_url: https://kupferbergcenter.org/event/sho/
+  ticket_url: ''
+  description_snippet: 'Spanish Harlem Orchestra: Salsa Navidad Colden Auditorium, Kupferberg Center for
+    the Arts Fri. December, 18 @ 8:00pm'
+  content_hash: 3851e01579185a76
+  sources:
+  - source_id: dance_enthusiast
+    url: https://www.dance-enthusiast.com/dance-listings/events/view/Spanish-Harlem-Orchestra-Salsa-Navidad-2026-12-18
+    first_seen: '2026-12-04'
+    last_seen: '2026-12-04'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://kupferbergcenter.org/event/sho/
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-04T14:23:02.610114-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-04T14:23:02.610101-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

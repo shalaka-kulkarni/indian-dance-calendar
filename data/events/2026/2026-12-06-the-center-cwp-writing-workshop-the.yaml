@@ -24,7 +24,7 @@ scraped:
   - source_id: center_at_west_park
     url: https://www.centeratwestpark.org/calendar/2026/11/8/cwp-writing-workshop-t87s3-3t2yl
     first_seen: '2026-12-03'
-    last_seen: '2026-12-03'
+    last_seen: '2026-12-04'
 validation:
   passed: false
   checks:
@@ -39,11 +39,11 @@ validation:
   - url: https://www.centeratwestpark.org/calendar/2026/11/8/cwp-writing-workshop-t87s3-3t2yl
     ok: true
     status_code: 200
-    checked_at: '2026-12-03T07:49:10.880885-05:00'
+    checked_at: '2026-12-04T14:22:57.733220-05:00'
   problems:
   - no price information
   - not yet classified (no API key run)
-  validated_at: '2026-12-03T07:49:10.880867-05:00'
+  validated_at: '2026-12-04T14:22:57.733190-05:00'
 curated:
   forms: []
   traditions: []

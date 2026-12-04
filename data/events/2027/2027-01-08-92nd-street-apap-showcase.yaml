@@ -1,0 +1,48 @@
+id: 2027-01-08-92nd-street-apap-showcase
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: APAP Showcase
+  start: '2027-01-08T12:00:00-05:00'
+  additional_dates: []
+  venue: 92nd Street Y, New York – Buttenwieser Hall at The Arnhold Center
+  address: 1395 Lexington Ave, New York, NY
+  region: manhattan
+  is_free: false
+  price_note: ''
+  info_url: https://www.92ny.org/event/apap-showcase
+  ticket_url: ''
+  description_snippet: The 92NY Harkness Dance Center hosts Brian Golden, Assaf Salhov (Le Ballet Fou),
+    and Kade Pyle (Ballez Company) in a shared 1-hour APAP showcase.
+  content_hash: 646259b350c4bb18
+  sources:
+  - source_id: ninety_second_y
+    url: https://www.92ny.org/event/apap-showcase
+    first_seen: '2026-12-04'
+    last_seen: '2026-12-04'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.92ny.org/event/apap-showcase
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-04T14:23:03.666021-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-04T14:23:03.666001-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

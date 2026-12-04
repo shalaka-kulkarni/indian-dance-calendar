@@ -1,0 +1,49 @@
+id: 2026-12-06-92nd-street-myths-maccabees-a-dungeons
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 'Myths & Maccabees: A Dungeons & Dragons Style Chanukah Adventure!'
+  start: '2026-12-06T16:00:00-05:00'
+  additional_dates: []
+  venue: '92nd Street Y, New York – Location: Classroom'
+  address: 1395 Lexington Ave, New York, NY
+  region: manhattan
+  price_min: 15.0
+  price_max: 15.0
+  is_free: false
+  price_note: ''
+  info_url: https://www.92ny.org/event/dungeons-and-dragons-style-chanukah-adventure
+  ticket_url: https://www.92ny.org/event/dungeons-and-dragons-style-chanukah-adventure
+  description_snippet: Get ready for an epic Chanukah adventure where miracles, mystery, and monsters
+    collide!
+  content_hash: 89a530744aef6cd4
+  sources:
+  - source_id: ninety_second_y
+    url: https://www.92ny.org/event/dungeons-and-dragons-style-chanukah-adventure
+    first_seen: '2026-12-04'
+    last_seen: '2026-12-04'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.92ny.org/event/dungeons-and-dragons-style-chanukah-adventure
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-04T14:22:56.461622-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-04T14:22:56.461596-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}
