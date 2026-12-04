@@ -44,9 +44,9 @@ validation:
   - url: https://www.premiertickets.co/event/sacha-garba-ramzat-2026-with-geeta-rabari-in-new-jersey/
     ok: true
     status_code: 200
-    checked_at: '2026-12-04T14:22:25.217082-05:00'
+    checked_at: '2026-12-04T15:54:32.863668-05:00'
   problems: []
-  validated_at: '2026-12-04T14:22:25.217076-05:00'
+  validated_at: '2026-12-04T15:54:32.863662-05:00'
 curated:
   forms:
   - folk

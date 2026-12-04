@@ -46,9 +46,9 @@ validation:
   - url: https://events.sulekha.com/signed-to-god-world-tour-2026-a-sidhu-moose-wala-hologram-experience_event-in_elmont-ny_401914
     ok: true
     status_code: 200
-    checked_at: '2026-12-04T14:22:47.137632-05:00'
+    checked_at: '2026-12-04T15:54:44.404342-05:00'
   problems: []
-  validated_at: '2026-12-04T14:22:47.137623-05:00'
+  validated_at: '2026-12-04T15:54:44.404335-05:00'
 curated:
   forms: []
   traditions: []

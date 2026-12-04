@@ -49,9 +49,9 @@ validation:
   - url: https://chhandayan.org/calendar/2018/5/5/spring-classical-hindustani-vocal-workshop-hz9d4
     ok: true
     status_code: 200
-    checked_at: '2026-12-04T14:22:47.732847-05:00'
+    checked_at: '2026-12-04T15:54:44.908553-05:00'
   problems: []
-  validated_at: '2026-12-04T14:22:47.732840-05:00'
+  validated_at: '2026-12-04T15:54:44.908546-05:00'
 curated:
   forms: []
   traditions: []
