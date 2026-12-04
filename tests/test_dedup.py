@@ -104,3 +104,32 @@ def test_merge_replaces_a_listing_link_with_the_presenters(sample_event):
     back = scraped("Nrityagram Dance Ensemble KHANKHANA", source_id="x", url=tde)
     merge_into(sample_event, back, date(2026, 8, 10))
     assert sample_event.scraped.info_url == "https://www.joyce.org/khankhana-tickets"
+
+
+
+def test_a_moved_platform_listing_updates_the_stored_event(sample_event):
+    from pipeline.models import Region
+
+    old_url = "https://events.sulekha.com/sultans-of-sufi-at-melrose-ballroom_event-in_astoria-ny_402802"
+    new_url = "https://events.sulekha.com/sultans-of-sufi-at-melrose-ballroom_event-in_new-york-ny_402802"
+    stored = scraped("Sultans of Sufi Ft. Majid Ali & Sur Sagar at Melrose Ballroom", venue="MELROSE Ballroom",
+                     source_id="sulekha", url=old_url, region=Region.QUEENS,
+                     start=datetime(2026, 12, 4, 20, 0, tzinfo=ZoneInfo("Etc/GMT+4")))
+    sample_event.scraped = stored
+    moved = scraped("Courtside Qawali Ft. Sur Sagar at Flair Maison", venue="FLAIRMAISON",
+                    source_id="sulekha", url=new_url, region=Region.MANHATTAN,
+                    start=datetime(2026, 12, 4, 20, 0, tzinfo=NY))
+    # Different city in the URL, different venue and title: still one listing.
+    assert find_match(moved, [sample_event]) is sample_event
+    assert merge_into(sample_event, moved, date(2026, 12, 4))
+    s = sample_event.scraped
+    assert (s.title, s.venue, s.region) == ("Courtside Qawali Ft. Sur Sagar at Flair Maison", "FLAIRMAISON", Region.MANHATTAN)
+    assert s.start == datetime(2026, 12, 4, 20, 0, tzinfo=NY)
+    assert s.info_url == new_url and s.sources[0].url == new_url
+
+
+def test_listing_key():
+    from pipeline.dedup import listing_key
+    assert listing_key("https://events.sulekha.com/a-b_event-in_new-york-ny_402802") == "sulekha:402802"
+    assert listing_key("https://allevents.in/new-york/garba-night/100002004870871747") == "allevents:100002004870871747"
+    assert listing_key("https://www.joyce.org/performances/x") == "https://www.joyce.org/performances/x"
