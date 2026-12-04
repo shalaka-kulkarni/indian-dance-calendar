@@ -1,5 +1,5 @@
 id: 2026-12-04-melrose-ballroom-sultans-of-sufi-ft
-status: published
+status: rejected
 was_published: true
 needs_recheck: false
 scraped:
@@ -24,19 +24,19 @@ scraped:
     first_seen: '2026-11-11'
     last_seen: '2026-12-03'
 ai:
-  relevant: true
+  relevant: false
   kind: performance
-  art_form: music
+  art_form: dance
   traditions: []
   forms: []
-  music_styles:
-  - qawwali
+  music_styles: []
   presenter_type: unknown
-  confidence: medium
-  reasoning: Sufi music evening with qawwali singer Majid Ali and Sur Sagar at Melrose Ballroom in Astoria;
-    the listing gives only the title and venue.
+  confidence: high
+  reasoning: 'Duplicate: Sulekha listing 402802 moved to Flair Maison and was retitled; superseded by
+    2026-12-04-flairmaison-courtside-qawali-ft-sur. This record kept the old venue and a summer-time offset
+    that showed the start an hour early.'
   model: claude-opus-5-5
-  classified_at: '2026-11-11'
+  classified_at: '2026-12-04'
 validation:
   passed: true
   checks:

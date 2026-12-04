@@ -23,6 +23,20 @@ scraped:
     url: https://events.sulekha.com/sultans-of-sufi-ft-majid-ali-sur-sagar-at-melrose-ballroom_event-in_new-york-ny_402802
     first_seen: '2026-12-04'
     last_seen: '2026-12-04'
+ai:
+  relevant: true
+  kind: performance
+  art_form: music
+  traditions: []
+  forms: []
+  music_styles:
+  - qawwali
+  presenter_type: unknown
+  confidence: medium
+  reasoning: Qawwali evening with Sur Sagar at Flair Maison; the current version of Sulekha listing 402802,
+    which earlier named Melrose Ballroom. The listing gives only the title and venue.
+  model: claude-opus-5-5
+  classified_at: '2026-12-04'
 validation:
   passed: false
   checks:

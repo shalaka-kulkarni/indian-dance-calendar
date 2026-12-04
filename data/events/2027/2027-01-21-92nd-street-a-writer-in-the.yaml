@@ -1,5 +1,5 @@
 id: 2027-01-21-92nd-street-a-writer-in-the
-status: needs_attention
+status: rejected
 was_published: false
 needs_recheck: false
 scraped:
@@ -23,28 +23,33 @@ scraped:
     url: https://www.92ny.org/event/a-writer-in-the-kitchen-celebrating-laurie-colwin
     first_seen: '2026-12-04'
     last_seen: '2026-12-04'
+ai:
+  relevant: false
+  kind: performance
+  art_form: dance
+  traditions: []
+  forms: []
+  music_styles: []
+  presenter_type: unknown
+  confidence: high
+  reasoning: 'Not Indian dance or music: literary talk.'
+  model: claude-opus-5-5
+  classified_at: '2026-12-04'
 validation:
   passed: false
   checks:
     has_info_url: true
     specific_url: true
-    links_live: true
+    links_live: false
     date_valid: true
     price_known: true
     in_metro: true
     classified: false
-  link_checks:
-  - url: https://www.92ny.org/event/a-writer-in-the-kitchen-celebrating-laurie-colwin
-    ok: true
-    status_code: 200
-    checked_at: '2026-12-04T14:23:03.757881-05:00'
-  - url: https://seats.92ny.org/single/211897
-    ok: true
-    status_code: 200
-    checked_at: '2026-12-04T14:23:03.840182-05:00'
+  link_checks: []
   problems:
-  - not yet classified (no API key run)
-  validated_at: '2026-12-04T14:23:03.757859-05:00'
+  - links not yet verified (offline run)
+  - classified not-relevant
+  validated_at: '2026-12-04T15:53:31.152512-05:00'
 curated:
   forms: []
   traditions: []
