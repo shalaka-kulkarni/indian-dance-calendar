@@ -46,9 +46,9 @@ validation:
   - url: https://allevents.in/new-york/manhattan-bhangra-workshop-rangla-punjab-dance-academy/100002002642095417
     ok: true
     status_code: 200
-    checked_at: '2026-12-04T15:54:45.549168-05:00'
+    checked_at: '2026-12-05T15:32:31.807013-05:00'
   problems: []
-  validated_at: '2026-12-04T15:54:45.549162-05:00'
+  validated_at: '2026-12-05T15:32:31.807006-05:00'
 curated:
   forms: []
   traditions: []

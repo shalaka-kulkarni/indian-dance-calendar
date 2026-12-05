@@ -46,9 +46,9 @@ validation:
   - url: https://events.sulekha.com/once-upon-a-time-with-rahat-fateh-ali-khan-shahzaman-ali-khan-in-ny_event-in_uniondale-ny_400589
     ok: true
     status_code: 200
-    checked_at: '2026-12-04T15:54:38.979891-05:00'
+    checked_at: '2026-12-05T15:32:25.722632-05:00'
   problems: []
-  validated_at: '2026-12-04T15:54:38.979884-05:00'
+  validated_at: '2026-12-05T15:32:25.722624-05:00'
 curated:
   forms: []
   traditions: []

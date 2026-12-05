@@ -50,10 +50,10 @@ validation:
   - url: https://events.sulekha.com/kaifi-aur-main-live-in-new-york_event-in_westbury-ny_402968
     ok: true
     status_code: 200
-    checked_at: '2026-12-04T15:54:53.491214-05:00'
+    checked_at: '2026-12-05T15:32:40.962137-05:00'
   problems:
   - relevance confidence too low for auto-publish
-  validated_at: '2026-12-04T15:54:53.491193-05:00'
+  validated_at: '2026-12-05T15:32:40.962113-05:00'
 curated:
   forms: []
   traditions: []

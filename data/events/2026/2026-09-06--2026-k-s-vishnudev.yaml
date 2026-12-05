@@ -43,9 +43,9 @@ validation:
   - url: https://www.cmana.org/etn/2026-k-s-vishnudev-fall-tour/
     ok: true
     status_code: 200
-    checked_at: '2026-12-04T15:54:32.078875-05:00'
+    checked_at: '2026-12-05T15:31:57.018553-05:00'
   problems: []
-  validated_at: '2026-12-04T15:54:32.078869-05:00'
+  validated_at: '2026-12-05T15:31:57.018545-05:00'
 curated:
   forms: []
   traditions: []

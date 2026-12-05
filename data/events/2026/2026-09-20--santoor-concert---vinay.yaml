@@ -49,9 +49,9 @@ validation:
   - url: https://chhandayan.org/calendar/2026/9/20/santoor-concert-vinay-desai
     ok: true
     status_code: 200
-    checked_at: '2026-12-04T15:54:36.039256-05:00'
+    checked_at: '2026-12-05T15:32:00.856749-05:00'
   problems: []
-  validated_at: '2026-12-04T15:54:36.039248-05:00'
+  validated_at: '2026-12-05T15:32:00.856742-05:00'
 curated:
   forms: []
   traditions: []
