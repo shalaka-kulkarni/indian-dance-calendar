@@ -1,0 +1,47 @@
+id: 2027-05-08-queens-theatre-simply-three
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Simply Three
+  start: '2027-05-08T14:00:00-04:00'
+  additional_dates: []
+  venue: Queens Theatre
+  address: 14 United Nations Avenue South, Corona
+  region: queens
+  is_free: false
+  price_note: ''
+  info_url: https://queenstheatre.org/events/simply-three-ts3c
+  ticket_url: ''
+  description_snippet: This show has had to be rescheduled! New dates will be available soon!
+  content_hash: fd676a8a6ad18f83
+  sources:
+  - source_id: queens_theatre
+    url: https://queenstheatre.org/events/simply-three-ts3c
+    first_seen: '2026-12-07'
+    last_seen: '2026-12-07'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://queenstheatre.org/events/simply-three-ts3c
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-07T16:46:51.680579-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-07T16:46:51.680559-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

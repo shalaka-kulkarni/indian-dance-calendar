@@ -1,0 +1,49 @@
+id: 2027-02-16-the-joyce-sergio-bernal-dance-company
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Sergio Bernal Dance Company
+  start: '2027-02-16T19:30:00-05:00'
+  additional_dates: []
+  venue: The Joyce Theater
+  address: The Joyce Theater
+  region: manhattan
+  is_free: false
+  price_note: ''
+  info_url: https://www.joyce.org/performances/sergio-bernal-dance-company-nsbf
+  ticket_url: ''
+  description_snippet: Former Principal Dancer of the Ballet Nacional de España Sergio Bernal storms back
+    to New York City with Flamenco Legacy, the highly anticipated evening-length program created by Sergio
+    Bernal alongsi…
+  content_hash: be3ccc0895eb8fa9
+  sources:
+  - source_id: joyce
+    url: https://www.joyce.org/performances/sergio-bernal-dance-company-nsbf
+    first_seen: '2026-12-07'
+    last_seen: '2026-12-07'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.joyce.org/performances/sergio-bernal-dance-company-nsbf
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-07T16:46:47.114415-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-07T16:46:47.114398-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

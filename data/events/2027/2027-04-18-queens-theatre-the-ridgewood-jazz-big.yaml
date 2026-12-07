@@ -1,0 +1,49 @@
+id: 2027-04-18-queens-theatre-the-ridgewood-jazz-big
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: The Ridgewood Jazz Big Band
+  start: '2027-04-18T15:00:00-04:00'
+  additional_dates: []
+  venue: Queens Theatre
+  address: Queens Theatre
+  region: queens
+  is_free: false
+  price_note: ''
+  info_url: https://queenstheatre.org/events/the-ridgewood-jazz-big-band-qsrt
+  ticket_url: ''
+  description_snippet: Making its debut and under the musical direction of Yoichi Uzeki and artistic director
+    Michael Feinberg, the Ridgewood Big Band connects professionals with collegiate musicians and showcase
+    the compos…
+  content_hash: 002e939dd17bb2f2
+  sources:
+  - source_id: queens_theatre
+    url: https://queenstheatre.org/events/the-ridgewood-jazz-big-band-qsrt
+    first_seen: '2026-12-07'
+    last_seen: '2026-12-07'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://queenstheatre.org/events/the-ridgewood-jazz-big-band-qsrt
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-07T16:46:50.309692-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-07T16:46:50.309675-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

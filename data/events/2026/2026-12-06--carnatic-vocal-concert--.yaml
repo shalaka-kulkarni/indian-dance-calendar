@@ -1,5 +1,5 @@
 id: 2026-12-06--carnatic-vocal-concert--
-status: published
+status: past
 was_published: true
 needs_recheck: false
 scraped:
@@ -43,20 +43,14 @@ validation:
   passed: true
   checks:
     has_info_url: true
-    specific_url: true
     links_live: true
-    date_valid: true
-    price_known: false
-    in_metro: true
-    classified: true
   link_checks:
   - url: https://chhandayan.org/calendar/2026/12/6/carnatic-vocal-concert-samanvi-velagapudi
     ok: true
     status_code: 200
-    checked_at: '2026-12-05T15:32:39.817687-05:00'
-  problems:
-  - no price information
-  validated_at: '2026-12-05T15:32:39.817663-05:00'
+    checked_at: '2026-12-07T16:46:46.075498-05:00'
+  problems: []
+  validated_at: '2026-12-07T16:46:46.075494-05:00'
 curated:
   forms: []
   traditions: []

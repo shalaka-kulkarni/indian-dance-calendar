@@ -1,0 +1,48 @@
+id: 2026-12-19-the-ailey-perpetual-motion-21st-anniversary
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: '''Perpetual Motion" 21st Anniversary Season'
+  start: '2026-12-19T19:30:00-05:00'
+  additional_dates: []
+  venue: The Ailey Citigroup Theater
+  address: ''
+  region: manhattan
+  is_free: false
+  price_note: ''
+  info_url: https://www.nevilledance.org/events.html
+  ticket_url: ''
+  description_snippet: '''Perpetual Motion" 21st Anniversary Season The Ailey Citigroup Theater Sat. December,
+    19 @ 7:30pm'
+  content_hash: f57a544ec8939a0f
+  sources:
+  - source_id: dance_enthusiast
+    url: https://www.dance-enthusiast.com/dance-listings/events/view/Perpetual-Motion-21st-Anniversary-Season-2026-12-19
+    first_seen: '2026-12-07'
+    last_seen: '2026-12-07'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.nevilledance.org/events.html
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-07T16:46:46.672125-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-07T16:46:46.672107-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

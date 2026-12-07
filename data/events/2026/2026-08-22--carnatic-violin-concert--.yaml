@@ -49,9 +49,9 @@ validation:
   - url: https://chhandayan.org/calendar/2026/8/22/carnatic-violin-concert-siddarth-ashokkumar
     ok: true
     status_code: 200
-    checked_at: '2026-12-05T15:31:56.237512-05:00'
+    checked_at: '2026-12-07T16:46:24.310034-05:00'
   problems: []
-  validated_at: '2026-12-05T15:31:56.237505-05:00'
+  validated_at: '2026-12-07T16:46:24.310028-05:00'
 curated:
   forms: []
   traditions: []

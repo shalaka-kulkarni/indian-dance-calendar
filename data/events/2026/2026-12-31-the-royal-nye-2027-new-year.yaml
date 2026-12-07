@@ -4,8 +4,8 @@ was_published: false
 needs_recheck: false
 scraped:
   title: NYE 2027 – New Year & New Beginnings with DJ Amrit in NY
-  start: '2026-12-31T19:00:00-04:00'
-  end: '2027-01-01T01:00:00-04:00'
+  start: '2026-12-31T20:00:00-05:00'
+  end: '2027-01-01T01:00:00-05:00'
   additional_dates: []
   venue: The Royal Palm
   address: 2143 Boundary Ave, Farmingdale, NY
@@ -17,12 +17,12 @@ scraped:
   info_url: https://events.sulekha.com/nye-2027-new-year-new-beginnings-with-dj-amrit-in-ny_event-in_farmingdale-ny_401737
   ticket_url: https://events.sulekha.com/nye-2027-new-year-new-beginnings-with-dj-amrit-in-ny_event-in_farmingdale-ny_401737
   description_snippet: Nye 2027 – New Year & New Beginnings With Dj Amrit In Ny
-  content_hash: 3b76cd75cebaf0bb
+  content_hash: 429e55a13792f48b
   sources:
   - source_id: sulekha
     url: https://events.sulekha.com/nye-2027-new-year-new-beginnings-with-dj-amrit-in-ny_event-in_farmingdale-ny_401737
     first_seen: '2026-09-11'
-    last_seen: '2026-12-04'
+    last_seen: '2026-12-07'
 ai:
   relevant: false
   kind: performance

@@ -22,7 +22,7 @@ scraped:
   - source_id: ninety_second_y
     url: https://www.92ny.org/event/john-avlon-with-ken-burns
     first_seen: '2026-12-04'
-    last_seen: '2026-12-04'
+    last_seen: '2026-12-07'
 ai:
   relevant: false
   kind: performance

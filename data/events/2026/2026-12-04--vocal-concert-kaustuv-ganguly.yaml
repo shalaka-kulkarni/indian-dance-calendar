@@ -41,24 +41,17 @@ ai:
   model: claude-opus-5-5
   classified_at: '2026-10-16'
 validation:
-  passed: false
+  passed: true
   checks:
     has_info_url: true
-    specific_url: true
     links_live: true
-    date_valid: false
-    price_known: false
-    in_metro: true
-    classified: true
   link_checks:
   - url: https://chhandayan.org/calendar/2025/6/28/vocal-concert-kaustuv-ganguly-n3edn
     ok: true
     status_code: 200
-    checked_at: '2026-12-05T15:32:39.549393-05:00'
-  problems:
-  - event date 2026-12-04 is in the past
-  - no price information
-  validated_at: '2026-12-05T15:32:39.549363-05:00'
+    checked_at: '2026-12-07T16:46:45.594555-05:00'
+  problems: []
+  validated_at: '2026-12-07T16:46:45.594549-05:00'
 curated:
   forms: []
   traditions: []

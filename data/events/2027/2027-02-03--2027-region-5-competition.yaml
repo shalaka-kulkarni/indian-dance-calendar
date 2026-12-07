@@ -1,0 +1,54 @@
+id: 2027-02-03--2027-region-5-competition
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 2027 Region 5 Competition Poetry Out Loud Presented by NJ State Council on the Arts, The Basie
+    and SOPAC
+  start: '2027-02-03T00:00:00-05:00'
+  additional_dates: []
+  venue: ''
+  address: ''
+  region: new_jersey
+  is_free: false
+  price_note: ''
+  info_url: https://www.sopacnow.org/events/poetry-out-loud-27/
+  ticket_url: ''
+  description_snippet: 2027 Region 5 Competition Poetry Out Loud Presented by NJ State Council on the
+    Arts, The Basie and SOPAC WED, FEB 3, 2027 at 10:00 AM National Poetry Out Loud is a partnership of
+    the National Endowment for the Arts , The Poetry Foundation , and the state arts agencies of the United
+    States. It is a national poetry recitation program for students in grades 9-12 or the age/grade equivalent.
+    Traditionally designed for public, charter, parochial, and homeschool teachers, it encourages students
+    to learn about great poetry through memorization and recitation. This program helps students master
+    public
+  content_hash: 86c8cd2503ca50a8
+  sources:
+  - source_id: sopac
+    url: https://www.sopacnow.org/events/poetry-out-loud-27/
+    first_seen: '2026-12-07'
+    last_seen: '2026-12-07'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.sopacnow.org/events/poetry-out-loud-27/
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-07T16:46:46.862256-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-07T16:46:46.862239-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

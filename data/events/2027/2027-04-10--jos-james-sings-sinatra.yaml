@@ -1,0 +1,52 @@
+id: 2027-04-10--jos-james-sings-sinatra
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: José James Sings Sinatra
+  start: '2027-04-10T00:00:00-04:00'
+  additional_dates: []
+  venue: ''
+  address: ''
+  region: new_jersey
+  is_free: false
+  price_note: ''
+  info_url: https://www.sopacnow.org/events/jose-james-sings-sinatra/
+  ticket_url: ''
+  description_snippet: José James Sings Sinatra SAT, APR 10, 2027 at 7:30 PM On Sale Soon Acclaimed jazz
+    vocalist José James pays tribute to Frank Sinatra in a show built on the songs everyone knows, from
+    "Come Fly With Me" to "I've Got You Under My Skin." James reclaims the Chairman of the Board as the
+    great jazz singer he was, with swing, depth, and a sound all his own. Whether you grew up on Sinatra
+    or are just discovering him, this is the Great American Songbook as living, breathing, vibrant music.
+    On Sale Soon Learn More
+  content_hash: 34e355d9699ff799
+  sources:
+  - source_id: sopac
+    url: https://www.sopacnow.org/events/jose-james-sings-sinatra/
+    first_seen: '2026-12-07'
+    last_seen: '2026-12-07'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.sopacnow.org/events/jose-james-sings-sinatra/
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-07T16:46:50.275775-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-07T16:46:50.275756-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}
