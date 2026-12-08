@@ -20,7 +20,7 @@ scraped:
   - source_id: prudential_center
     url: https://www.prucenter.com/events/ricardo-arjona
     first_seen: '2026-12-03'
-    last_seen: '2026-12-07'
+    last_seen: '2026-12-08'
 ai:
   relevant: false
   kind: performance

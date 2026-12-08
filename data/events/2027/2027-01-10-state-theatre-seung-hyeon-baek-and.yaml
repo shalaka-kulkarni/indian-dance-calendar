@@ -1,0 +1,59 @@
+id: 2027-01-10-state-theatre-seung-hyeon-baek-and
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Seung Hyeon Baek and Friends in Concert
+  start: '2027-01-10T15:00:00-05:00'
+  end: '2027-01-10T15:00:00-05:00'
+  additional_dates: []
+  venue: State Theatre New Jersey
+  address: 15 Livingston Avenue, New Brunswick
+  region: new_jersey
+  price_min: 35.0
+  price_max: 35.0
+  is_free: false
+  price_note: ''
+  info_url: https://www.stnj.org/events/detail/seung-hyeon-baek-studio-2027
+  ticket_url: https://my.stnj.org/25902/25903
+  description_snippet: Join us for an immersive musical experience that places you in the heart of the
+    performance. Taking place in our intimate Studio space, The Sound Studio series brings you up close
+    and personal with emerging classical performing artists.Baritone Seung Hyeon BaekKorean baritone Seung
+    Hyeon Baek has gained recognition as an artist of versatility, applauded for the richness of his instrument
+    and his considerable dramatic abilities.The 2026-2027 season brings house debuts with Nashville Opera
+    as Scarpia in Tosca; Sacramento Philharmonic & Opera, again as Scarpia; and Opera Montana, in a role
+    debut
+  content_hash: 0cddf6a034506786
+  sources:
+  - source_id: state_theatre_nj
+    url: https://www.stnj.org/events/detail/seung-hyeon-baek-studio-2027
+    first_seen: '2026-12-08'
+    last_seen: '2026-12-08'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://my.stnj.org/25902/25903
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-07T19:03:19.305309-05:00'
+  - url: https://www.stnj.org/events/detail/seung-hyeon-baek-studio-2027
+    ok: true
+    status_code: 406
+    checked_at: '2026-12-07T19:03:19.571372-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-07T19:03:19.305283-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

@@ -46,9 +46,9 @@ validation:
   - url: https://events.sulekha.com/sultans-of-sufi-ft-majid-ali-sur-sagar-at-melrose-ballroom_event-in_new-york-ny_402802
     ok: true
     status_code: 200
-    checked_at: '2026-12-07T16:48:25.911336-05:00'
+    checked_at: '2026-12-07T19:03:19.040207-05:00'
   problems: []
-  validated_at: '2026-12-07T16:48:25.911332-05:00'
+  validated_at: '2026-12-07T19:03:19.040201-05:00'
 curated:
   forms: []
   traditions: []

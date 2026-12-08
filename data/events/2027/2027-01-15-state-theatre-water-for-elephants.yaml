@@ -1,0 +1,59 @@
+id: 2027-01-15-state-theatre-water-for-elephants
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Water for Elephants
+  start: '2027-01-15T19:30:00-05:00'
+  end: '2027-01-17T13:00:00-05:00'
+  additional_dates: []
+  venue: State Theatre New Jersey
+  address: 15 Livingston Avenue, New Brunswick
+  region: new_jersey
+  price_min: 52.0
+  price_max: 52.0
+  is_free: false
+  price_note: ''
+  info_url: https://www.stnj.org/events/detail/water-for-elephants-2027
+  ticket_url: https://my.stnj.org/overview/24979
+  description_snippet: “Many wonders await audiences in this gorgeously imaginative Broadway musical.”—The
+    New York TimesThe critically-acclaimed bestselling novel comes to “thrilling, dazzling” life (Time
+    Out New York) in a unique, spectacle-filled new musical! Hailed as a Critic’s Pick, The New York Times
+    calls it “stunning, emotional, heart-filled and gorgeously imaginative.” After losing what matters
+    most, a young man jumps a moving train unsure of where the road will take him and finds a new home
+    with the remarkable crew of a traveling circus, and a life—and love—beyond his wildest dreams. Seen
+    through the e
+  content_hash: de397d98bd09c308
+  sources:
+  - source_id: state_theatre_nj
+    url: https://www.stnj.org/events/detail/water-for-elephants-2027
+    first_seen: '2026-12-08'
+    last_seen: '2026-12-08'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.stnj.org/events/detail/water-for-elephants-2027
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-07T19:03:19.629257-05:00'
+  - url: https://my.stnj.org/overview/24979
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-07T19:03:19.644326-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-07T19:03:19.629231-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

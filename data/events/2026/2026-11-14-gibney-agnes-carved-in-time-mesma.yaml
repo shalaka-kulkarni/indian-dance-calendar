@@ -52,9 +52,9 @@ validation:
   - url: https://www.zeffy.com/en-US/ticketing/carved-in-time
     ok: true
     status_code: 403
-    checked_at: '2026-12-07T16:48:23.384519-05:00'
+    checked_at: '2026-12-07T19:03:15.532028-05:00'
   problems: []
-  validated_at: '2026-12-07T16:48:23.384513-05:00'
+  validated_at: '2026-12-07T19:03:15.532021-05:00'
 curated:
   forms:
   - bharatanatyam

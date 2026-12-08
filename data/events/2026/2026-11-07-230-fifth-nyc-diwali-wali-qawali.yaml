@@ -46,9 +46,9 @@ validation:
   - url: https://events.sulekha.com/nyc-diwali-wali-qawali-ft-majid-ali-khan-at-230-fifth-ave_event-in_new-york-ny_402657
     ok: true
     status_code: 200
-    checked_at: '2026-12-07T16:48:21.026129-05:00'
+    checked_at: '2026-12-07T19:03:11.947986-05:00'
   problems: []
-  validated_at: '2026-12-07T16:48:21.026124-05:00'
+  validated_at: '2026-12-07T19:03:11.947978-05:00'
 curated:
   forms: []
   traditions: []
