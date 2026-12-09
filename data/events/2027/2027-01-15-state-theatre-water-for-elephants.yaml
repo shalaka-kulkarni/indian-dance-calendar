@@ -28,7 +28,7 @@ scraped:
   - source_id: state_theatre_nj
     url: https://www.stnj.org/events/detail/water-for-elephants-2027
     first_seen: '2026-12-08'
-    last_seen: '2026-12-08'
+    last_seen: '2026-12-09'
 ai:
   relevant: false
   kind: performance

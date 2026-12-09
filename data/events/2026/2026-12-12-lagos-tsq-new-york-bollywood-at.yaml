@@ -1,0 +1,49 @@
+id: 2026-12-12-lagos-tsq-new-york-bollywood-at
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 'New York: Bollywood at Times Square at Lagos'
+  start: '2026-12-12T22:00:00-05:00'
+  end: '2026-12-13T03:00:00-05:00'
+  additional_dates: []
+  venue: Lagos TSQ
+  address: 727 7th Avenue, New York, NY
+  region: manhattan
+  price_min: 19.99
+  price_max: 19.99
+  is_free: false
+  price_note: ''
+  info_url: https://events.sulekha.com/new-york-bollywood-at-times-square-at-lagos_event-in_new-york-ny_403159
+  ticket_url: https://events.sulekha.com/new-york-bollywood-at-times-square-at-lagos_event-in_new-york-ny_403159
+  description_snippet: 'New York: Bollywood At Times Square At Lagos'
+  content_hash: 174b27d91bcb0bde
+  sources:
+  - source_id: sulekha
+    url: https://events.sulekha.com/new-york-bollywood-at-times-square-at-lagos_event-in_new-york-ny_403159
+    first_seen: '2026-12-09'
+    last_seen: '2026-12-09'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://events.sulekha.com/new-york-bollywood-at-times-square-at-lagos_event-in_new-york-ny_403159
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-09T16:46:55.411864-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-09T16:46:55.411841-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

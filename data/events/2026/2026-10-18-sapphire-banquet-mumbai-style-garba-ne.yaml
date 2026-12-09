@@ -47,9 +47,9 @@ validation:
   - url: https://events.sulekha.com/mumbai-style-garba-ne-dandiya-night-in-newyork_event-in_hicksville-ny_401828
     ok: true
     status_code: 200
-    checked_at: '2026-12-09T15:52:54.232727-05:00'
+    checked_at: '2026-12-09T16:46:46.527779-05:00'
   problems: []
-  validated_at: '2026-12-09T15:52:54.232722-05:00'
+  validated_at: '2026-12-09T16:46:46.527772-05:00'
 curated:
   forms: []
   traditions: []

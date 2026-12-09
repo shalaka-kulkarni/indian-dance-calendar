@@ -22,7 +22,7 @@ scraped:
   - source_id: ninety_second_y
     url: https://www.92ny.org/event/a-writer-in-the-kitchen-celebrating-laurie-colwin
     first_seen: '2026-12-04'
-    last_seen: '2026-12-08'
+    last_seen: '2026-12-09'
 ai:
   relevant: false
   kind: performance

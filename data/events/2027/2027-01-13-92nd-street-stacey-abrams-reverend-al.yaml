@@ -1,0 +1,54 @@
+id: 2027-01-13-92nd-street-stacey-abrams-reverend-al
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 'Stacey Abrams, Reverend Al Sharpton and Rabbi David Ingber with Lauren Leader: Faith, Politics,
+    and the American Way'
+  start: '2027-01-13T20:00:00-05:00'
+  additional_dates: []
+  venue: 92nd Street Y, New York – Buttenwieser Hall at The Arnhold Center
+  address: 1395 Lexington Ave, New York, NY
+  region: manhattan
+  price_min: 40.0
+  price_max: 40.0
+  is_free: false
+  price_note: ''
+  info_url: https://www.92ny.org/event/faith-politics-and-the-american-way
+  ticket_url: https://seats.92ny.org/single/211977
+  description_snippet: Stacey Abrams, Rev. Al Sharpton, and Rabbi David Ingber join Lauren Leader to discuss
+    what unites neighbors who vote differently.
+  content_hash: 5719340d03db78ce
+  sources:
+  - source_id: ninety_second_y
+    url: https://www.92ny.org/event/faith-politics-and-the-american-way
+    first_seen: '2026-12-09'
+    last_seen: '2026-12-09'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://seats.92ny.org/single/211977
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-09T16:46:56.040158-05:00'
+  - url: https://www.92ny.org/event/faith-politics-and-the-american-way
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-09T16:46:57.514910-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-09T16:46:56.040137-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

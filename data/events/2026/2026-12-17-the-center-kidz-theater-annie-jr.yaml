@@ -24,7 +24,7 @@ scraped:
   - source_id: center_at_west_park
     url: https://www.centeratwestpark.org/calendar/2026/12/17/kidz-theater-annie-jr
     first_seen: '2026-12-03'
-    last_seen: '2026-12-08'
+    last_seen: '2026-12-09'
 ai:
   relevant: false
   kind: performance

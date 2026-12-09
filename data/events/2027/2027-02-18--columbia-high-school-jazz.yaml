@@ -1,0 +1,53 @@
+id: 2027-02-18--columbia-high-school-jazz
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Columbia High School Jazz Ensemble Finale Presented by SOPAC
+  start: '2027-02-18T00:00:00-05:00'
+  additional_dates: []
+  venue: ''
+  address: ''
+  region: new_jersey
+  is_free: false
+  price_note: ''
+  info_url: https://www.sopacnow.org/events/columbia-high-school-jazz-ensemble-finale-27/
+  ticket_url: ''
+  description_snippet: Columbia High School Jazz Ensemble Finale Presented by SOPAC THU, FEB 18, 2027
+    at 7:00 PM Buy Tickets Join us for an evening of live jazz featuring the Columbia High School Jazz
+    Ensemble. Students have been honing their skills alongside some of jazz’s most celebrated artists.
+    This performance highlights the hard work of the students and their director, Peter Bauer, emphasizing
+    the vital role of arts education in nurturing young musicians. Thanks to the generous support of the
+    CHS Cougar Boosters and SOPA’s Arts in Education programs which provide valuable opportunities for
+    local youth. We look
+  content_hash: 32b8e4f42fd1923b
+  sources:
+  - source_id: sopac
+    url: https://www.sopacnow.org/events/columbia-high-school-jazz-ensemble-finale-27/
+    first_seen: '2026-12-09'
+    last_seen: '2026-12-09'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.sopacnow.org/events/columbia-high-school-jazz-ensemble-finale-27/
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-09T16:47:05.196395-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-09T16:47:05.196375-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}
