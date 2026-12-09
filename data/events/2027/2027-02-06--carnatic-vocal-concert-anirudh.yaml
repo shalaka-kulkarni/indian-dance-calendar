@@ -55,10 +55,10 @@ validation:
   - url: https://chhandayan.org/calendar/2027/2/6/carnatic-vocal-concert-anirudh-rangaswamy
     ok: true
     status_code: 200
-    checked_at: '2026-12-07T19:03:20.177434-05:00'
+    checked_at: '2026-12-09T15:53:03.512817-05:00'
   problems:
   - no price information
-  validated_at: '2026-12-07T19:03:20.177409-05:00'
+  validated_at: '2026-12-09T15:53:03.512800-05:00'
 curated:
   forms: []
   traditions: []

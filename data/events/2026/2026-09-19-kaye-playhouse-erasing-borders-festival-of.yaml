@@ -59,9 +59,9 @@ validation:
   - url: https://iaac.us/dance/
     ok: true
     status_code: 200
-    checked_at: '2026-12-07T19:03:00.079057-05:00'
+    checked_at: '2026-12-09T15:52:42.630157-05:00'
   problems: []
-  validated_at: '2026-12-07T19:03:00.079050-05:00'
+  validated_at: '2026-12-09T15:52:42.630150-05:00'
 curated:
   forms:
   - bharatanatyam
