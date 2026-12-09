@@ -1,5 +1,5 @@
 id: 2027-02-17-92nd-street-scott-schomburg-the-lost
-status: needs_attention
+status: rejected
 was_published: false
 needs_recheck: false
 scraped:
@@ -23,28 +23,33 @@ scraped:
     url: https://www.92ny.org/event/scott-schomburg-the-lost-years-of-joseph-mitchell
     first_seen: '2026-12-09'
     last_seen: '2026-12-09'
+ai:
+  relevant: false
+  kind: talk
+  art_form: dance
+  traditions: []
+  forms: []
+  music_styles: []
+  presenter_type: unknown
+  confidence: high
+  reasoning: 'Not Indian dance or music: literary talk about a New Yorker writer.'
+  model: claude-opus-5-5
+  classified_at: '2026-12-09'
 validation:
   passed: false
   checks:
     has_info_url: true
     specific_url: true
-    links_live: true
+    links_live: false
     date_valid: true
     price_known: true
     in_metro: true
     classified: false
-  link_checks:
-  - url: https://seats.92ny.org/single/211973
-    ok: true
-    status_code: 200
-    checked_at: '2026-12-09T16:47:02.375016-05:00'
-  - url: https://www.92ny.org/event/scott-schomburg-the-lost-years-of-joseph-mitchell
-    ok: true
-    status_code: 200
-    checked_at: '2026-12-09T16:47:02.482183-05:00'
+  link_checks: []
   problems:
-  - not yet classified (no API key run)
-  validated_at: '2026-12-09T16:47:02.374991-05:00'
+  - links not yet verified (offline run)
+  - classified not-relevant
+  validated_at: '2026-12-09T17:52:35.712738-05:00'
 curated:
   forms: []
   traditions: []

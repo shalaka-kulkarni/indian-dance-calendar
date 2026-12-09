@@ -1,5 +1,5 @@
 id: 2026-12-12-lagos-tsq-new-york-bollywood-at
-status: needs_attention
+status: rejected
 was_published: false
 needs_recheck: false
 scraped:
@@ -23,24 +23,34 @@ scraped:
     url: https://events.sulekha.com/new-york-bollywood-at-times-square-at-lagos_event-in_new-york-ny_403159
     first_seen: '2026-12-09'
     last_seen: '2026-12-09'
+ai:
+  relevant: false
+  kind: other
+  art_form: dance
+  traditions: []
+  forms: []
+  music_styles: []
+  presenter_type: unknown
+  confidence: high
+  reasoning: 'Not an Indian dance or music performance: late-night Bollywood club night at a bar (10pm
+    to 3am).'
+  model: claude-opus-5-5
+  classified_at: '2026-12-09'
 validation:
   passed: false
   checks:
     has_info_url: true
     specific_url: true
-    links_live: true
+    links_live: false
     date_valid: true
     price_known: true
     in_metro: true
     classified: false
-  link_checks:
-  - url: https://events.sulekha.com/new-york-bollywood-at-times-square-at-lagos_event-in_new-york-ny_403159
-    ok: true
-    status_code: 200
-    checked_at: '2026-12-09T16:46:55.411864-05:00'
+  link_checks: []
   problems:
-  - not yet classified (no API key run)
-  validated_at: '2026-12-09T16:46:55.411841-05:00'
+  - links not yet verified (offline run)
+  - classified not-relevant
+  validated_at: '2026-12-09T17:52:35.692070-05:00'
 curated:
   forms: []
   traditions: []
