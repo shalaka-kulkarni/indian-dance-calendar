@@ -25,7 +25,7 @@ scraped:
   - source_id: sopac
     url: https://www.sopacnow.org/events/columbia-high-school-jazz-ensemble-finale-27/
     first_seen: '2026-12-09'
-    last_seen: '2026-12-09'
+    last_seen: '2026-12-10'
 ai:
   relevant: false
   kind: performance

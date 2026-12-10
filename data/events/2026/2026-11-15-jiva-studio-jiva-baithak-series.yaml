@@ -47,9 +47,9 @@ validation:
   - url: https://jivaperformingarts.org/event/jiva-baithak-series/
     ok: true
     status_code: 502
-    checked_at: '2026-12-09T17:53:27.337400-05:00'
+    checked_at: '2026-12-09T20:06:33.054578-05:00'
   problems: []
-  validated_at: '2026-12-09T17:53:27.337393-05:00'
+  validated_at: '2026-12-09T20:06:33.054571-05:00'
 curated:
   forms: []
   traditions: []

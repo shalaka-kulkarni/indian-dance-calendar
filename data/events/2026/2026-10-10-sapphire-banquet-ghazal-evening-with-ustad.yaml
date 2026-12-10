@@ -46,9 +46,9 @@ validation:
   - url: https://events.sulekha.com/ghazal-evening-with-ustad-hamid-ali-khan-living-legend-of-patiala-gharana_event-in_hicksville-ny_402118
     ok: true
     status_code: 200
-    checked_at: '2026-12-09T17:53:18.556647-05:00'
+    checked_at: '2026-12-09T20:06:21.478195-05:00'
   problems: []
-  validated_at: '2026-12-09T17:53:18.556640-05:00'
+  validated_at: '2026-12-09T20:06:21.478190-05:00'
 curated:
   forms: []
   traditions: []

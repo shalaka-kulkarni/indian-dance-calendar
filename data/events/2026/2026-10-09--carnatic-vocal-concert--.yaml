@@ -49,9 +49,9 @@ validation:
   - url: https://chhandayan.org/calendar/2026/10/9/carnatic-vocal-concert-chandralekha-gangavarpu
     ok: true
     status_code: 200
-    checked_at: '2026-12-09T17:53:18.243299-05:00'
+    checked_at: '2026-12-09T20:06:20.791862-05:00'
   problems: []
-  validated_at: '2026-12-09T17:53:18.243293-05:00'
+  validated_at: '2026-12-09T20:06:20.791855-05:00'
 curated:
   forms: []
   traditions: []

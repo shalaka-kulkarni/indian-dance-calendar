@@ -23,7 +23,7 @@ scraped:
   - source_id: ninety_second_y
     url: https://www.92ny.org/event/walter-isaacson-on-marie-curie-radioactive
     first_seen: '2026-12-07'
-    last_seen: '2026-12-09'
+    last_seen: '2026-12-10'
 ai:
   relevant: false
   kind: performance
