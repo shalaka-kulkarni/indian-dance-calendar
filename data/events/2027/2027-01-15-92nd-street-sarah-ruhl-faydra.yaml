@@ -1,0 +1,53 @@
+id: 2027-01-15-92nd-street-sarah-ruhl-faydra
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 'Sarah Ruhl: Faydra'
+  start: '2027-01-15T20:00:00-05:00'
+  additional_dates: []
+  venue: 92nd Street Y, New York – Warburg Lounge
+  address: 1395 Lexington Ave, New York, NY
+  region: manhattan
+  price_min: 30.0
+  price_max: 30.0
+  is_free: false
+  price_note: ''
+  info_url: https://www.92ny.org/event/sarah-ruhl-faydra
+  ticket_url: https://seats.92ny.org/single/212008
+  description_snippet: Hear cast members read from Faydra before its world premiere. Then join Sarah Ruhl
+    for a conversation about Greek myth, desire, and who decides our fate.
+  content_hash: c3e21898edfd0c16
+  sources:
+  - source_id: ninety_second_y
+    url: https://www.92ny.org/event/sarah-ruhl-faydra
+    first_seen: '2026-12-11'
+    last_seen: '2026-12-11'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://seats.92ny.org/single/212008
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-11T16:47:05.613220-05:00'
+  - url: https://www.92ny.org/event/sarah-ruhl-faydra
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-11T16:47:05.694868-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-11T16:47:05.613203-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

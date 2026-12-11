@@ -1,0 +1,49 @@
+id: 2026-12-31-hk-hall-dream-bollywood-nyc-nye
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Dream Bollywood NYC – NYE 2027 | New York City
+  start: '2026-12-31T21:30:00-05:00'
+  end: '2027-01-01T02:00:00-05:00'
+  additional_dates: []
+  venue: HK Hall NYC
+  address: 605 West 48th Street, New York, NY
+  region: manhattan
+  price_min: 30.0
+  price_max: 30.0
+  is_free: false
+  price_note: ''
+  info_url: https://events.sulekha.com/dream-bollywood-nyc-nye-2027-new-york-city_event-in_new-york-ny_403202
+  ticket_url: https://events.sulekha.com/dream-bollywood-nyc-nye-2027-new-york-city_event-in_new-york-ny_403202
+  description_snippet: Dream Bollywood Nyc – Nye 2027 | New York City
+  content_hash: bc2e43d570e85512
+  sources:
+  - source_id: sulekha
+    url: https://events.sulekha.com/dream-bollywood-nyc-nye-2027-new-york-city_event-in_new-york-ny_403202
+    first_seen: '2026-12-11'
+    last_seen: '2026-12-11'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://events.sulekha.com/dream-bollywood-nyc-nye-2027-new-york-city_event-in_new-york-ny_403202
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-11T16:47:02.728284-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-11T16:47:02.728267-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

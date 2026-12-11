@@ -23,7 +23,7 @@ scraped:
   - source_id: ninety_second_y
     url: https://www.92ny.org/event/los-angeles-guitar-quartet-featuring-luciana-souza
     first_seen: '2026-11-30'
-    last_seen: '2026-12-04'
+    last_seen: '2026-12-11'
 ai:
   relevant: false
   kind: performance

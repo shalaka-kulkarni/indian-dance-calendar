@@ -1,0 +1,54 @@
+id: 2027-04-15-92nd-street-david-russell-guitar
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: David Russell, guitar
+  start: '2027-04-15T19:30:00-04:00'
+  additional_dates: []
+  venue: 92nd Street Y, New York – Geffen Stage at Kaufmann Concert Hall Enter on 92nd St. between Lexington
+    & 3rd Ave.
+  address: 1395 Lexington Ave, New York, NY
+  region: manhattan
+  price_min: 45.0
+  price_max: 45.0
+  is_free: false
+  price_note: ''
+  info_url: https://www.92ny.org/event/david-russell
+  ticket_url: https://seats.92ny.org/single/210613
+  description_snippet: Grammy-winning classical guitarist David Russell returns to 92NY’s Art of the Guitar
+    with a program to be announced.
+  content_hash: 52f6de99d4112f0e
+  sources:
+  - source_id: ninety_second_y
+    url: https://www.92ny.org/event/david-russell
+    first_seen: '2026-12-11'
+    last_seen: '2026-12-11'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.92ny.org/event/david-russell
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-11T16:47:06.501385-05:00'
+  - url: https://seats.92ny.org/single/210613
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-11T16:47:06.614318-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-11T16:47:06.501368-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

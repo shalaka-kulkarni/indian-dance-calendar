@@ -1,0 +1,53 @@
+id: 2027-03-30-92nd-street-lesley-mm-blume-the
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 'Lesley M.M. Blume: The Manson Murders and A Devil’s Bargain'
+  start: '2027-03-30T19:30:00-04:00'
+  additional_dates: []
+  venue: 92nd Street Y, New York – Warburg Lounge
+  address: 1395 Lexington Ave, New York, NY
+  region: manhattan
+  price_min: 30.0
+  price_max: 30.0
+  is_free: false
+  price_note: ''
+  info_url: https://www.92ny.org/event/lesley-m-m-blume-a-devil-s-bargain
+  ticket_url: https://seats.92ny.org/single/212012
+  description_snippet: Join Lesley M.M. Blume for the launch of A Devil’s Bargain , the story of Joan
+    Didion, Truman Capote, and the race to write the Manson book.
+  content_hash: 8c1f97e45a2871cf
+  sources:
+  - source_id: ninety_second_y
+    url: https://www.92ny.org/event/lesley-m-m-blume-a-devil-s-bargain
+    first_seen: '2026-12-11'
+    last_seen: '2026-12-11'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.92ny.org/event/lesley-m-m-blume-a-devil-s-bargain
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-11T16:47:06.219801-05:00'
+  - url: https://seats.92ny.org/single/212012
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-11T16:47:06.390948-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-11T16:47:06.219782-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

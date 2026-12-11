@@ -1,0 +1,47 @@
+id: 2026-12-17-arts-on-the-nutcracker-suite
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: The Nutcracker Suite
+  start: '2026-12-17T19:00:00-05:00'
+  additional_dates: []
+  venue: Arts on Site
+  address: ''
+  region: manhattan
+  is_free: false
+  price_note: ''
+  info_url: https://www.artsonsite.org/tickets
+  ticket_url: ''
+  description_snippet: The Nutcracker Suite Arts on Site Thu. December, 17 @ 7:00pm (+ 3 more)
+  content_hash: b174fc25555a6b3d
+  sources:
+  - source_id: dance_enthusiast
+    url: https://www.dance-enthusiast.com/dance-listings/events/view/The-Nutcracker-Suite-2026-12-17_20
+    first_seen: '2026-12-11'
+    last_seen: '2026-12-11'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.artsonsite.org/tickets
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-11T16:47:02.656363-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-11T16:47:02.656345-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

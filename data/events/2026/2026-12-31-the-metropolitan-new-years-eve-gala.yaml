@@ -22,7 +22,7 @@ scraped:
   - source_id: sulekha
     url: https://events.sulekha.com/new-year-s-eve-gala-2027-at-the-metropolitan_event-in_glen-cove-ny_403063
     first_seen: '2026-11-30'
-    last_seen: '2026-12-10'
+    last_seen: '2026-12-11'
 ai:
   relevant: false
   kind: performance

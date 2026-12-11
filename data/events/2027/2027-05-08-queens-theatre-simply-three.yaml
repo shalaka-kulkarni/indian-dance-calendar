@@ -19,7 +19,7 @@ scraped:
   - source_id: queens_theatre
     url: https://queenstheatre.org/events/simply-three-ts3c
     first_seen: '2026-12-07'
-    last_seen: '2026-12-10'
+    last_seen: '2026-12-11'
 ai:
   relevant: false
   kind: performance

@@ -21,7 +21,7 @@ scraped:
   - source_id: joyce
     url: https://www.joyce.org/performances/sergio-bernal-dance-company-nsbf
     first_seen: '2026-12-07'
-    last_seen: '2026-12-10'
+    last_seen: '2026-12-11'
 ai:
   relevant: false
   kind: performance

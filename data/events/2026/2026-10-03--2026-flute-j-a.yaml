@@ -43,9 +43,9 @@ validation:
   - url: https://www.cmana.org/etn/2026-flute-j-a-jayant/
     ok: true
     status_code: 200
-    checked_at: '2026-12-09T20:06:19.170238-05:00'
+    checked_at: '2026-12-11T16:46:48.389676-05:00'
   problems: []
-  validated_at: '2026-12-09T20:06:19.170232-05:00'
+  validated_at: '2026-12-11T16:46:48.389670-05:00'
 curated:
   forms: []
   traditions: []

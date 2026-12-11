@@ -21,7 +21,7 @@ scraped:
   - source_id: ninety_second_y
     url: https://www.92ny.org/event/shabbat-b-ivrit
     first_seen: '2026-08-28'
-    last_seen: '2026-11-16'
+    last_seen: '2026-12-11'
 validation:
   passed: false
   checks:
@@ -33,18 +33,18 @@ validation:
     in_metro: true
     classified: false
   link_checks:
-  - url: https://www.92ny.org/event/shabbat-b-ivrit
-    ok: true
-    status_code: 200
-    checked_at: '2026-11-16T15:53:18.703266-05:00'
   - url: https://seats.92ny.org/single/211217
     ok: true
     status_code: 200
-    checked_at: '2026-11-16T15:53:18.802409-05:00'
+    checked_at: '2026-12-11T16:45:51.714573-05:00'
+  - url: https://www.92ny.org/event/shabbat-b-ivrit
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-11T16:45:51.799535-05:00'
   problems:
   - event date 2026-09-18 is in the past
   - not yet classified (no API key run)
-  validated_at: '2026-11-16T15:53:18.703257-05:00'
+  validated_at: '2026-12-11T16:45:51.714563-05:00'
 curated:
   forms: []
   traditions: []

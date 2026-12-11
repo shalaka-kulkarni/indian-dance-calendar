@@ -1,0 +1,53 @@
+id: 2027-01-11-92nd-street-florence-fabricant-salty-not
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 'Florence Fabricant — Salty, Not Sweet: A Life in the Food World'
+  start: '2027-01-11T19:30:00-05:00'
+  additional_dates: []
+  venue: 92nd Street Y, New York – Buttenwieser Hall at The Arnhold Center
+  address: 1395 Lexington Ave, New York, NY
+  region: manhattan
+  price_min: 40.0
+  price_max: 40.0
+  is_free: false
+  price_note: ''
+  info_url: https://www.92ny.org/event/florence-fabricant
+  ticket_url: https://seats.92ny.org/single/212023
+  description_snippet: 'Legendary New York Times food and wine writer Florence Fabricant talks about her
+    new memoir, Salty, Not Sweet: A Life in the Food World .'
+  content_hash: 2a6e2f7e2b94e2cd
+  sources:
+  - source_id: ninety_second_y
+    url: https://www.92ny.org/event/florence-fabricant
+    first_seen: '2026-12-11'
+    last_seen: '2026-12-11'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.92ny.org/event/florence-fabricant
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-11T16:47:02.946943-05:00'
+  - url: https://seats.92ny.org/single/212023
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-11T16:47:04.942421-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-11T16:47:02.946927-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

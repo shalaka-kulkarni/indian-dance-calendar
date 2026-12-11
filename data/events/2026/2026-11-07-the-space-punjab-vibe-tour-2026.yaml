@@ -44,9 +44,9 @@ validation:
   - url: https://events.sulekha.com/punjab-vibe-tour-2026-with-sahil-khan-live-in-concert_event-in_westbury-ny_402316
     ok: true
     status_code: 200
-    checked_at: '2026-12-09T20:06:31.366119-05:00'
+    checked_at: '2026-12-11T16:46:59.235377-05:00'
   problems: []
-  validated_at: '2026-12-09T20:06:31.366112-05:00'
+  validated_at: '2026-12-11T16:46:59.235371-05:00'
 curated:
   forms: []
   traditions: []

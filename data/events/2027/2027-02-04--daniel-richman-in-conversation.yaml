@@ -1,0 +1,48 @@
+id: 2027-02-04--daniel-richman-in-conversation
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 'Daniel Richman in Conversation with Quinta Jurecic: Fragile Authority'
+  start: '2027-02-04T19:00:00-05:00'
+  additional_dates: []
+  venue: ''
+  address: ''
+  region: manhattan
+  is_free: false
+  price_note: ''
+  info_url: https://www.92ny.org/event/daniel-richman-with-quinta-jurecic
+  ticket_url: ''
+  description_snippet: Daniel Richman discusses his new book, Fragile Authority , with The Atlantic ’s
+    Quinta Jurecic.
+  content_hash: f090bab80c852a11
+  sources:
+  - source_id: ninety_second_y
+    url: https://www.92ny.org/event/daniel-richman-with-quinta-jurecic
+    first_seen: '2026-12-11'
+    last_seen: '2026-12-11'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.92ny.org/event/daniel-richman-with-quinta-jurecic
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-11T16:47:05.817516-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-11T16:47:05.817499-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}
