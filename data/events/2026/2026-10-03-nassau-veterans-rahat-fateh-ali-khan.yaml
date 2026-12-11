@@ -43,9 +43,9 @@ validation:
   - url: https://www.ticketmaster.com/rahat-fateh-ali-khan-uniondale-new-york-10-03-2026/event/00006486D4A6C91E
     ok: true
     status_code: 403
-    checked_at: '2026-12-11T16:46:49.182844-05:00'
+    checked_at: '2026-12-11T16:48:18.495647-05:00'
   problems: []
-  validated_at: '2026-12-11T16:46:49.182838-05:00'
+  validated_at: '2026-12-11T16:48:18.495641-05:00'
 curated:
   forms: []
   art_form: music

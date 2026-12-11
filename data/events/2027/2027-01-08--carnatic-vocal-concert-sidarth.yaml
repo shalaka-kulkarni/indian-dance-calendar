@@ -54,10 +54,10 @@ validation:
   - url: https://chhandayan.org/calendar/2027/1/8/carnatic-vocal-concert-sidarth-kaushik
     ok: true
     status_code: 200
-    checked_at: '2026-12-11T16:47:02.852616-05:00'
+    checked_at: '2026-12-11T16:48:29.708626-05:00'
   problems:
   - no price information
-  validated_at: '2026-12-11T16:47:02.852599-05:00'
+  validated_at: '2026-12-11T16:48:29.708608-05:00'
 curated:
   forms: []
   traditions: []

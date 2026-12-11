@@ -48,9 +48,9 @@ validation:
   - url: https://www.njpac.org/event/aum-dance-creations/
     ok: true
     status_code: 200
-    checked_at: '2026-12-11T16:46:17.661347-05:00'
+    checked_at: '2026-12-11T16:48:06.324361-05:00'
   problems: []
-  validated_at: '2026-12-11T16:46:17.661343-05:00'
+  validated_at: '2026-12-11T16:48:06.324354-05:00'
 curated:
   forms:
   - bollywood

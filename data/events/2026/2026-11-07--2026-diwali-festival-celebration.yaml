@@ -48,9 +48,9 @@ validation:
   - url: https://chhandayan.org/calendar/2023/11/5/dewali-festival-celebration-in-virginia-db3ge-ml6kj
     ok: true
     status_code: 200
-    checked_at: '2026-12-11T16:46:57.159529-05:00'
+    checked_at: '2026-12-11T16:48:24.861654-05:00'
   problems: []
-  validated_at: '2026-12-11T16:46:57.159523-05:00'
+  validated_at: '2026-12-11T16:48:24.861647-05:00'
 curated:
   forms: []
   traditions: []
