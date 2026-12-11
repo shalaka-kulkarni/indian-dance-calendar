@@ -1,5 +1,5 @@
 id: 2027-01-12-92nd-street-hadley-vlahos-fairley-rn
-status: needs_attention
+status: rejected
 was_published: false
 needs_recheck: false
 scraped:
@@ -23,28 +23,33 @@ scraped:
     url: https://www.92ny.org/event/hadley-vlahos-fairley-with-laura-lynne-jackson
     first_seen: '2026-12-11'
     last_seen: '2026-12-11'
+ai:
+  relevant: false
+  kind: talk
+  art_form: dance
+  traditions: []
+  forms: []
+  music_styles: []
+  presenter_type: unknown
+  confidence: high
+  reasoning: 'Not Indian dance or music: author talk on grief and letting go.'
+  model: claude-opus-5-5
+  classified_at: '2026-12-11'
 validation:
   passed: false
   checks:
     has_info_url: true
     specific_url: true
-    links_live: true
+    links_live: false
     date_valid: true
     price_known: true
     in_metro: true
     classified: false
-  link_checks:
-  - url: https://www.92ny.org/event/hadley-vlahos-fairley-with-laura-lynne-jackson
-    ok: true
-    status_code: 200
-    checked_at: '2026-12-11T16:47:05.411127-05:00'
-  - url: https://seats.92ny.org/single/212027
-    ok: true
-    status_code: 200
-    checked_at: '2026-12-11T16:47:05.505392-05:00'
+  link_checks: []
   problems:
-  - not yet classified (no API key run)
-  validated_at: '2026-12-11T16:47:05.411108-05:00'
+  - links not yet verified (offline run)
+  - classified not-relevant
+  validated_at: '2026-12-11T16:47:42.758244-05:00'
 curated:
   forms: []
   traditions: []

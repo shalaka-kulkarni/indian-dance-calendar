@@ -1,5 +1,5 @@
 id: 2027-01-11-92nd-street-florence-fabricant-salty-not
-status: needs_attention
+status: rejected
 was_published: false
 needs_recheck: false
 scraped:
@@ -23,28 +23,33 @@ scraped:
     url: https://www.92ny.org/event/florence-fabricant
     first_seen: '2026-12-11'
     last_seen: '2026-12-11'
+ai:
+  relevant: false
+  kind: talk
+  art_form: dance
+  traditions: []
+  forms: []
+  music_styles: []
+  presenter_type: unknown
+  confidence: high
+  reasoning: 'Not Indian dance or music: food writer''s memoir talk.'
+  model: claude-opus-5-5
+  classified_at: '2026-12-11'
 validation:
   passed: false
   checks:
     has_info_url: true
     specific_url: true
-    links_live: true
+    links_live: false
     date_valid: true
     price_known: true
     in_metro: true
     classified: false
-  link_checks:
-  - url: https://www.92ny.org/event/florence-fabricant
-    ok: true
-    status_code: 200
-    checked_at: '2026-12-11T16:47:02.946943-05:00'
-  - url: https://seats.92ny.org/single/212023
-    ok: true
-    status_code: 200
-    checked_at: '2026-12-11T16:47:04.942421-05:00'
+  link_checks: []
   problems:
-  - not yet classified (no API key run)
-  validated_at: '2026-12-11T16:47:02.946927-05:00'
+  - links not yet verified (offline run)
+  - classified not-relevant
+  validated_at: '2026-12-11T16:47:42.754559-05:00'
 curated:
   forms: []
   traditions: []
