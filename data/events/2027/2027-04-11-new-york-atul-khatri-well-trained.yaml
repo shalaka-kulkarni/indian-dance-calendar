@@ -22,7 +22,7 @@ scraped:
   - source_id: sulekha
     url: https://events.sulekha.com/atul-khatri-well-trained-stand-up-comedy-show-in_event-in_new-york-ny_403122
     first_seen: '2026-12-04'
-    last_seen: '2026-12-11'
+    last_seen: '2026-12-12'
 ai:
   relevant: false
   kind: performance

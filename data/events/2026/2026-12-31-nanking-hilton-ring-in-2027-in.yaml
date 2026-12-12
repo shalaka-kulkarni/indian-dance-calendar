@@ -1,0 +1,49 @@
+id: 2026-12-31-nanking-hilton-ring-in-2027-in
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Ring in 2027 in Style
+  start: '2026-12-31T20:00:00-05:00'
+  end: '2027-01-01T01:00:00-05:00'
+  additional_dates: []
+  venue: Nanking Hilton
+  address: 598 Broadhollow Road, Melville, NY
+  region: long_island
+  price_min: 65.0
+  price_max: 65.0
+  is_free: false
+  price_note: ''
+  info_url: https://events.sulekha.com/ring-in-2027-in-style_event-in_melville-ny_403224
+  ticket_url: https://events.sulekha.com/ring-in-2027-in-style_event-in_melville-ny_403224
+  description_snippet: Ring In 2027 In Style
+  content_hash: d99845e5e315a563
+  sources:
+  - source_id: sulekha
+    url: https://events.sulekha.com/ring-in-2027-in-style_event-in_melville-ny_403224
+    first_seen: '2026-12-12'
+    last_seen: '2026-12-12'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://events.sulekha.com/ring-in-2027-in-style_event-in_melville-ny_403224
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-11T22:37:33.434739-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-11T22:37:33.434712-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

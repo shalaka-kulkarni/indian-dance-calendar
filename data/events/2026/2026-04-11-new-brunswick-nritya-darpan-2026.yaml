@@ -48,9 +48,9 @@ validation:
   - url: https://newsindiatimes.com/nritya-darpans-sold-out-show-highlights-emerging-established-artists/
     ok: true
     status_code: 200
-    checked_at: '2026-12-11T16:48:05.091127-05:00'
+    checked_at: '2026-12-11T22:37:01.393117-05:00'
   problems: []
-  validated_at: '2026-12-11T16:48:05.091120-05:00'
+  validated_at: '2026-12-11T22:37:01.393109-05:00'
 curated:
   forms:
   - kathak

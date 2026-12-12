@@ -48,9 +48,9 @@ validation:
   - url: https://www.carnegiehall.org/Calendar/2026/07/05/All-Indian-Dance-Festival-2026-0200PM
     ok: true
     status_code: 403
-    checked_at: '2026-12-11T16:48:07.141362-05:00'
+    checked_at: '2026-12-11T22:37:07.124821-05:00'
   problems: []
-  validated_at: '2026-12-11T16:48:07.141357-05:00'
+  validated_at: '2026-12-11T22:37:07.124812-05:00'
 curated:
   forms:
   - bharatanatyam
