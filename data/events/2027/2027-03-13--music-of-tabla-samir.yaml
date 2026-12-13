@@ -54,10 +54,10 @@ validation:
   - url: https://chhandayan.org/calendar/2025/3/15/music-of-tabla-samir-chatterjee-yhby6-cbc2l
     ok: true
     status_code: 200
-    checked_at: '2026-12-11T22:37:33.649755-05:00'
+    checked_at: '2026-12-12T23:29:58.275506-05:00'
   problems:
   - no price information
-  validated_at: '2026-12-11T22:37:33.649731-05:00'
+  validated_at: '2026-12-12T23:29:58.275479-05:00'
 curated:
   forms: []
   traditions: []

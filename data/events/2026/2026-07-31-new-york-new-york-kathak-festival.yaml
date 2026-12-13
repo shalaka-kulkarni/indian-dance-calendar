@@ -45,9 +45,9 @@ validation:
   - url: https://newyorklivearts.org/event/new-york-kathak-festival-2026/
     ok: true
     status_code: 200
-    checked_at: '2026-12-11T22:37:07.899534-05:00'
+    checked_at: '2026-12-12T23:29:28.104434-05:00'
   problems: []
-  validated_at: '2026-12-11T22:37:07.899526-05:00'
+  validated_at: '2026-12-12T23:29:28.104408-05:00'
 curated:
   forms:
   - kathak
