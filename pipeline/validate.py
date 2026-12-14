@@ -19,6 +19,7 @@ problem list attached, and the healthcheck surfaces the queue as a report.
 
 from __future__ import annotations
 
+import weakref
 from datetime import datetime
 from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
@@ -56,6 +57,14 @@ BLOCKING_CHECKS = (
 # listings, which is a worse failure than keeping a link we could not re-verify.
 GONE_CODES = {404, 410}
 
+# Hosts that timed out on both tries, remembered per client (one client per
+# run). A host that stalls once stalls for every link on it, and each costs two
+# full timeouts: on 14 Dec 2026 Sulekha stalled from GitHub's runners and its
+# ~20 archive links turned a one-minute publish run into thirteen minutes, close
+# to the job's time limit. Later links on a stalled host are recorded as
+# unknown without trying, which is what trying would have concluded anyway.
+_STALLED_HOSTS: weakref.WeakKeyDictionary = weakref.WeakKeyDictionary()
+
 
 def check_link(client: httpx.Client, url: str) -> LinkCheck:
     now = datetime.now(NY_TZ)
@@ -67,6 +76,10 @@ def check_link(client: httpx.Client, url: str) -> LinkCheck:
     except (httpx.InvalidURL, ValueError) as exc:
         log.warning("link malformed: %r (%s)", url, exc)
         return LinkCheck(url=url, ok=False, status_code=None, checked_at=now)
+    host = urlparse(url).hostname or ""
+    stalled = _STALLED_HOSTS.setdefault(client, set())
+    if host in stalled:
+        return LinkCheck(url=url, ok=True, status_code=None, checked_at=now)
     try:
         resp = client.head(url, follow_redirects=True, timeout=LINK_TIMEOUT)
         # Many servers reject HEAD; retry those with GET before judging.
@@ -97,6 +110,9 @@ def check_link(client: httpx.Client, url: str) -> LinkCheck:
         # sweep used to pull a live, correct event off the calendar; unpublishing
         # on a transport error is the worse mistake. Only 404/410 remove a link.
         log.warning("link unreachable, leaving it published: %s (%s)", url, exc)
+        if isinstance(exc, httpx.TimeoutException) and host:
+            stalled.add(host)
+            log.warning("%s timed out twice; not checking its other links this run", host)
         return LinkCheck(url=url, ok=True, status_code=None, checked_at=now)
 
 

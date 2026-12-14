@@ -195,6 +195,44 @@ def test_unreachable_link_is_unknown_not_dead(monkeypatch):
     assert client.gets == 1
 
 
+def test_a_stalled_host_is_not_retried_for_every_link():
+    """Each timed-out link costs two full timeouts. One stalled host with many
+    archive links nearly ran the publish job out of time."""
+    import httpx
+
+    from pipeline.validate import check_link
+
+    class StallingClient:
+        def __init__(self):
+            self.calls = []
+
+        def head(self, url, **kw):
+            self.calls.append(url)
+            if "slow.example" in url:
+                raise httpx.ReadTimeout("slow")
+
+            class R:
+                status_code = 200
+
+            return R()
+
+        def get(self, url, **kw):
+            return self.head(url)
+
+    client = StallingClient()
+    first = check_link(client, "https://slow.example/a")
+    second = check_link(client, "https://slow.example/b")
+    other = check_link(client, "https://fine.example/c")
+    assert first.ok and first.status_code is None
+    assert second.ok and second.status_code is None
+    assert other.ok and other.status_code == 200
+    assert not any(u.endswith("/b") for u in client.calls)
+    # A fresh client (the next run) tries the host again.
+    fresh = StallingClient()
+    check_link(fresh, "https://slow.example/b")
+    assert fresh.calls
+
+
 def test_a_head_failure_still_publishes_when_get_succeeds():
     import httpx
 
