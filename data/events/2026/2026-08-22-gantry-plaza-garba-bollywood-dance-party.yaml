@@ -48,9 +48,9 @@ validation:
   link_checks:
   - url: https://events.sulekha.com/garba-bollywood-dance-party-in-ny_event-in_long-island-city-ny_401246
     ok: true
-    checked_at: '2026-12-14T16:47:42.566305-05:00'
+    checked_at: '2026-12-14T17:02:47.295133-05:00'
   problems: []
-  validated_at: '2026-12-14T16:47:42.566299-05:00'
+  validated_at: '2026-12-14T17:02:47.295126-05:00'
 curated:
   forms:
   - folk

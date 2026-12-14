@@ -49,9 +49,9 @@ validation:
   - url: https://chhandayan.org/calendar/2026/9/27/vocal-concert-anol-chatterjee
     ok: true
     status_code: 200
-    checked_at: '2026-12-14T16:49:47.988748-05:00'
+    checked_at: '2026-12-14T17:04:55.001431-05:00'
   problems: []
-  validated_at: '2026-12-14T16:49:47.988730-05:00'
+  validated_at: '2026-12-14T17:04:55.001425-05:00'
 curated:
   forms: []
   traditions: []

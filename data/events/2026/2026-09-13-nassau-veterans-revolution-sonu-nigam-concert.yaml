@@ -45,9 +45,9 @@ validation:
   link_checks:
   - url: https://events.sulekha.com/revolution-sonu-nigam-concert-in-new-york_event-in_uniondale-ny_400866
     ok: true
-    checked_at: '2026-12-14T16:49:03.821948-05:00'
+    checked_at: '2026-12-14T17:04:08.885553-05:00'
   problems: []
-  validated_at: '2026-12-14T16:49:03.821941-05:00'
+  validated_at: '2026-12-14T17:04:08.885546-05:00'
 curated:
   forms: []
   traditions: []

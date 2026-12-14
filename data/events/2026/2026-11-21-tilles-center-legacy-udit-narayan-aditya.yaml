@@ -45,9 +45,9 @@ validation:
   link_checks:
   - url: https://events.sulekha.com/legacy-udit-narayan-aditya-narayan-live-in-new-york_event-in_greenvale-ny_401310
     ok: true
-    checked_at: '2026-12-14T16:58:03.584547-05:00'
+    checked_at: '2026-12-14T17:13:08.253849-05:00'
   problems: []
-  validated_at: '2026-12-14T16:58:03.584540-05:00'
+  validated_at: '2026-12-14T17:13:08.253841-05:00'
 curated:
   forms: []
   traditions: []
