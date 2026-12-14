@@ -54,10 +54,10 @@ validation:
   - url: https://chhandayan.org/calendar/2023/7/1/2023-tabla-ashram-at-shanti-mandir-793t4-4t8hw-raz7z-dmjhj-6t623-fxywn-sy97a
     ok: true
     status_code: 200
-    checked_at: '2026-12-12T23:30:00.264281-05:00'
+    checked_at: '2026-12-14T15:52:52.700647-05:00'
   problems:
   - no price information
-  validated_at: '2026-12-12T23:30:00.264254-05:00'
+  validated_at: '2026-12-14T15:52:52.700633-05:00'
 curated:
   forms: []
   traditions: []

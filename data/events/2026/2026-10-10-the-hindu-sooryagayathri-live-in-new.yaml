@@ -46,9 +46,9 @@ validation:
   - url: https://events.sulekha.com/sooryagayathri-live-in-new-york-a-musical-celebration-of-lord-rama_event-in_flushing-ny_401191
     ok: true
     status_code: 200
-    checked_at: '2026-12-12T23:29:43.286627-05:00'
+    checked_at: '2026-12-14T15:52:38.547834-05:00'
   problems: []
-  validated_at: '2026-12-12T23:29:43.286608-05:00'
+  validated_at: '2026-12-14T15:52:38.547828-05:00'
 curated:
   forms: []
   traditions: []
