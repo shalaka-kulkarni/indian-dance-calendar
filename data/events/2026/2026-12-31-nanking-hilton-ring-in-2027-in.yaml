@@ -1,5 +1,5 @@
 id: 2026-12-31-nanking-hilton-ring-in-2027-in
-status: needs_attention
+status: rejected
 was_published: false
 needs_recheck: false
 scraped:
@@ -23,24 +23,34 @@ scraped:
     url: https://events.sulekha.com/ring-in-2027-in-style_event-in_melville-ny_403224
     first_seen: '2026-12-12'
     last_seen: '2026-12-12'
+ai:
+  relevant: false
+  kind: other
+  art_form: dance
+  traditions: []
+  forms: []
+  music_styles: []
+  presenter_type: unknown
+  confidence: high
+  reasoning: 'Not an Indian dance or music performance: New Year''s Eve party at a restaurant; no performance
+    named.'
+  model: claude-opus-5-5
+  classified_at: '2026-12-14'
 validation:
   passed: false
   checks:
     has_info_url: true
     specific_url: true
-    links_live: true
+    links_live: false
     date_valid: true
     price_known: true
     in_metro: true
     classified: false
-  link_checks:
-  - url: https://events.sulekha.com/ring-in-2027-in-style_event-in_melville-ny_403224
-    ok: true
-    status_code: 200
-    checked_at: '2026-12-12T23:29:57.628037-05:00'
+  link_checks: []
   problems:
-  - not yet classified (no API key run)
-  validated_at: '2026-12-12T23:29:57.628009-05:00'
+  - links not yet verified (offline run)
+  - classified not-relevant
+  validated_at: '2026-12-14T15:51:53.002382-05:00'
 curated:
   forms: []
   traditions: []
