@@ -1,5 +1,5 @@
 id: 2027-01-22-state-theatre-eaglemaniathe-worlds-greatest-eagles
-status: needs_attention
+status: rejected
 was_published: false
 needs_recheck: false
 scraped:
@@ -28,28 +28,33 @@ scraped:
     url: https://www.stnj.org/events/detail/eaglemania-2027
     first_seen: '2026-12-14'
     last_seen: '2026-12-14'
+ai:
+  relevant: false
+  kind: performance
+  art_form: music
+  traditions: []
+  forms: []
+  music_styles: []
+  presenter_type: unknown
+  confidence: high
+  reasoning: 'Not Indian dance or music: Eagles rock tribute band.'
+  model: claude-opus-5-5
+  classified_at: '2026-12-14'
 validation:
   passed: false
   checks:
     has_info_url: true
     specific_url: true
-    links_live: true
+    links_live: false
     date_valid: true
     price_known: true
     in_metro: true
     classified: false
-  link_checks:
-  - url: https://my.stnj.org/25261/25262
-    ok: true
-    status_code: 200
-    checked_at: '2026-12-14T17:00:13.945856-05:00'
-  - url: https://www.stnj.org/events/detail/eaglemania-2027
-    ok: true
-    status_code: 406
-    checked_at: '2026-12-14T17:00:14.170140-05:00'
+  link_checks: []
   problems:
-  - not yet classified (no API key run)
-  validated_at: '2026-12-14T17:00:13.945829-05:00'
+  - links not yet verified (offline run)
+  - classified not-relevant
+  validated_at: '2026-12-14T17:02:12.737456-05:00'
 curated:
   forms: []
   traditions: []

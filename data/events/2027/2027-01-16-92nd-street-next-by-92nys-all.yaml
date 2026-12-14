@@ -1,5 +1,5 @@
 id: 2027-01-16-92nd-street-next-by-92nys-all
-status: needs_attention
+status: rejected
 was_published: false
 needs_recheck: false
 scraped:
@@ -24,28 +24,33 @@ scraped:
     url: https://www.92ny.org/event/next-by-92ny-all-out-party
     first_seen: '2026-12-14'
     last_seen: '2026-12-14'
+ai:
+  relevant: false
+  kind: other
+  art_form: dance
+  traditions: []
+  forms: []
+  music_styles: []
+  presenter_type: unknown
+  confidence: high
+  reasoning: 'Not Indian dance or music: social party with open bar and live DJ.'
+  model: claude-opus-5-5
+  classified_at: '2026-12-14'
 validation:
   passed: false
   checks:
     has_info_url: true
     specific_url: true
-    links_live: true
+    links_live: false
     date_valid: true
     price_known: true
     in_metro: true
     classified: false
-  link_checks:
-  - url: https://www.92ny.org/event/next-by-92ny-all-out-party
-    ok: true
-    status_code: 200
-    checked_at: '2026-12-14T17:00:04.918797-05:00'
-  - url: https://seats.92ny.org/single/212038
-    ok: true
-    status_code: 200
-    checked_at: '2026-12-14T17:00:07.564998-05:00'
+  link_checks: []
   problems:
-  - not yet classified (no API key run)
-  validated_at: '2026-12-14T17:00:04.918721-05:00'
+  - links not yet verified (offline run)
+  - classified not-relevant
+  validated_at: '2026-12-14T17:02:12.728784-05:00'
 curated:
   forms: []
   traditions: []
