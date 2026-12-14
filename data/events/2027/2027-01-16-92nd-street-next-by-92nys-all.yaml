@@ -1,0 +1,54 @@
+id: 2027-01-16-92nd-street-next-by-92nys-all
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: NEXT by 92NY’s All Out Party
+  start: '2027-01-16T19:00:00-05:00'
+  additional_dates: []
+  venue: 92nd Street Y, New York – Buttenwieser Hall at The Arnhold Center
+  address: 1395 Lexington Ave, New York, NY
+  region: manhattan
+  price_min: 75.0
+  price_max: 75.0
+  is_free: false
+  price_note: ''
+  info_url: https://www.92ny.org/event/next-by-92ny-all-out-party
+  ticket_url: https://seats.92ny.org/single/212038
+  description_snippet: Come for the cocktails. Stay for the connections. Meet 200 dynamic New Yorkers
+    in their 50s and 60s at NEXT by 92NY’s All Our Party — with music, gourmet bites, an open bar, live
+    DJ, and dancing.
+  content_hash: e83c24d84f268f84
+  sources:
+  - source_id: ninety_second_y
+    url: https://www.92ny.org/event/next-by-92ny-all-out-party
+    first_seen: '2026-12-14'
+    last_seen: '2026-12-14'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.92ny.org/event/next-by-92ny-all-out-party
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-14T17:00:04.918797-05:00'
+  - url: https://seats.92ny.org/single/212038
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-14T17:00:07.564998-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-14T17:00:04.918721-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

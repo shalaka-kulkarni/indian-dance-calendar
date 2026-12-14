@@ -6,7 +6,7 @@ scraped:
   title: United in Laughter
   start: '2026-09-16T18:30:00-04:00'
   additional_dates: []
-  venue: ''
+  venue: St. Thomas More Church, 65 E 8
   address: ''
   region: manhattan
   price_min: 25.0
@@ -17,12 +17,12 @@ scraped:
   ticket_url: https://seats.92ny.org/single/210971
   description_snippet: 92NY’s Belfer Center invites you to an interactive evening filled with laughter,
     connection, and meaningful conversation.
-  content_hash: bb2bb6650839ade6
+  content_hash: 4e698fedc2e36a60
   sources:
   - source_id: ninety_second_y
     url: https://www.92ny.org/event/united-in-laughter
     first_seen: '2026-08-16'
-    last_seen: '2026-08-19'
+    last_seen: '2026-12-14'
 ai:
   relevant: false
   kind: other

@@ -46,10 +46,9 @@ validation:
   link_checks:
   - url: https://events.sulekha.com/garba-night-fundraiser-dance-for-a-cause-in-newyork_event-in_new-york-ny_401844
     ok: true
-    status_code: 200
-    checked_at: '2026-12-14T15:52:43.021325-05:00'
+    checked_at: '2026-12-14T16:54:36.112772-05:00'
   problems: []
-  validated_at: '2026-12-14T15:52:43.021317-05:00'
+  validated_at: '2026-12-14T16:54:36.112763-05:00'
 curated:
   forms: []
   traditions: []

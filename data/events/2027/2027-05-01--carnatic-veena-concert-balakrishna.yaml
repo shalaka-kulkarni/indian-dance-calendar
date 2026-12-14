@@ -1,0 +1,53 @@
+id: 2027-05-01--carnatic-veena-concert-balakrishna
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Carnatic Veena Concert – Balakrishna D.
+  start: '2027-05-01T00:00:00-04:00'
+  additional_dates: []
+  venue: ''
+  address: ''
+  region: manhattan
+  is_free: false
+  price_note: ''
+  info_url: https://chhandayan.org/calendar/2027/5/1/carnatic-veena-concert-balakrishna-d
+  ticket_url: ''
+  description_snippet: May 1 7:30 PM 19:30 Baithak , New York , Online Carnatic Veena Concert - Balakrishna
+    D. Saturday, May 1, 2027 7:30 PM 9:30 PM 19:30 21:30 Chhandayan Center for Indian Music (map) Google
+    Calendar ICS Balakrishna D. - Veena TBD - Mrdangam Come join us at the Chhandayan Center for a Carnatic
+    Instrumental concert on the veena performed by Balakrishna D. The performance will also be streamed
+    live. Purchase Tickets/Streaming Access Balakrishna D. Balakrishna is a Carnatic musician who plays
+    veena in the Mysore tradition. Born c. 1955-1956, he is the son of noted veena player, Doraiswamy
+    Iyengar and
+  content_hash: 7e2eea803cb863ea
+  sources:
+  - source_id: chhandayan
+    url: https://chhandayan.org/calendar/2027/5/1/carnatic-veena-concert-balakrishna-d
+    first_seen: '2026-12-14'
+    last_seen: '2026-12-14'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://chhandayan.org/calendar/2027/5/1/carnatic-veena-concert-balakrishna-d
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-14T17:00:56.714520-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-14T17:00:56.714496-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

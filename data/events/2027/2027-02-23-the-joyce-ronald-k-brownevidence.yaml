@@ -1,0 +1,48 @@
+id: 2027-02-23-the-joyce-ronald-k-brownevidence
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Ronald K. Brown/EVIDENCE
+  start: '2027-02-23T19:30:00-05:00'
+  additional_dates: []
+  venue: The Joyce Theater
+  address: The Joyce Theater
+  region: manhattan
+  is_free: false
+  price_note: ''
+  info_url: https://www.joyce.org/performances/ronald-k-brown-evidence-58bn
+  ticket_url: ''
+  description_snippet: The company closes out the Fall/Winter season with a dynamic program of company
+    classics and Brown’s tour-de-force, Grace.
+  content_hash: 8ac0447a06a8a547
+  sources:
+  - source_id: joyce
+    url: https://www.joyce.org/performances/ronald-k-brown-evidence-58bn
+    first_seen: '2026-12-14'
+    last_seen: '2026-12-14'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.joyce.org/performances/ronald-k-brown-evidence-58bn
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-14T17:00:14.620727-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-14T17:00:14.620698-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

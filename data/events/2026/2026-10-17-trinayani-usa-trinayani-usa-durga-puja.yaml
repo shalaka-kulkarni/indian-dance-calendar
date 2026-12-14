@@ -48,9 +48,9 @@ validation:
   - url: https://trinayaninj.org/durgapuja2026/
     ok: true
     status_code: 200
-    checked_at: '2026-12-14T15:52:42.081213-05:00'
+    checked_at: '2026-12-14T16:52:34.969196-05:00'
   problems: []
-  validated_at: '2026-12-14T15:52:42.081207-05:00'
+  validated_at: '2026-12-14T16:52:34.969188-05:00'
 curated:
   forms:
   - folk

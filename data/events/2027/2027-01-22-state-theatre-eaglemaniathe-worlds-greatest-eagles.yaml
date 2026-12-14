@@ -1,0 +1,58 @@
+id: 2027-01-22-state-theatre-eaglemaniathe-worlds-greatest-eagles
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: EagleMania—The World’s Greatest Eagles Tribute Band
+  start: '2027-01-22T20:00:00-05:00'
+  end: '2027-01-22T20:00:00-05:00'
+  additional_dates: []
+  venue: State Theatre New Jersey
+  address: 15 Livingston Avenue, New Brunswick
+  region: new_jersey
+  price_min: 30.0
+  price_max: 30.0
+  is_free: false
+  price_note: ''
+  info_url: https://www.stnj.org/events/detail/eaglemania-2027
+  ticket_url: https://my.stnj.org/25261/25262
+  description_snippet: EagleMania has been dazzling audiences for over a decade by spectacularly reproducing
+    the music of The Eagles. EagleMania thrills internationally sold-out audiences with their stunning
+    five part harmony, virtuoso guitar work, and uncanny ability to emulate the distinct sound of The
+    Eagles. The EagleMania show consists of the Eagles’ greatest hits, as well as select Don Henley, Glenn
+    Frey, and Joe Walsh solo efforts. Featuring "Hotel California," "Take It Easy," "Life in the Fast
+    Lane," "Heartache Tonight," "Desperado,” and more.If you like The Eagle
+  content_hash: 7454a372cf773f31
+  sources:
+  - source_id: state_theatre_nj
+    url: https://www.stnj.org/events/detail/eaglemania-2027
+    first_seen: '2026-12-14'
+    last_seen: '2026-12-14'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://my.stnj.org/25261/25262
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-14T17:00:13.945856-05:00'
+  - url: https://www.stnj.org/events/detail/eaglemania-2027
+    ok: true
+    status_code: 406
+    checked_at: '2026-12-14T17:00:14.170140-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-14T17:00:13.945829-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

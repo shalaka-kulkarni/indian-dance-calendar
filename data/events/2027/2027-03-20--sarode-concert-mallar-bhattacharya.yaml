@@ -1,0 +1,53 @@
+id: 2027-03-20--sarode-concert-mallar-bhattacharya
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Sarode Concert – Mallar Bhattacharya
+  start: '2027-03-20T00:00:00-04:00'
+  additional_dates: []
+  venue: ''
+  address: ''
+  region: manhattan
+  is_free: false
+  price_note: ''
+  info_url: https://chhandayan.org/calendar/2027/3/20/sarode-concert-mallar-bhattacharya
+  ticket_url: ''
+  description_snippet: Mar 20 12:00 PM 12:00 Baithak , New York , Online Sarode Concert - Mallar Bhattacharya
+    Saturday, March 20, 2027 12:00 PM 9:00 PM 12:00 21:00 Chhandayan Center for Indian Music (map) Google
+    Calendar ICS Mallar Bhattacharya - Sarode TBD - Tabla Come join us at the Chhandayan Center for an
+    evening concert of Hindustani instrumental music performed on the Sarode by Mallar Bhattacharya. The
+    performance will also be streamed live. Purchase Tickets/Streaming Access Mallar Bhattacharya Mallar
+    Bhattacharya is a sarode player of the Maihar Gharana. A disciple of Ustad Aashish Khan and Swara
+    Samrat Ali A
+  content_hash: 199d3c5cd3f0408e
+  sources:
+  - source_id: chhandayan
+    url: https://chhandayan.org/calendar/2027/3/20/sarode-concert-mallar-bhattacharya
+    first_seen: '2026-12-14'
+    last_seen: '2026-12-14'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://chhandayan.org/calendar/2027/3/20/sarode-concert-mallar-bhattacharya
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-14T17:00:56.291455-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-14T17:00:56.291425-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

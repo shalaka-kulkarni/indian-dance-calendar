@@ -1,0 +1,51 @@
+id: 2027-05-15--the-machine-performs-pink
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: The Machine Performs Pink Floyd Celebrating the 50th Anniversary of Animals & More
+  start: '2027-05-15T00:00:00-04:00'
+  additional_dates: []
+  venue: ''
+  address: ''
+  region: new_jersey
+  is_free: false
+  price_note: ''
+  info_url: https://www.sopacnow.org/events/the-machine-2027/
+  ticket_url: ''
+  description_snippet: The Machine Performs Pink Floyd Celebrating the 50th Anniversary of Animals & More
+    SAT, MAY 15, 2027 at 7:30PM On Sale Soon The Machine is a premier Pink Floyd tribute band with a 30-year
+    legacy of stunningly authentic performances. This time, they celebrate the 50th anniversary of Animals
+    . Known for deep sets, immersive theatrical shows, and collaborations with symphony orchestras, they
+    faithfully recreate Pink Floyd's music and vibe for loyal fans worldwide. On Sale Soon Learn More
+  content_hash: 4582c3b5e53ff83c
+  sources:
+  - source_id: sopac
+    url: https://www.sopacnow.org/events/the-machine-2027/
+    first_seen: '2026-12-14'
+    last_seen: '2026-12-14'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.sopacnow.org/events/the-machine-2027/
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-14T17:00:56.742412-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-14T17:00:56.742390-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}
