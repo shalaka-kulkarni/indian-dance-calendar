@@ -25,7 +25,7 @@ scraped:
   - source_id: chhandayan
     url: https://chhandayan.org/calendar/2023/7/1/2023-tabla-ashram-at-shanti-mandir-793t4-4t8hw-raz7z-dmjhj-6t623-fxywn-sy97a
     first_seen: '2026-08-31'
-    last_seen: '2026-12-14'
+    last_seen: '2026-12-15'
 ai:
   relevant: true
   kind: workshop
@@ -54,10 +54,10 @@ validation:
   - url: https://chhandayan.org/calendar/2023/7/1/2023-tabla-ashram-at-shanti-mandir-793t4-4t8hw-raz7z-dmjhj-6t623-fxywn-sy97a
     ok: true
     status_code: 200
-    checked_at: '2026-12-14T17:15:50.872652-05:00'
+    checked_at: '2026-12-15T02:54:47.623754-05:00'
   problems:
   - no price information
-  validated_at: '2026-12-14T17:15:50.872626-05:00'
+  validated_at: '2026-12-15T02:54:47.623722-05:00'
 curated:
   forms: []
   traditions: []

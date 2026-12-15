@@ -46,9 +46,9 @@ validation:
   - url: https://ajnadance.com/event/celebrate-diwali-with-ajna-dance-at-brooklyn-public-library/
     ok: true
     status_code: 200
-    checked_at: '2026-12-14T17:11:44.507151-05:00'
+    checked_at: '2026-12-15T02:54:40.924141-05:00'
   problems: []
-  validated_at: '2026-12-14T17:11:44.507144-05:00'
+  validated_at: '2026-12-15T02:54:40.924133-05:00'
 curated:
   forms: []
   traditions: []

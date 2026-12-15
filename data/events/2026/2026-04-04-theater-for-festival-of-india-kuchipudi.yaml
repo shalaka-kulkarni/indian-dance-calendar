@@ -37,18 +37,17 @@ ai:
   model: claude-fable-5
   classified_at: '2026-08-16'
 validation:
-  passed: false
+  passed: true
   checks:
     has_info_url: true
-    links_live: false
+    links_live: true
   link_checks:
   - url: https://theaterforthenewcity.net/shows/festival-of-india-sitar-workshop/
-    ok: false
-    status_code: 404
-    checked_at: '2026-12-14T17:02:32.674431-05:00'
-  problems:
-  - 'archive info link dead: https://theaterforthenewcity.net/shows/festival-of-india-sitar-workshop/'
-  validated_at: '2026-12-14T17:02:32.674403-05:00'
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-15T02:53:01.260928-05:00'
+  problems: []
+  validated_at: '2026-12-15T02:53:01.260912-05:00'
 curated:
   forms:
   - kuchipudi

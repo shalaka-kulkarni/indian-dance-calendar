@@ -45,9 +45,10 @@ validation:
   link_checks:
   - url: https://events.sulekha.com/sufi-sham-with-hansraj-hans-last-show-in-new-york_event-in_hicksville-ny_402038
     ok: true
-    checked_at: '2026-12-14T17:10:22.230912-05:00'
+    status_code: 200
+    checked_at: '2026-12-15T02:54:39.751003-05:00'
   problems: []
-  validated_at: '2026-12-14T17:10:22.230906-05:00'
+  validated_at: '2026-12-15T02:54:39.750995-05:00'
 curated:
   forms: []
   traditions: []

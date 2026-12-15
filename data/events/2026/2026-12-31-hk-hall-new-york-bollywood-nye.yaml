@@ -3,7 +3,7 @@ status: rejected
 was_published: false
 needs_recheck: false
 scraped:
-  title: New York Bollywood NYE 2026 Party Ft. Vish, Jenzee, Browny at Hk Hall
+  title: New York Bollywood NYE 2027 Party at Hk Hall
   start: '2026-12-31T21:00:00-05:00'
   end: '2027-01-01T03:00:00-05:00'
   additional_dates: []
@@ -17,12 +17,12 @@ scraped:
   info_url: https://events.sulekha.com/new-york-bollywood-nye-2026-party-ft-vish-jenzee-browny-at-hk-hall_event-in_new-york-ny_403015
   ticket_url: https://events.sulekha.com/new-york-bollywood-nye-2026-party-ft-vish-jenzee-browny-at-hk-hall_event-in_new-york-ny_403015
   description_snippet: New York Bollywood Nye 2026 Party Ft. Vish, Jenzee, Browny At Hk Hall
-  content_hash: 1c6e39b54e85cfcc
+  content_hash: a552efbcef2fa073
   sources:
   - source_id: sulekha
     url: https://events.sulekha.com/new-york-bollywood-nye-2026-party-ft-vish-jenzee-browny-at-hk-hall_event-in_new-york-ny_403015
     first_seen: '2026-11-25'
-    last_seen: '2026-12-12'
+    last_seen: '2026-12-15'
 ai:
   relevant: false
   kind: performance

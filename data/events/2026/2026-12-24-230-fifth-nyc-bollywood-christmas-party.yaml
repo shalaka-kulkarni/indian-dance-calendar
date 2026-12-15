@@ -3,7 +3,7 @@ status: rejected
 was_published: false
 needs_recheck: false
 scraped:
-  title: NYC Bollywood Christmas Party Ft. DJ Simz at 230 Fifth Rooftop Bar
+  title: NYC Bollywood Christmas Party at 230 Fifth Rooftop Bar
   start: '2026-12-24T22:00:00-05:00'
   end: '2026-12-25T03:00:00-05:00'
   additional_dates: []
@@ -17,12 +17,12 @@ scraped:
   info_url: https://events.sulekha.com/nyc-bollywood-christmas-party-ft-dj-simz-at-230-fifth-rooftop-bar_event-in_new-york-ny_403014
   ticket_url: https://events.sulekha.com/nyc-bollywood-christmas-party-ft-dj-simz-at-230-fifth-rooftop-bar_event-in_new-york-ny_403014
   description_snippet: Nyc Bollywood Christmas Party Ft. Dj Simz At 230 Fifth Rooftop Bar
-  content_hash: de6600ea0e00beaa
+  content_hash: 2bc04bcdef356b74
   sources:
   - source_id: sulekha
     url: https://events.sulekha.com/nyc-bollywood-christmas-party-ft-dj-simz-at-230-fifth-rooftop-bar_event-in_new-york-ny_403014
     first_seen: '2026-11-25'
-    last_seen: '2026-12-12'
+    last_seen: '2026-12-15'
 ai:
   relevant: false
   kind: performance

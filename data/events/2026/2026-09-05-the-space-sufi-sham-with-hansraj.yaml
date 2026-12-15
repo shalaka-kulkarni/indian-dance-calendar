@@ -45,9 +45,10 @@ validation:
   link_checks:
   - url: https://events.sulekha.com/sufi-sham-with-hansraj-hans-usa-tour-2026_event-in_westbury-ny_401134
     ok: true
-    checked_at: '2026-12-14T17:03:28.224534-05:00'
+    status_code: 200
+    checked_at: '2026-12-15T02:53:08.922749-05:00'
   problems: []
-  validated_at: '2026-12-14T17:03:28.224528-05:00'
+  validated_at: '2026-12-15T02:53:08.922729-05:00'
 curated:
   forms: []
   traditions: []

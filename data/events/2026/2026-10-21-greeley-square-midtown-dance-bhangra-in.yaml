@@ -44,9 +44,9 @@ validation:
   - url: https://allevents.in/new-york/midtown-dance-bhangra-in-the-plaza/100002001250469025
     ok: true
     status_code: 200
-    checked_at: '2026-12-14T17:08:20.871396-05:00'
+    checked_at: '2026-12-15T02:54:38.901783-05:00'
   problems: []
-  validated_at: '2026-12-14T17:08:20.871388-05:00'
+  validated_at: '2026-12-15T02:54:38.901774-05:00'
 curated:
   forms: []
   traditions: []
