@@ -1,5 +1,5 @@
 id: 2026-12-19-casa-cece-new-york-dec-19th
-status: needs_attention
+status: rejected
 was_published: false
 needs_recheck: false
 scraped:
@@ -23,24 +23,34 @@ scraped:
     url: https://events.sulekha.com/new-york-dec-19th-tamasha-s-christmas-party-at-casa-cece_event-in_new-york-ny_403250
     first_seen: '2026-12-15'
     last_seen: '2026-12-16'
+ai:
+  relevant: false
+  kind: other
+  art_form: dance
+  traditions: []
+  forms: []
+  music_styles: []
+  presenter_type: unknown
+  confidence: high
+  reasoning: 'Not an Indian dance or music performance: late-night Christmas party at a club venue (10pm
+    start).'
+  model: claude-opus-5-5
+  classified_at: '2026-12-16'
 validation:
   passed: false
   checks:
     has_info_url: true
     specific_url: true
-    links_live: true
+    links_live: false
     date_valid: true
     price_known: true
     in_metro: true
     classified: false
-  link_checks:
-  - url: https://events.sulekha.com/new-york-dec-19th-tamasha-s-christmas-party-at-casa-cece_event-in_new-york-ny_403250
-    ok: true
-    status_code: 200
-    checked_at: '2026-12-16T15:09:50.954778-05:00'
+  link_checks: []
   problems:
-  - not yet classified (no API key run)
-  validated_at: '2026-12-16T15:09:50.954751-05:00'
+  - links not yet verified (offline run)
+  - classified not-relevant
+  validated_at: '2026-12-16T15:52:03.128943-05:00'
 curated:
   forms: []
   traditions: []
