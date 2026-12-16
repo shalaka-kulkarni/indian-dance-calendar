@@ -54,10 +54,10 @@ validation:
   - url: https://chhandayan.org/calendar/2027/4/17/vocal-concert-nishad-bakre
     ok: true
     status_code: 200
-    checked_at: '2026-12-16T15:09:55.750569-05:00'
+    checked_at: '2026-12-16T15:53:08.161814-05:00'
   problems:
   - no price information
-  validated_at: '2026-12-16T15:09:55.750542-05:00'
+  validated_at: '2026-12-16T15:53:08.161794-05:00'
 curated:
   forms: []
   traditions: []

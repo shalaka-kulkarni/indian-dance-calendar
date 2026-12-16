@@ -48,9 +48,9 @@ validation:
   - url: https://chhandayan.org/calendar/2026/12/6/carnatic-vocal-concert-samanvi-velagapudi
     ok: true
     status_code: 200
-    checked_at: '2026-12-16T15:09:50.385745-05:00'
+    checked_at: '2026-12-16T15:53:07.333112-05:00'
   problems: []
-  validated_at: '2026-12-16T15:09:50.385736-05:00'
+  validated_at: '2026-12-16T15:53:07.333105-05:00'
 curated:
   forms: []
   traditions: []

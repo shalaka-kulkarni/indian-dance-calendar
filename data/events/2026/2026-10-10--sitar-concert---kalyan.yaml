@@ -49,9 +49,9 @@ validation:
   - url: https://chhandayan.org/calendar/2026/10/10/sitar-concert-kalyan-majumdar
     ok: true
     status_code: 200
-    checked_at: '2026-12-16T15:08:15.759987-05:00'
+    checked_at: '2026-12-16T15:52:55.512001-05:00'
   problems: []
-  validated_at: '2026-12-16T15:08:15.759978-05:00'
+  validated_at: '2026-12-16T15:52:55.511992-05:00'
 curated:
   forms: []
   traditions: []
