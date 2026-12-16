@@ -44,9 +44,9 @@ validation:
   - url: https://www.premiertickets.co/event/sacha-navratri-2026-with-kinjal-dave-in-new-jersey/
     ok: true
     status_code: 200
-    checked_at: '2026-12-15T02:53:10.795724-05:00'
+    checked_at: '2026-12-16T15:08:10.829474-05:00'
   problems: []
-  validated_at: '2026-12-15T02:53:10.795712-05:00'
+  validated_at: '2026-12-16T15:08:10.829457-05:00'
 curated:
   forms:
   - folk

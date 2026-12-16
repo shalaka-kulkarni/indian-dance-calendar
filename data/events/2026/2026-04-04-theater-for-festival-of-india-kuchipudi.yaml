@@ -45,9 +45,9 @@ validation:
   - url: https://theaterforthenewcity.net/shows/festival-of-india-sitar-workshop/
     ok: true
     status_code: 200
-    checked_at: '2026-12-15T02:53:01.260928-05:00'
+    checked_at: '2026-12-16T15:07:55.665980-05:00'
   problems: []
-  validated_at: '2026-12-15T02:53:01.260912-05:00'
+  validated_at: '2026-12-16T15:07:55.665967-05:00'
 curated:
   forms:
   - kuchipudi

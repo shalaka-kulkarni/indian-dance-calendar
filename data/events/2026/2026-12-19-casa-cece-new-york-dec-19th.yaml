@@ -22,7 +22,7 @@ scraped:
   - source_id: sulekha
     url: https://events.sulekha.com/new-york-dec-19th-tamasha-s-christmas-party-at-casa-cece_event-in_new-york-ny_403250
     first_seen: '2026-12-15'
-    last_seen: '2026-12-15'
+    last_seen: '2026-12-16'
 validation:
   passed: false
   checks:
@@ -37,10 +37,10 @@ validation:
   - url: https://events.sulekha.com/new-york-dec-19th-tamasha-s-christmas-party-at-casa-cece_event-in_new-york-ny_403250
     ok: true
     status_code: 200
-    checked_at: '2026-12-15T02:54:46.146745-05:00'
+    checked_at: '2026-12-16T15:09:50.954778-05:00'
   problems:
   - not yet classified (no API key run)
-  validated_at: '2026-12-15T02:54:46.146714-05:00'
+  validated_at: '2026-12-16T15:09:50.954751-05:00'
 curated:
   forms: []
   traditions: []

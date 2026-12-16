@@ -1,0 +1,49 @@
+id: 2027-02-13-queens-theatre-b-my-valentine-drag-extravaganza
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: B-My Valentine Drag Extravaganza — Part of Queens Theatre's B-Side Series
+  start: '2027-02-13T20:00:00-05:00'
+  additional_dates: []
+  venue: Queens Theatre
+  address: Queens Theatre
+  region: queens
+  is_free: false
+  price_note: ''
+  info_url: https://queenstheatre.org/events/b-my-valentine-drag-extravaganza-rlz7
+  ticket_url: ''
+  description_snippet: Who needs roses and chocolates when you can have a little glitter, glamour, and
+    a whole lot of attitude? Celebrate Valentine's Day with NYC's bearded beauty, Hassan Salazar, and
+    fellow talented glamaz…
+  content_hash: 230535633cb7eee3
+  sources:
+  - source_id: queens_theatre
+    url: https://queenstheatre.org/events/b-my-valentine-drag-extravaganza-rlz7
+    first_seen: '2026-12-16'
+    last_seen: '2026-12-16'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://queenstheatre.org/events/b-my-valentine-drag-extravaganza-rlz7
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-16T15:09:51.669963-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-16T15:09:51.669937-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

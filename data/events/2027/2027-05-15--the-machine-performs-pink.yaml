@@ -23,7 +23,7 @@ scraped:
   - source_id: sopac
     url: https://www.sopacnow.org/events/the-machine-2027/
     first_seen: '2026-12-14'
-    last_seen: '2026-12-15'
+    last_seen: '2026-12-16'
 ai:
   relevant: false
   kind: performance

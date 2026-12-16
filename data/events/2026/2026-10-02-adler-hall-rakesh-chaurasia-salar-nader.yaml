@@ -43,9 +43,9 @@ validation:
   - url: https://ethical.nyc/events/worldclassmusic-live-presents-rakesh-chaurasia-salar-nader/
     ok: true
     status_code: 200
-    checked_at: '2026-12-15T02:53:13.860763-05:00'
+    checked_at: '2026-12-16T15:08:13.279929-05:00'
   problems: []
-  validated_at: '2026-12-15T02:53:13.860754-05:00'
+  validated_at: '2026-12-16T15:08:13.279921-05:00'
 curated:
   forms: []
   art_form: music

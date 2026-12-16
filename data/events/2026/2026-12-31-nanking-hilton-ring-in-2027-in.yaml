@@ -22,7 +22,7 @@ scraped:
   - source_id: sulekha
     url: https://events.sulekha.com/ring-in-2027-in-style_event-in_melville-ny_403224
     first_seen: '2026-12-12'
-    last_seen: '2026-12-15'
+    last_seen: '2026-12-16'
 ai:
   relevant: false
   kind: other

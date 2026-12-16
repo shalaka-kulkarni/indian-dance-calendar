@@ -3,7 +3,7 @@ status: rejected
 was_published: false
 needs_recheck: false
 scraped:
-  title: A Concept Show by Madhur Virli in NY
+  title: A Stand-up Show By Madhur Virli In NY
   start: '2027-03-27T19:00:00-04:00'
   end: '2027-03-27T20:30:00-04:00'
   additional_dates: []
@@ -17,12 +17,12 @@ scraped:
   info_url: https://events.sulekha.com/a-concept-show-by-madhur-virli-in-ny_event-in_new-york-ny_403048
   ticket_url: https://events.sulekha.com/a-concept-show-by-madhur-virli-in-ny_event-in_new-york-ny_403048
   description_snippet: A Concept Show By Madhur Virli In Ny
-  content_hash: e42d48ac82b891d3
+  content_hash: f818740fafa807c1
   sources:
   - source_id: sulekha
     url: https://events.sulekha.com/a-concept-show-by-madhur-virli-in-ny_event-in_new-york-ny_403048
     first_seen: '2026-11-30'
-    last_seen: '2026-12-15'
+    last_seen: '2026-12-16'
 ai:
   relevant: false
   kind: performance

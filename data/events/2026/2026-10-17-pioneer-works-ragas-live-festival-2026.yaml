@@ -57,9 +57,9 @@ validation:
   - url: https://pioneerworks.org/programs/ragas-live-festival-2026
     ok: true
     status_code: 200
-    checked_at: '2026-12-15T02:53:18.352814-05:00'
+    checked_at: '2026-12-16T15:08:20.089274-05:00'
   problems: []
-  validated_at: '2026-12-15T02:53:18.352806-05:00'
+  validated_at: '2026-12-16T15:08:20.089265-05:00'
 curated:
   forms: []
   art_form: music

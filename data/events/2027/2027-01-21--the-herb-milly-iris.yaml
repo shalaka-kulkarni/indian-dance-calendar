@@ -1,0 +1,52 @@
+id: 2027-01-21--the-herb-milly-iris
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: The Herb + Milly Iris Gallery presents Essence of Play Zoe Berkovic
+  start: '2027-01-21T00:00:00-05:00'
+  additional_dates: []
+  venue: ''
+  address: ''
+  region: new_jersey
+  is_free: false
+  price_note: ''
+  info_url: https://www.sopacnow.org/events/essence-of-play/
+  ticket_url: ''
+  description_snippet: 'The Herb + Milly Iris Gallery presents Essence of Play Zoe Berkovic JAN 21, 2027
+    at 6:00 PM What happens when there''s an artist on both sides of the camera? In Essence of Play ,
+    photographer Zoe Berkovic invites fellow artists, many of them Iris Gallery alumni, to hand over a
+    little creative control and step into her imagination. Her portraits hang alongside the artists''
+    own work, so you meet each one twice: through their eyes, then through hers. On view JAN 21 – MAR
+    7. Opening Reception THU, JAN 21, 6-8 PM. Learn More'
+  content_hash: 400473dcd0a9853e
+  sources:
+  - source_id: sopac
+    url: https://www.sopacnow.org/events/essence-of-play/
+    first_seen: '2026-12-16'
+    last_seen: '2026-12-16'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.sopacnow.org/events/essence-of-play/
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-16T15:09:51.315003-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-16T15:09:51.314980-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}
