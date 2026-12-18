@@ -45,9 +45,9 @@ validation:
   - url: https://southstreetseaportmuseum.org/diwali/
     ok: true
     status_code: 200
-    checked_at: '2026-12-18T11:31:34.564672-05:00'
+    checked_at: '2026-12-18T15:52:57.349489-05:00'
   problems: []
-  validated_at: '2026-12-18T11:31:34.564665-05:00'
+  validated_at: '2026-12-18T15:52:57.349482-05:00'
 curated:
   forms: []
   traditions: []

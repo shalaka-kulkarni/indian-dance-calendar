@@ -48,10 +48,10 @@ validation:
   - url: https://chhandayan.org/calendar/2026/11/1/vocal-concert-aditi-chakraborty
     ok: false
     status_code: 404
-    checked_at: '2026-12-18T11:31:30.010084-05:00'
+    checked_at: '2026-12-18T15:52:52.566395-05:00'
   problems:
   - 'archive info link dead: https://chhandayan.org/calendar/2026/11/1/vocal-concert-aditi-chakraborty'
-  validated_at: '2026-12-18T11:31:30.010077-05:00'
+  validated_at: '2026-12-18T15:52:52.566388-05:00'
 curated:
   forms: []
   traditions: []

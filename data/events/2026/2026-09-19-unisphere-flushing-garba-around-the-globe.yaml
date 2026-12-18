@@ -45,10 +45,10 @@ validation:
   - url: https://www.eventbrite.com/e/garba-around-the-globe-tickets-1992664047808
     ok: false
     status_code: 404
-    checked_at: '2026-12-18T11:29:57.565358-05:00'
+    checked_at: '2026-12-18T15:52:39.514273-05:00'
   problems:
   - 'archive info link dead: https://www.eventbrite.com/e/garba-around-the-globe-tickets-1992664047808'
-  validated_at: '2026-12-18T11:29:57.565349-05:00'
+  validated_at: '2026-12-18T15:52:39.514266-05:00'
 curated:
   forms:
   - folk

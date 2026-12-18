@@ -47,9 +47,9 @@ validation:
   - url: https://events.sulekha.com/dandiya-night-with-garba-queen-foram-shah-group-in-niew-york_event-in_uniondale-ny_401416
     ok: true
     status_code: 200
-    checked_at: '2026-12-18T11:30:03.067248-05:00'
+    checked_at: '2026-12-18T15:52:45.566077-05:00'
   problems: []
-  validated_at: '2026-12-18T11:30:03.067240-05:00'
+  validated_at: '2026-12-18T15:52:45.566070-05:00'
 curated:
   forms: []
   traditions: []
