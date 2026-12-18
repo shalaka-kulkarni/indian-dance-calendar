@@ -1,5 +1,5 @@
 id: 2027-01-02-casa-cece-new-york-first-dance
-status: needs_attention
+status: rejected
 was_published: false
 needs_recheck: false
 scraped:
@@ -23,24 +23,33 @@ scraped:
     url: https://events.sulekha.com/new-york-first-dance-of-2027-bollywood-edition-ft-dj-harpz-at-casa-ce-ce_event-in_new-york-ny_403282
     first_seen: '2026-12-18'
     last_seen: '2026-12-18'
+ai:
+  relevant: false
+  kind: other
+  art_form: dance
+  traditions: []
+  forms: []
+  music_styles: []
+  presenter_type: unknown
+  confidence: high
+  reasoning: 'Not an Indian dance or music performance: late-night Bollywood DJ party at a club venue.'
+  model: claude-opus-5-5
+  classified_at: '2026-12-18'
 validation:
   passed: false
   checks:
     has_info_url: true
     specific_url: true
-    links_live: true
+    links_live: false
     date_valid: true
     price_known: true
     in_metro: true
     classified: false
-  link_checks:
-  - url: https://events.sulekha.com/new-york-first-dance-of-2027-bollywood-edition-ft-dj-harpz-at-casa-ce-ce_event-in_new-york-ny_403282
-    ok: true
-    status_code: 200
-    checked_at: '2026-12-18T11:31:38.444220-05:00'
+  link_checks: []
   problems:
-  - not yet classified (no API key run)
-  validated_at: '2026-12-18T11:31:38.444191-05:00'
+  - links not yet verified (offline run)
+  - classified not-relevant
+  validated_at: '2026-12-18T15:51:55.150227-05:00'
 curated:
   forms: []
   traditions: []

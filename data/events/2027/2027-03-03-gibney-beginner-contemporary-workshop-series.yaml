@@ -1,5 +1,5 @@
 id: 2027-03-03-gibney-beginner-contemporary-workshop-series
-status: needs_attention
+status: rejected
 was_published: false
 needs_recheck: false
 scraped:
@@ -23,25 +23,34 @@ scraped:
     url: https://gibneydance.org/event/beginner-contemporary-workshop-series-with-moscelyne-parkeharrison/beginner-contemporary-workshop-series-with-moscelyne-parke-harrison-session-iii/
     first_seen: '2026-12-18'
     last_seen: '2026-12-18'
+ai:
+  relevant: false
+  kind: workshop
+  art_form: dance
+  traditions: []
+  forms: []
+  music_styles: []
+  presenter_type: unknown
+  confidence: high
+  reasoning: 'Not Indian dance: beginner contemporary dance workshop series.'
+  model: claude-opus-5-5
+  classified_at: '2026-12-18'
 validation:
   passed: false
   checks:
     has_info_url: true
     specific_url: true
-    links_live: true
+    links_live: false
     date_valid: true
     price_known: false
     in_metro: true
     classified: false
-  link_checks:
-  - url: https://gibneydance.org/event/beginner-contemporary-workshop-series-with-moscelyne-parkeharrison/beginner-contemporary-workshop-series-with-moscelyne-parke-harrison-session-iii/
-    ok: true
-    status_code: 200
-    checked_at: '2026-12-18T11:31:39.443908-05:00'
+  link_checks: []
   problems:
+  - links not yet verified (offline run)
   - no price information
-  - not yet classified (no API key run)
-  validated_at: '2026-12-18T11:31:39.443872-05:00'
+  - classified not-relevant
+  validated_at: '2026-12-18T15:51:55.168713-05:00'
 curated:
   forms: []
   traditions: []
