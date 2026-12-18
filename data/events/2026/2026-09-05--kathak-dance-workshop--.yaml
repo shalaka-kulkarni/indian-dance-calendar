@@ -49,9 +49,9 @@ validation:
   - url: https://chhandayan.org/calendar/2026/9/5/kathak-dance-workshop-sandeep-mahavir
     ok: true
     status_code: 200
-    checked_at: '2026-12-16T15:52:46.340168-05:00'
+    checked_at: '2026-12-18T11:29:52.380571-05:00'
   problems: []
-  validated_at: '2026-12-16T15:52:46.340162-05:00'
+  validated_at: '2026-12-18T11:29:52.380550-05:00'
 curated:
   forms: []
   traditions: []

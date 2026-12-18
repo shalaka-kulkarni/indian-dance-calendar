@@ -46,9 +46,9 @@ validation:
   - url: https://www.eventbrite.com/e/kala-samaagam-south-indian-music-dance-festival-tickets-1985448320373
     ok: true
     status_code: 200
-    checked_at: '2026-12-16T15:52:26.648074-05:00'
+    checked_at: '2026-12-18T11:29:15.989157-05:00'
   problems: []
-  validated_at: '2026-12-16T15:52:26.648068-05:00'
+  validated_at: '2026-12-18T11:29:15.989150-05:00'
 curated:
   forms:
   - folk

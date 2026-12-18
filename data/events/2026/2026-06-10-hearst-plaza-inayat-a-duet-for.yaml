@@ -47,9 +47,9 @@ validation:
   - url: https://www.lincolncenter.org/series/summer-for-the-city/inayat-a-duet-for-four-267
     ok: true
     status_code: 200
-    checked_at: '2026-12-16T15:52:28.190986-05:00'
+    checked_at: '2026-12-18T11:29:18.695131-05:00'
   problems: []
-  validated_at: '2026-12-16T15:52:28.190981-05:00'
+  validated_at: '2026-12-18T11:29:18.695087-05:00'
 curated:
   forms:
   - kathak

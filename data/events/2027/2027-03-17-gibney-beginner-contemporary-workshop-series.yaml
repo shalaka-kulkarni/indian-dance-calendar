@@ -1,0 +1,50 @@
+id: 2027-03-17-gibney-beginner-contemporary-workshop-series
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Beginner Contemporary Workshop Series with Moscelyne Parke Harrison – Session V
+  start: '2027-03-17T18:00:00-04:00'
+  additional_dates: []
+  venue: Gibney
+  address: New York, NY
+  region: manhattan
+  is_free: false
+  price_note: ''
+  info_url: https://gibneydance.org/event/beginner-contemporary-workshop-series-with-moscelyne-parkeharrison/beginner-contemporary-workshop-series-with-moscelyne-parke-harrison-session-v/
+  ticket_url: ''
+  description_snippet: 'About the Workshop Dates: Wednesday, February 17- March 24, 2027Time: 6:00-8:00
+    PM weeklyLocation: Gibney, 280 Broadway: Studio E (Studio V on 3/3) Price (Full series): $180Drop-in
+    rate: $35 (for purchase on daily class schedule) Join Moscelyne ParkeHarrison for a 6 week course
+    for movers new or returning to dance. Each session will focus on a […]'
+  content_hash: ebfbf5ebf04d2c07
+  sources:
+  - source_id: gibney
+    url: https://gibneydance.org/event/beginner-contemporary-workshop-series-with-moscelyne-parkeharrison/beginner-contemporary-workshop-series-with-moscelyne-parke-harrison-session-v/
+    first_seen: '2026-12-18'
+    last_seen: '2026-12-18'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://gibneydance.org/event/beginner-contemporary-workshop-series-with-moscelyne-parkeharrison/beginner-contemporary-workshop-series-with-moscelyne-parke-harrison-session-v/
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-18T11:31:39.741831-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-18T11:31:39.741797-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

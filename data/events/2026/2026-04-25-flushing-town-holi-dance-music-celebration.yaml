@@ -47,9 +47,9 @@ validation:
   - url: https://www.flushingtownhall.org/show-details/holi-dance-music-celebration-festival-of-colors
     ok: true
     status_code: 200
-    checked_at: '2026-12-16T15:52:25.635965-05:00'
+    checked_at: '2026-12-18T11:29:14.407831-05:00'
   problems: []
-  validated_at: '2026-12-16T15:52:25.635958-05:00'
+  validated_at: '2026-12-18T11:29:14.407824-05:00'
 curated:
   forms:
   - folk

@@ -49,9 +49,9 @@ validation:
   - url: https://chhandayan.org/calendar/2026/8/27/harmonium-concert-kedar-naphade
     ok: true
     status_code: 200
-    checked_at: '2026-12-16T15:52:58.289209-05:00'
+    checked_at: '2026-12-18T11:30:06.649378-05:00'
   problems: []
-  validated_at: '2026-12-16T15:52:58.289203-05:00'
+  validated_at: '2026-12-18T11:30:06.649370-05:00'
 curated:
   forms: []
   traditions: []

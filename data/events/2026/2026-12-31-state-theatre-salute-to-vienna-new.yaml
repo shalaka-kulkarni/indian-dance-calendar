@@ -28,7 +28,11 @@ scraped:
   - source_id: state_theatre_nj
     url: https://www.stnj.org/events/detail/salute-to-vienna-2026
     first_seen: '2026-11-30'
-    last_seen: '2026-12-16'
+    last_seen: '2026-12-18'
+  - source_id: dance_enthusiast
+    url: https://www.dance-enthusiast.com/dance-listings/events/view/Salute-to-Vienna-New-Years-Concert-2026-12-31
+    first_seen: '2026-12-18'
+    last_seen: '2026-12-18'
 ai:
   relevant: false
   kind: performance

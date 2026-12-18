@@ -45,10 +45,10 @@ validation:
   - url: https://theaterforthenewcity.net/shows/festival-of-india-sitar-workshop/
     ok: false
     status_code: 404
-    checked_at: '2026-12-16T15:52:21.441348-05:00'
+    checked_at: '2026-12-18T11:29:10.343004-05:00'
   problems:
   - 'archive info link dead: https://theaterforthenewcity.net/shows/festival-of-india-sitar-workshop/'
-  validated_at: '2026-12-16T15:52:21.441333-05:00'
+  validated_at: '2026-12-18T11:29:10.342993-05:00'
 curated:
   forms:
   - kuchipudi

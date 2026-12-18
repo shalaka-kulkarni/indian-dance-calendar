@@ -1,0 +1,49 @@
+id: 2027-01-02-casa-cece-new-york-first-dance
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: New York First Dance of 2027 Bollywood Edition Ft. DJ Harpz at Casa Ce Ce
+  start: '2027-01-02T22:00:00-05:00'
+  end: '2027-01-03T03:00:00-05:00'
+  additional_dates: []
+  venue: CASA CECE
+  address: 315 West 35th Street, New York, NY
+  region: manhattan
+  price_min: 19.99
+  price_max: 19.99
+  is_free: false
+  price_note: ''
+  info_url: https://events.sulekha.com/new-york-first-dance-of-2027-bollywood-edition-ft-dj-harpz-at-casa-ce-ce_event-in_new-york-ny_403282
+  ticket_url: https://events.sulekha.com/new-york-first-dance-of-2027-bollywood-edition-ft-dj-harpz-at-casa-ce-ce_event-in_new-york-ny_403282
+  description_snippet: New York First Dance Of 2027 Bollywood Edition Ft. Dj Harpz At Casa Ce Ce
+  content_hash: 79c2df3f5afd4e59
+  sources:
+  - source_id: sulekha
+    url: https://events.sulekha.com/new-york-first-dance-of-2027-bollywood-edition-ft-dj-harpz-at-casa-ce-ce_event-in_new-york-ny_403282
+    first_seen: '2026-12-18'
+    last_seen: '2026-12-18'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://events.sulekha.com/new-york-first-dance-of-2027-bollywood-edition-ft-dj-harpz-at-casa-ce-ce_event-in_new-york-ny_403282
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-18T11:31:38.444220-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-18T11:31:38.444191-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}
