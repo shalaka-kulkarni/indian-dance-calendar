@@ -49,9 +49,9 @@ validation:
   - url: https://natlawreview.com/press-releases/kathak-bharatanatyam-and-salsa-converge-alvin-ailey-stage-weekend-only
     ok: true
     status_code: 200
-    checked_at: '2026-12-18T15:52:24.805890-05:00'
+    checked_at: '2026-12-19T12:07:56.754733-05:00'
   problems: []
-  validated_at: '2026-12-18T15:52:24.805883-05:00'
+  validated_at: '2026-12-19T12:07:56.754725-05:00'
 curated:
   forms:
   - kathak

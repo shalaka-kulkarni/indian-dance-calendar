@@ -49,9 +49,9 @@ validation:
   - url: https://chhandayan.org/calendar/2025/6/28/vocal-concert-kaustuv-ganguly-n3edn
     ok: true
     status_code: 200
-    checked_at: '2026-12-18T15:52:59.939340-05:00'
+    checked_at: '2026-12-19T12:08:24.371431-05:00'
   problems: []
-  validated_at: '2026-12-18T15:52:59.939333-05:00'
+  validated_at: '2026-12-19T12:08:24.371423-05:00'
 curated:
   forms: []
   traditions: []

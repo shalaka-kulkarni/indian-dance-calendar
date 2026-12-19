@@ -45,9 +45,9 @@ validation:
   - url: https://events.sulekha.com/rasadhara-live-in-concert_event-in_new-york-ny_402196
     ok: true
     status_code: 200
-    checked_at: '2026-12-18T15:52:57.819733-05:00'
+    checked_at: '2026-12-19T12:08:22.303063-05:00'
   problems: []
-  validated_at: '2026-12-18T15:52:57.819726-05:00'
+  validated_at: '2026-12-19T12:08:22.303055-05:00'
 curated:
   forms: []
   traditions: []

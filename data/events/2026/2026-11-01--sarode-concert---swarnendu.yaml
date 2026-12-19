@@ -48,9 +48,9 @@ validation:
   - url: https://chhandayan.org/calendar/2026/11/1/sarode-concert-swarnendu
     ok: true
     status_code: 200
-    checked_at: '2026-12-18T15:52:52.079610-05:00'
+    checked_at: '2026-12-19T12:08:17.927937-05:00'
   problems: []
-  validated_at: '2026-12-18T15:52:52.079602-05:00'
+  validated_at: '2026-12-19T12:08:17.927928-05:00'
 curated:
   forms: []
   traditions: []

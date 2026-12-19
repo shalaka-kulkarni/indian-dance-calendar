@@ -44,9 +44,9 @@ validation:
   - url: https://ci.ovationtix.com/2742/production/1290496
     ok: true
     status_code: 403
-    checked_at: '2026-12-18T15:52:48.700764-05:00'
+    checked_at: '2026-12-19T12:08:15.441905-05:00'
   problems: []
-  validated_at: '2026-12-18T15:52:48.700757-05:00'
+  validated_at: '2026-12-19T12:08:15.441897-05:00'
 curated:
   forms: []
   traditions: []
