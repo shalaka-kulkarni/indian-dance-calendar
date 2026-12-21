@@ -54,10 +54,10 @@ validation:
   - url: https://chhandayan.org/calendar/2027/2/20/dhrupad-vocal-concert-arijit-mahalanobis
     ok: true
     status_code: 200
-    checked_at: '2026-12-21T15:00:41.061814-05:00'
+    checked_at: '2026-12-21T15:53:23.764232-05:00'
   problems:
   - no price information
-  validated_at: '2026-12-21T15:00:41.061794-05:00'
+  validated_at: '2026-12-21T15:53:23.764220-05:00'
 curated:
   forms: []
   traditions: []
