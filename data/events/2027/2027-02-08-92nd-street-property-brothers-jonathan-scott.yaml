@@ -1,0 +1,53 @@
+id: 2027-02-08-92nd-street-property-brothers-jonathan-scott
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 'Property Brothers ’ Jonathan Scott: The Ultimate Renovation Planner and Organizer'
+  start: '2027-02-08T19:30:00-05:00'
+  additional_dates: []
+  venue: 92nd Street Y, New York – Buttenwieser Hall at The Arnhold Center
+  address: 1395 Lexington Ave, New York, NY
+  region: manhattan
+  price_min: 40.0
+  price_max: 40.0
+  is_free: false
+  price_note: ''
+  info_url: https://www.92ny.org/event/property-brothers-jonathan-scott
+  ticket_url: https://seats.92ny.org/single/212016
+  description_snippet: Jonathan Scott of Property Brothers – HGTV’s flagship home renovation series –
+    shares tips and inspiration from his new book, The Ultimate Renovation Planner and Organizer .
+  content_hash: 8048d81df20d29eb
+  sources:
+  - source_id: ninety_second_y
+    url: https://www.92ny.org/event/property-brothers-jonathan-scott
+    first_seen: '2026-12-21'
+    last_seen: '2026-12-21'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://seats.92ny.org/single/212016
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-21T15:00:40.539677-05:00'
+  - url: https://www.92ny.org/event/property-brothers-jonathan-scott
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-21T15:00:40.624286-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-21T15:00:40.539656-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

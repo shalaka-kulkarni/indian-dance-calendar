@@ -1,0 +1,53 @@
+id: 2027-01-24-state-theatre-rhapsody-on-a-theme
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Rhapsody on a Theme of Paganini
+  start: '2027-01-24T14:00:00-05:00'
+  end: '2027-01-24T16:00:00-05:00'
+  additional_dates: []
+  venue: State Theatre New Jersey
+  address: 15 Livingston Avenue, New Brunswick
+  region: new_jersey
+  is_free: false
+  price_note: ''
+  info_url: https://www.stnj.org/events/detail/rhapsody-on-a-theme-of-paganini-njsymphony-1
+  ticket_url: ''
+  description_snippet: Xian Zhang conductorTony Siqi Yun pianoNew Jersey SymphonyXian Zhang takes the
+    podium for a program of fantasy and fairytale wonder. Zemlinsky’s musical portrait of The Little Mermaid
+    makes an orchestral splash in its first Garden State performance. Tony Siqi Yun tackles Rachmaninoff’s
+    final work for piano and orchestra. The overture to Wagner’s only comedy, Die Meistersinger von Nürnberg,
+    kicks things off with songful brassiness.Richard Wagner Overture to Die Meistersinger von NürnbergSergei
+    Rachmaninoff Rhapsody on a Theme of PaganiniAlexander Zemlinsky The Mermaid
+  content_hash: c0b4960f9a41d5aa
+  sources:
+  - source_id: state_theatre_nj
+    url: https://www.stnj.org/events/detail/rhapsody-on-a-theme-of-paganini-njsymphony-1
+    first_seen: '2026-12-21'
+    last_seen: '2026-12-21'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.stnj.org/events/detail/rhapsody-on-a-theme-of-paganini-njsymphony-1
+    ok: true
+    status_code: 406
+    checked_at: '2026-12-21T15:00:39.714994-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-21T15:00:39.714971-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

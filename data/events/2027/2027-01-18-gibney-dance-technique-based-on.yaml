@@ -1,0 +1,47 @@
+id: 2027-01-18-gibney-dance-technique-based-on
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Dance Technique – Based on Marciano Movement Research
+  start: '2027-01-18T10:00:00-05:00'
+  additional_dates: []
+  venue: Gibney
+  address: New York, NY
+  region: manhattan
+  is_free: false
+  price_note: ''
+  info_url: https://gibneydance.org/event/dance-technique-based-on-marciano-movement-research/
+  ticket_url: ''
+  description_snippet: About the Workshop
+  content_hash: 309050a070717cbf
+  sources:
+  - source_id: gibney
+    url: https://gibneydance.org/event/dance-technique-based-on-marciano-movement-research/
+    first_seen: '2026-12-21'
+    last_seen: '2026-12-21'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://gibneydance.org/event/dance-technique-based-on-marciano-movement-research/
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-21T15:00:39.195380-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-21T15:00:39.195360-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

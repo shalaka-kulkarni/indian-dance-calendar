@@ -1,0 +1,53 @@
+id: 2027-01-26-92nd-street-mimi-rocah-justice-still
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 'Mimi Rocah: Justice Still Stands — The Rule of Law in the Trump Era'
+  start: '2027-01-26T19:00:00-05:00'
+  additional_dates: []
+  venue: 92nd Street Y, New York – Warburg Lounge
+  address: 1395 Lexington Ave, New York, NY
+  region: manhattan
+  price_min: 30.0
+  price_max: 30.0
+  is_free: false
+  price_note: ''
+  info_url: https://www.92ny.org/event/mimi-rocah-justice-still-stands
+  ticket_url: https://seats.92ny.org/single/212066
+  description_snippet: Former federal prosecutor Mimi Rocah joins us at 92NY to discuss Justice Still
+    Stands , political pressure on the Justice Department, and who’s pushing back.
+  content_hash: 26861802e2e02e7e
+  sources:
+  - source_id: ninety_second_y
+    url: https://www.92ny.org/event/mimi-rocah-justice-still-stands
+    first_seen: '2026-12-21'
+    last_seen: '2026-12-21'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.92ny.org/event/mimi-rocah-justice-still-stands
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-21T15:00:39.901335-05:00'
+  - url: https://seats.92ny.org/single/212066
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-21T15:00:40.177681-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-21T15:00:39.901311-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

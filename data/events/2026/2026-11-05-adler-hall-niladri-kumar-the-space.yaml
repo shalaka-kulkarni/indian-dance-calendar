@@ -46,9 +46,9 @@ validation:
   - url: https://www.worldmusicinstitute.org/niladri-kumar-at-adler-hall/
     ok: true
     status_code: 200
-    checked_at: '2026-12-19T12:08:18.818985-05:00'
+    checked_at: '2026-12-21T15:00:26.212138-05:00'
   problems: []
-  validated_at: '2026-12-19T12:08:18.818976-05:00'
+  validated_at: '2026-12-21T15:00:26.212131-05:00'
 curated:
   forms: []
   art_form: music

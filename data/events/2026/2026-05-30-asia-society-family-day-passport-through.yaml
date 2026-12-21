@@ -44,9 +44,9 @@ validation:
   - url: https://asiasociety.org/new-york/events/family-day-passport-through-asia
     ok: true
     status_code: 200
-    checked_at: '2026-12-19T12:07:54.291109-05:00'
+    checked_at: '2026-12-21T14:59:18.588524-05:00'
   problems: []
-  validated_at: '2026-12-19T12:07:54.291101-05:00'
+  validated_at: '2026-12-21T14:59:18.588517-05:00'
 curated:
   forms:
   - bharatanatyam

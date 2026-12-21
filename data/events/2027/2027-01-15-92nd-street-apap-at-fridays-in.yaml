@@ -1,0 +1,48 @@
+id: 2027-01-15-92nd-street-apap-at-fridays-in
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 'APAP at Fridays in Arnhold : 92NY Artists in Residence'
+  start: '2027-01-15T17:00:00-05:00'
+  additional_dates: []
+  venue: 92nd Street Y, New York – Arnhold Studio
+  address: 1395 Lexington Ave, New York, NY
+  region: manhattan
+  is_free: false
+  price_note: ''
+  info_url: https://www.92ny.org/event/apap-at-fridays-in-arnhold
+  ticket_url: ''
+  description_snippet: Join us for an APAP showcase featuring the work of 92NY Harkness Dance Center’s
+    2026-27 Artists in Residence Brian Golden and Assaf Salhov (Le Ballet Fou).
+  content_hash: 30254fd84550baa5
+  sources:
+  - source_id: ninety_second_y
+    url: https://www.92ny.org/event/apap-at-fridays-in-arnhold
+    first_seen: '2026-12-21'
+    last_seen: '2026-12-21'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.92ny.org/event/apap-at-fridays-in-arnhold
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-21T15:00:39.087373-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-21T15:00:39.087352-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}
