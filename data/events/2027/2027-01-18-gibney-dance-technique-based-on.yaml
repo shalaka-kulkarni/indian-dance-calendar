@@ -19,7 +19,7 @@ scraped:
   - source_id: gibney
     url: https://gibneydance.org/event/dance-technique-based-on-marciano-movement-research/
     first_seen: '2026-12-21'
-    last_seen: '2026-12-21'
+    last_seen: '2026-12-23'
 ai:
   relevant: false
   kind: workshop

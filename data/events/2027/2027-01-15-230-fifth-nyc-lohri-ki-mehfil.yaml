@@ -1,0 +1,49 @@
+id: 2027-01-15-230-fifth-nyc-lohri-ki-mehfil
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: NYC Lohri Ki Mehfil Ft. Sur Sagar at 230 Fifth Rooftop
+  start: '2027-01-15T19:00:00-05:00'
+  end: '2027-01-16T22:00:00-05:00'
+  additional_dates: []
+  venue: 230 FIFTH ROOFTOP BAR
+  address: 1150 Broadway, New York, NY
+  region: manhattan
+  price_min: 29.99
+  price_max: 29.99
+  is_free: false
+  price_note: ''
+  info_url: https://events.sulekha.com/nyc-lohri-ki-mehfil-ft-sur-sagar-at-230-fifth-rooftop_event-in_new-york-ny_403366
+  ticket_url: https://events.sulekha.com/nyc-lohri-ki-mehfil-ft-sur-sagar-at-230-fifth-rooftop_event-in_new-york-ny_403366
+  description_snippet: Nyc Lohri Ki Mehfil Ft. Sur Sagar At 230 Fifth Rooftop
+  content_hash: 913484b22f96dba2
+  sources:
+  - source_id: sulekha
+    url: https://events.sulekha.com/nyc-lohri-ki-mehfil-ft-sur-sagar-at-230-fifth-rooftop_event-in_new-york-ny_403366
+    first_seen: '2026-12-23'
+    last_seen: '2026-12-23'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://events.sulekha.com/nyc-lohri-ki-mehfil-ft-sur-sagar-at-230-fifth-rooftop_event-in_new-york-ny_403366
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-23T12:35:47.245281-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-23T12:35:47.245254-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

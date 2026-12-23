@@ -1,0 +1,48 @@
+id: 2027-01-06-joes-pub-soledad-barrio-noche-flamenca
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 'Soledad Barrio & Noche Flamenca: Tanto y más'
+  start: '2027-01-06T00:00:00-05:00'
+  additional_dates: []
+  venue: Joe's Pub at the Public Theater
+  address: ''
+  region: manhattan
+  is_free: false
+  price_note: ''
+  info_url: https://publictheater.org/performances-jp/2027/s/soledad-barrio-noche-flamenca-tanto-y-mas/
+  ticket_url: ''
+  description_snippet: 'Soledad Barrio & Noche Flamenca: Tanto y más Joe''s Pub at the Public Theater
+    Wed. January, 6 2027 @ 7:00pm, 9:30pm (+ 4 more)'
+  content_hash: 2779e545804d6188
+  sources:
+  - source_id: dance_enthusiast
+    url: https://www.dance-enthusiast.com/dance-listings/events/view/Soledad-Barrio-Noche-Flamenca-Tanto-y-ms-2027-01-06_08
+    first_seen: '2026-12-23'
+    last_seen: '2026-12-23'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://publictheater.org/performances-jp/2027/s/soledad-barrio-noche-flamenca-tanto-y-mas/
+    ok: true
+    status_code: 403
+    checked_at: '2026-12-23T12:35:46.577767-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-23T12:35:46.577743-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

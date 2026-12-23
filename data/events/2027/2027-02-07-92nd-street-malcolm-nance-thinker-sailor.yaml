@@ -1,0 +1,53 @@
+id: 2027-02-07-92nd-street-malcolm-nance-thinker-sailor
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 'Malcolm Nance: Thinker, Sailor, Black Man, Spy'
+  start: '2027-02-07T18:00:00-05:00'
+  additional_dates: []
+  venue: 92nd Street Y, New York – Buttenwieser Hall at The Arnhold Center
+  address: 1395 Lexington Ave, New York, NY
+  region: manhattan
+  price_min: 35.0
+  price_max: 35.0
+  is_free: false
+  price_note: ''
+  info_url: https://www.92ny.org/event/malcolm-nance-thinker-sailor-black-man-spy
+  ticket_url: https://seats.92ny.org/single/212106
+  description_snippet: For Black History Month, Malcolm Nance joins us at 92NY to discuss his spy memoir,
+    Thinker, Sailor, Black Man, Spy , and why diversity matters in U.S. intelligence.
+  content_hash: d2fad4047e70ab8d
+  sources:
+  - source_id: ninety_second_y
+    url: https://www.92ny.org/event/malcolm-nance-thinker-sailor-black-man-spy
+    first_seen: '2026-12-23'
+    last_seen: '2026-12-23'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://seats.92ny.org/single/212106
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-23T12:35:57.517048-05:00'
+  - url: https://www.92ny.org/event/malcolm-nance-thinker-sailor-black-man-spy
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-23T12:35:57.606319-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-23T12:35:57.517021-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

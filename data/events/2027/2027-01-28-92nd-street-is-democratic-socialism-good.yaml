@@ -1,0 +1,53 @@
+id: 2027-01-28-92nd-street-is-democratic-socialism-good
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Is Democratic Socialism Good for the Democratic Party?
+  start: '2027-01-28T20:00:00-05:00'
+  additional_dates: []
+  venue: 92nd Street Y, New York – Buttenwieser Hall at The Arnhold Center
+  address: 1395 Lexington Ave, New York, NY
+  region: manhattan
+  price_min: 30.0
+  price_max: 30.0
+  is_free: false
+  price_note: ''
+  info_url: https://www.92ny.org/event/is-democratic-socialism-good-for-the-democratic-party
+  ticket_url: https://seats.92ny.org/single/212085
+  description_snippet: Join former NYC Mayor Bill de Blasio and Congressman Tom Suozzi with MS NOW’s Jonathan
+    Lemire for a timely debate.
+  content_hash: b138fc85fa192e27
+  sources:
+  - source_id: ninety_second_y
+    url: https://www.92ny.org/event/is-democratic-socialism-good-for-the-democratic-party
+    first_seen: '2026-12-23'
+    last_seen: '2026-12-23'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://seats.92ny.org/single/212085
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-23T12:35:52.875810-05:00'
+  - url: https://www.92ny.org/event/is-democratic-socialism-good-for-the-democratic-party
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-23T12:35:52.962960-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-23T12:35:52.875784-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

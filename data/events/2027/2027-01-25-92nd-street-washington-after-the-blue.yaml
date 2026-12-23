@@ -1,0 +1,54 @@
+id: 2027-01-25-92nd-street-washington-after-the-blue
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 'Washington After the Blue Tsunami: The Daily Beast Podcast Live with Joanna Coles, Jennifer
+    Welch, and David Rothkopf'
+  start: '2027-01-25T19:30:00-05:00'
+  additional_dates: []
+  venue: 92nd Street Y, New York – Buttenwieser Hall at The Arnhold Center
+  address: 1395 Lexington Ave, New York, NY
+  region: manhattan
+  price_min: 45.0
+  price_max: 45.0
+  is_free: false
+  price_note: ''
+  info_url: https://www.92ny.org/event/washington-after-the-blue-tsunami
+  ticket_url: https://seats.92ny.org/single/212100
+  description_snippet: Join Joanna Coles, Jennifer Welch, and David Rothkopf for an unmissable live taping
+    of The Daily Beast Podcast .
+  content_hash: 2b9f77b656511d84
+  sources:
+  - source_id: ninety_second_y
+    url: https://www.92ny.org/event/washington-after-the-blue-tsunami
+    first_seen: '2026-12-23'
+    last_seen: '2026-12-23'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://seats.92ny.org/single/212100
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-23T12:35:47.401028-05:00'
+  - url: https://www.92ny.org/event/washington-after-the-blue-tsunami
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-23T12:35:48.869658-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-23T12:35:47.401003-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}
