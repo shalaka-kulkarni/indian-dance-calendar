@@ -44,10 +44,10 @@ validation:
   - url: https://www.queenstheatre.org/events/2026-queensboro-dance-festival-tour-finale-1jdr
     ok: false
     status_code: 404
-    checked_at: '2026-12-23T12:35:18.297651-05:00'
+    checked_at: '2026-12-23T15:52:56.747356-05:00'
   problems:
   - 'archive info link dead: https://www.queenstheatre.org/events/2026-queensboro-dance-festival-tour-finale-1jdr'
-  validated_at: '2026-12-23T12:35:18.297644-05:00'
+  validated_at: '2026-12-23T15:52:56.747351-05:00'
 curated:
   forms:
   - kathak

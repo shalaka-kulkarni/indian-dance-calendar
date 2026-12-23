@@ -49,9 +49,9 @@ validation:
   - url: https://chhandayan.org/calendar/2026/10/3/vocal-concert-tharini-nagarkar
     ok: true
     status_code: 200
-    checked_at: '2026-12-23T12:35:29.914176-05:00'
+    checked_at: '2026-12-23T15:53:11.804013-05:00'
   problems: []
-  validated_at: '2026-12-23T12:35:29.914169-05:00'
+  validated_at: '2026-12-23T15:53:11.804005-05:00'
 curated:
   forms: []
   traditions: []
