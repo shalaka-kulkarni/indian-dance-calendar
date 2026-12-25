@@ -22,7 +22,7 @@ scraped:
   - source_id: ninety_second_y
     url: https://www.92ny.org/event/what-happened-to-your-friendships
     first_seen: '2026-12-21'
-    last_seen: '2026-12-23'
+    last_seen: '2026-12-25'
 ai:
   relevant: false
   kind: talk

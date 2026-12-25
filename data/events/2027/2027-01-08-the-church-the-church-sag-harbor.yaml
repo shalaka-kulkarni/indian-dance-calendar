@@ -1,0 +1,51 @@
+id: 2027-01-08-the-church-the-church-sag-harbor
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 'The Church, Sag Harbor with Works & Process presents Quaba V. Ernest / Venza Dance: No Exit:
+    An Illusion and Radio Renmen'
+  start: '2027-01-08T00:00:00-05:00'
+  additional_dates: []
+  venue: 'The Church, Sag Harbor with Works & Process presents Quaba V. Ernest / Venza Dance: No Exit:
+    An Illusion and Radio Renme'
+  address: ''
+  region: unknown
+  is_free: false
+  price_note: ''
+  info_url: https://www.dance-enthusiast.com/dance-listings/events/view/The-Church-Sag-Harbor-with-Works-Process-presents-Quaba-V.-Ernest-Venza-DanceNo-Exit-An-IllusionandRadio-Renmen-2027-01-08
+  ticket_url: ''
+  description_snippet: 'The Church, Sag Harbor with Works & Process presents Quaba V. Ernest / Venza Dance:
+    No Exit: An Illusion and Radio Renmen The Church Fri. January, 8 2027 @ 7:00pm'
+  content_hash: 9031b71c99e6d39a
+  sources:
+  - source_id: dance_enthusiast
+    url: https://www.dance-enthusiast.com/dance-listings/events/view/The-Church-Sag-Harbor-with-Works-Process-presents-Quaba-V.-Ernest-Venza-DanceNo-Exit-An-IllusionandRadio-Renmen-2027-01-08
+    first_seen: '2026-12-25'
+    last_seen: '2026-12-25'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: false
+    classified: false
+  link_checks:
+  - url: https://www.dance-enthusiast.com/dance-listings/events/view/The-Church-Sag-Harbor-with-Works-Process-presents-Quaba-V.-Ernest-Venza-DanceNo-Exit-An-IllusionandRadio-Renmen-2027-01-08
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-25T12:24:07.620587-05:00'
+  problems:
+  - no price information
+  - region unknown — can't confirm NYC metro
+  - not yet classified (no API key run)
+  validated_at: '2026-12-25T12:24:07.620553-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

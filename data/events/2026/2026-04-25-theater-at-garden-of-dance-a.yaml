@@ -44,9 +44,9 @@ validation:
   - url: https://www.tickettailor.com/events/fragranceofalegendrememberingrukminideviarundale/2075113
     ok: true
     status_code: 200
-    checked_at: '2026-12-23T15:52:50.228469-05:00'
+    checked_at: '2026-12-25T12:23:22.841935-05:00'
   problems: []
-  validated_at: '2026-12-23T15:52:50.228466-05:00'
+  validated_at: '2026-12-25T12:23:22.841926-05:00'
 curated:
   forms:
   - bharatanatyam

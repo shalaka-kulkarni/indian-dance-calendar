@@ -1,0 +1,49 @@
+id: 2027-01-08-kaatsbaan-cultural-kaatsbaan-cultural-park-presents
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Kaatsbaan Cultural Park presents Juilliard Risk Lab Residency Showing
+  start: '2027-01-08T00:00:00-05:00'
+  additional_dates: []
+  venue: Kaatsbaan Cultural Park
+  address: ''
+  region: unknown
+  is_free: false
+  price_note: ''
+  info_url: https://ci.ovationtix.com/36035/production/1296240?performanceId=11889420
+  ticket_url: ''
+  description_snippet: Kaatsbaan Cultural Park presents Juilliard Risk Lab Residency Showing Kaatsbaan
+    Cultural Park Fri. January, 8 2027 @ 6:00pm
+  content_hash: 3787737aa26408ba
+  sources:
+  - source_id: dance_enthusiast
+    url: https://www.dance-enthusiast.com/dance-listings/events/view/Kaatsbaan-Cultural-Park-presents-Juilliard-Risk-Lab-Residency-Showing-2027-01-08
+    first_seen: '2026-12-25'
+    last_seen: '2026-12-25'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: false
+    classified: false
+  link_checks:
+  - url: https://ci.ovationtix.com/36035/production/1296240?performanceId=11889420
+    ok: true
+    status_code: 403
+    checked_at: '2026-12-25T12:24:07.531269-05:00'
+  problems:
+  - no price information
+  - region unknown — can't confirm NYC metro
+  - not yet classified (no API key run)
+  validated_at: '2026-12-25T12:24:07.531231-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

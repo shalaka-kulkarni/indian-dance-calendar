@@ -4,8 +4,8 @@ was_published: false
 needs_recheck: false
 scraped:
   title: New Year Weekend Bollywood Cruise Desi Dinner Buffet Saturday Night Jan 2
-  start: '2027-01-02T18:00:00-05:00'
-  end: '2027-01-02T22:00:00-05:00'
+  start: '2027-01-02T17:30:00-05:00'
+  end: '2027-01-02T21:30:00-05:00'
   additional_dates: []
   venue: Skyport Marina
   address: 2430 FDR Drive North, New York, NY
@@ -17,12 +17,12 @@ scraped:
   info_url: https://events.sulekha.com/bollywood-holidays-cruise-party-desi-dinner-buffet-saturday-night-dec-19_event-in_new-york-ny_402682
   ticket_url: https://events.sulekha.com/bollywood-holidays-cruise-party-desi-dinner-buffet-saturday-night-dec-19_event-in_new-york-ny_402682
   description_snippet: Bollywood Holidays Cruise Party Desi Dinner Buffet Saturday Night Dec 19
-  content_hash: e56dee01c316e2e7
+  content_hash: 36d8bb54f5ac7f02
   sources:
   - source_id: sulekha
     url: https://events.sulekha.com/bollywood-holidays-cruise-party-desi-dinner-buffet-saturday-night-dec-19_event-in_new-york-ny_402682
     first_seen: '2026-11-04'
-    last_seen: '2026-12-23'
+    last_seen: '2026-12-25'
 ai:
   relevant: false
   kind: performance
