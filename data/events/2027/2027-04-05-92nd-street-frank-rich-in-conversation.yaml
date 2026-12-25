@@ -1,5 +1,5 @@
 id: 2027-04-05-92nd-street-frank-rich-in-conversation
-status: needs_attention
+status: rejected
 was_published: false
 needs_recheck: false
 scraped:
@@ -24,28 +24,33 @@ scraped:
     url: https://www.92ny.org/event/frank-rich-with-julia-louis-dreyfus
     first_seen: '2026-12-25'
     last_seen: '2026-12-25'
+ai:
+  relevant: false
+  kind: talk
+  art_form: dance
+  traditions: []
+  forms: []
+  music_styles: []
+  presenter_type: unknown
+  confidence: high
+  reasoning: 'Not Indian dance or music: book talk.'
+  model: claude-opus-5-5
+  classified_at: '2026-12-25'
 validation:
   passed: false
   checks:
     has_info_url: true
     specific_url: true
-    links_live: true
+    links_live: false
     date_valid: true
     price_known: true
     in_metro: true
     classified: false
-  link_checks:
-  - url: https://seats.92ny.org/single/212049
-    ok: true
-    status_code: 200
-    checked_at: '2026-12-25T12:24:11.084655-05:00'
-  - url: https://www.92ny.org/event/frank-rich-with-julia-louis-dreyfus
-    ok: true
-    status_code: 200
-    checked_at: '2026-12-25T12:24:11.135765-05:00'
+  link_checks: []
   problems:
-  - not yet classified (no API key run)
-  validated_at: '2026-12-25T12:24:11.084623-05:00'
+  - links not yet verified (offline run)
+  - classified not-relevant
+  validated_at: '2026-12-25T15:52:09.614971-05:00'
 curated:
   forms: []
   traditions: []
