@@ -43,9 +43,9 @@ validation:
   - url: https://www.silambamphoenix.org/upcoming-events
     ok: true
     status_code: 200
-    checked_at: '2026-12-25T12:23:55.616529-05:00'
+    checked_at: '2026-12-25T15:53:06.189457-05:00'
   problems: []
-  validated_at: '2026-12-25T12:23:55.616520-05:00'
+  validated_at: '2026-12-25T15:53:06.189453-05:00'
 curated:
   forms: []
   traditions: []

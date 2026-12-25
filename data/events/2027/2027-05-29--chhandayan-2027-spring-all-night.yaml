@@ -54,10 +54,10 @@ validation:
   - url: https://chhandayan.org/calendar/2026/10/24/chhandayan-2026-all-night-concert-ph2d8-e6mdp
     ok: true
     status_code: 200
-    checked_at: '2026-12-25T12:24:12.286790-05:00'
+    checked_at: '2026-12-25T15:53:19.912563-05:00'
   problems:
   - no price information
-  validated_at: '2026-12-25T12:24:12.286754-05:00'
+  validated_at: '2026-12-25T15:53:19.912544-05:00'
 curated:
   forms: []
   traditions: []

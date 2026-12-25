@@ -46,9 +46,9 @@ validation:
   - url: https://parks.westchestercountyny.gov/press-releases/celebrate-culture-and-community-at-the-heritage-of-india-festival-at-kensico-dam-plaza-on-august-2
     ok: true
     status_code: 403
-    checked_at: '2026-12-25T12:23:27.961810-05:00'
+    checked_at: '2026-12-25T15:52:41.832358-05:00'
   problems: []
-  validated_at: '2026-12-25T12:23:27.961801-05:00'
+  validated_at: '2026-12-25T15:52:41.832353-05:00'
 curated:
   forms:
   - folk
