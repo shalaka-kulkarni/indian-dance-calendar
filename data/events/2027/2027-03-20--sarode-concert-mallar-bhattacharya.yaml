@@ -54,10 +54,10 @@ validation:
   - url: https://chhandayan.org/calendar/2027/3/20/sarode-concert-mallar-bhattacharya
     ok: true
     status_code: 200
-    checked_at: '2026-12-25T15:53:18.275604-05:00'
+    checked_at: '2026-12-26T12:41:40.927342-05:00'
   problems:
   - no price information
-  validated_at: '2026-12-25T15:53:18.275585-05:00'
+  validated_at: '2026-12-26T12:41:40.927323-05:00'
 curated:
   forms: []
   traditions: []

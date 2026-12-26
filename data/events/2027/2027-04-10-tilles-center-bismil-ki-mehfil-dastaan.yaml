@@ -50,9 +50,9 @@ validation:
   - url: https://events.sulekha.com/bismil-ki-mehfil-dastaan-tour-live-in-new-york_event-in_greenvale-ny_403390
     ok: true
     status_code: 200
-    checked_at: '2026-12-25T15:53:18.592238-05:00'
+    checked_at: '2026-12-26T12:41:41.235666-05:00'
   problems: []
-  validated_at: '2026-12-25T15:53:18.592218-05:00'
+  validated_at: '2026-12-26T12:41:41.235645-05:00'
 curated:
   forms: []
   traditions: []

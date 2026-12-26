@@ -49,9 +49,9 @@ validation:
   - url: https://chhandayan.org/calendar/2026/10/4/sarode-concert-rajrupa-chowdhury
     ok: true
     status_code: 200
-    checked_at: '2026-12-25T15:53:02.770918-05:00'
+    checked_at: '2026-12-26T12:41:26.027243-05:00'
   problems: []
-  validated_at: '2026-12-25T15:53:02.770912-05:00'
+  validated_at: '2026-12-26T12:41:26.027235-05:00'
 curated:
   forms: []
   traditions: []
