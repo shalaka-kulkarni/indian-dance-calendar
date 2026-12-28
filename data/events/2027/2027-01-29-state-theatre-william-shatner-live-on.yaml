@@ -1,0 +1,58 @@
+id: 2027-01-29-state-theatre-william-shatner-live-on
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 'William Shatner Live on Stage with Star Trek II: The Wrath of Khan'
+  start: '2027-01-29T19:30:00-05:00'
+  end: '2027-01-29T21:30:00-05:00'
+  additional_dates: []
+  venue: State Theatre New Jersey
+  address: 15 Livingston Avenue, New Brunswick
+  region: new_jersey
+  price_min: 50.0
+  price_max: 50.0
+  is_free: false
+  price_note: ''
+  info_url: https://www.stnj.org/events/detail/william-shatner-live-on-stage-with-star-trek-ii-the-wrath-of-khan-2027
+  ticket_url: https://my.stnj.org/25663/25664
+  description_snippet: 'Set your phasers to stun! Prepare to be beamed up for an unforgettable night with
+    the original “Captain James T. Kirk,” award-winning actor William Shatner. Following a screening of
+    the classic Star Trek II: Wrath of Khan, William Shatner takes the stage to share fascinating and
+    humorous behind-the-scenes stories from his life and illustrious career, including answering audience
+    questions. VIP tickets are available, which include a post-show photo opportunity with Mr. Shatner.
+    It''s going to be a warp-speed, once-in-a-lifetime adventure you won''t want to miss!'
+  content_hash: 8872526fddf847ff
+  sources:
+  - source_id: state_theatre_nj
+    url: https://www.stnj.org/events/detail/william-shatner-live-on-stage-with-star-trek-ii-the-wrath-of-khan-2027
+    first_seen: '2026-12-28'
+    last_seen: '2026-12-28'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://my.stnj.org/25663/25664
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-28T16:05:49.222936-05:00'
+  - url: https://www.stnj.org/events/detail/william-shatner-live-on-stage-with-star-trek-ii-the-wrath-of-khan-2027
+    ok: true
+    status_code: 406
+    checked_at: '2026-12-28T16:05:49.307094-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-28T16:05:49.222923-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

@@ -1,0 +1,49 @@
+id: 2026-12-31-club-nexo-bollywood-royale-desi-new
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 'Bollywood Royale : Desi New Years Eve BalldropNexo Times Square'
+  start: '2026-12-31T21:00:00-05:00'
+  end: '2027-01-01T06:00:00-05:00'
+  additional_dates: []
+  venue: CLUB NEXO NYC
+  address: 29 West 36th Street, New York, NY
+  region: manhattan
+  price_min: 30.0
+  price_max: 30.0
+  is_free: false
+  price_note: ''
+  info_url: https://events.sulekha.com/bollywood-royale-desi-new-years-eve-balldrop-nexo-times-square_event-in_new-york-ny_403406
+  ticket_url: https://events.sulekha.com/bollywood-royale-desi-new-years-eve-balldrop-nexo-times-square_event-in_new-york-ny_403406
+  description_snippet: 'Bollywood Royale : Desi New Years Eve BalldropNexo Times Square'
+  content_hash: 349c39c2fde3e3bf
+  sources:
+  - source_id: sulekha
+    url: https://events.sulekha.com/bollywood-royale-desi-new-years-eve-balldrop-nexo-times-square_event-in_new-york-ny_403406
+    first_seen: '2026-12-28'
+    last_seen: '2026-12-28'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://events.sulekha.com/bollywood-royale-desi-new-years-eve-balldrop-nexo-times-square_event-in_new-york-ny_403406
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-28T16:05:47.289017-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2026-12-28T16:05:47.289001-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

@@ -22,7 +22,7 @@ scraped:
   - source_id: sulekha
     url: https://events.sulekha.com/new-york-first-dance-of-2027-bollywood-edition-ft-dj-harpz-at-casa-ce-ce_event-in_new-york-ny_403282
     first_seen: '2026-12-18'
-    last_seen: '2026-12-25'
+    last_seen: '2026-12-28'
 ai:
   relevant: false
   kind: other

@@ -1,0 +1,48 @@
+id: 2027-01-11-jack-crystal-duets-duets
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Duets Duets
+  start: '2027-01-11T00:00:00-05:00'
+  additional_dates: []
+  venue: Jack Crystal Theater
+  address: ''
+  region: unknown
+  is_free: false
+  price_note: ''
+  info_url: https://www.dance-enthusiast.com/dance-listings/events/view/Duets-Duets-2027-01-11_12
+  ticket_url: ''
+  description_snippet: Duets Duets Jack Crystal Theater Mon. January, 11 2027 @ 7:30pm
+  content_hash: c06f3cd2ad779ab9
+  sources:
+  - source_id: dance_enthusiast
+    url: https://www.dance-enthusiast.com/dance-listings/events/view/Duets-Duets-2027-01-11_12
+    first_seen: '2026-12-28'
+    last_seen: '2026-12-28'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: false
+    classified: false
+  link_checks:
+  - url: https://www.dance-enthusiast.com/dance-listings/events/view/Duets-Duets-2027-01-11_12
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-28T16:05:48.823588-05:00'
+  problems:
+  - no price information
+  - region unknown — can't confirm NYC metro
+  - not yet classified (no API key run)
+  validated_at: '2026-12-28T16:05:48.823574-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

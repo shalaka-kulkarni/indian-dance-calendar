@@ -1,0 +1,47 @@
+id: 2027-01-09-alice-tully-days-of-awe
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Days of Awe
+  start: '2027-01-09T00:00:00-05:00'
+  additional_dates: []
+  venue: Alice Tully Hall at Lincoln Center
+  address: ''
+  region: manhattan
+  is_free: false
+  price_note: ''
+  info_url: https://lincolncenter.org/series/lincoln-center-presents/heidi-latsky-dance-571
+  ticket_url: ''
+  description_snippet: Days of Awe Alice Tully Hall at Lincoln Center Sat. January, 9 2027 @ 7:30pm
+  content_hash: 87d69715c582036e
+  sources:
+  - source_id: dance_enthusiast
+    url: https://www.dance-enthusiast.com/dance-listings/events/view/Days-of-Awe-2027-01-09_10
+    first_seen: '2026-12-28'
+    last_seen: '2026-12-28'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://lincolncenter.org/series/lincoln-center-presents/heidi-latsky-dance-571
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-28T16:05:48.011889-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-28T16:05:48.011876-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

@@ -25,7 +25,7 @@ scraped:
   - source_id: state_theatre_nj
     url: https://www.stnj.org/events/detail/rhapsody-on-a-theme-of-paganini-njsymphony-1
     first_seen: '2026-12-21'
-    last_seen: '2026-12-25'
+    last_seen: '2026-12-28'
 ai:
   relevant: false
   kind: performance
