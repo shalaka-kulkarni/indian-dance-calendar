@@ -1,5 +1,5 @@
 id: 2027-01-09-92ny-92ny-harkness-dance-center
-status: needs_attention
+status: rejected
 was_published: false
 needs_recheck: false
 scraped:
@@ -21,25 +21,34 @@ scraped:
     url: https://www.dance-enthusiast.com/dance-listings/events/view/92NY-Harkness-Dance-Center-Presents-FLOCK-The-Designer-US-Premiere-2027-01-09_10
     first_seen: '2026-12-28'
     last_seen: '2026-12-28'
+ai:
+  relevant: false
+  kind: performance
+  art_form: dance
+  traditions: []
+  forms: []
+  music_styles: []
+  presenter_type: unknown
+  confidence: high
+  reasoning: 'No Indian dance named: contemporary dance premiere at 92NY Harkness Dance Center.'
+  model: claude-opus-5-5
+  classified_at: '2026-12-28'
 validation:
   passed: false
   checks:
     has_info_url: true
     specific_url: true
-    links_live: true
+    links_live: false
     date_valid: true
     price_known: false
     in_metro: true
     classified: false
-  link_checks:
-  - url: https://www.dance-enthusiast.com/dance-listings/events/view/92NY-Harkness-Dance-Center-Presents-FLOCK-The-Designer-US-Premiere-2027-01-09_10
-    ok: true
-    status_code: 200
-    checked_at: '2026-12-28T16:05:47.555419-05:00'
+  link_checks: []
   problems:
+  - links not yet verified (offline run)
   - no price information
-  - not yet classified (no API key run)
-  validated_at: '2026-12-28T16:05:47.555406-05:00'
+  - classified not-relevant
+  validated_at: '2026-12-28T16:07:31.397140-05:00'
 curated:
   forms: []
   traditions: []
