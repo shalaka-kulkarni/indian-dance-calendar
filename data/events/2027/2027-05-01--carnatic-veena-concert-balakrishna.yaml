@@ -54,10 +54,10 @@ validation:
   - url: https://chhandayan.org/calendar/2027/5/1/carnatic-veena-concert-balakrishna-d
     ok: true
     status_code: 200
-    checked_at: '2026-12-28T16:05:50.243997-05:00'
+    checked_at: '2026-12-28T16:08:26.574172-05:00'
   problems:
   - no price information
-  validated_at: '2026-12-28T16:05:50.243983-05:00'
+  validated_at: '2026-12-28T16:08:26.574153-05:00'
 curated:
   forms: []
   traditions: []
