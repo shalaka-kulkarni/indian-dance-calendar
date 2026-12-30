@@ -49,9 +49,9 @@ validation:
   - url: https://chhandayan.org/calendar/2026/12/5/tabla-solo-jorge-ramiro
     ok: true
     status_code: 200
-    checked_at: '2026-12-30T17:22:25.660897-05:00'
+    checked_at: '2026-12-30T17:24:43.721790-05:00'
   problems: []
-  validated_at: '2026-12-30T17:22:25.660894-05:00'
+  validated_at: '2026-12-30T17:24:43.721783-05:00'
 curated:
   forms: []
   traditions: []
