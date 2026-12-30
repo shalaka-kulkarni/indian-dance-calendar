@@ -22,7 +22,7 @@ scraped:
   - source_id: sulekha
     url: https://events.sulekha.com/bismil-ki-mehfil-dastaan-tour-live-in-new-york_event-in_greenvale-ny_403390
     first_seen: '2026-12-25'
-    last_seen: '2026-12-28'
+    last_seen: '2026-12-30'
 ai:
   relevant: true
   kind: performance
@@ -50,9 +50,9 @@ validation:
   - url: https://events.sulekha.com/bismil-ki-mehfil-dastaan-tour-live-in-new-york_event-in_greenvale-ny_403390
     ok: true
     status_code: 200
-    checked_at: '2026-12-28T16:08:26.476841-05:00'
+    checked_at: '2026-12-30T17:22:30.469606-05:00'
   problems: []
-  validated_at: '2026-12-28T16:08:26.476813-05:00'
+  validated_at: '2026-12-30T17:22:30.469593-05:00'
 curated:
   forms: []
   traditions: []

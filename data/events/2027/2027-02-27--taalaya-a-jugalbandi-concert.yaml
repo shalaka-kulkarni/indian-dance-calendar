@@ -1,0 +1,53 @@
+id: 2027-02-27--taalaya-a-jugalbandi-concert
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: Taalaya – a Jugalbandi Concert of Carnatic and Hindustani music
+  start: '2027-02-27T00:00:00-05:00'
+  additional_dates: []
+  venue: ''
+  address: ''
+  region: manhattan
+  is_free: false
+  price_note: ''
+  info_url: https://chhandayan.org/calendar/2027/2/27/taalaya-a-jugalbandi-concert-of-carnatic-and-hindustani-music
+  ticket_url: ''
+  description_snippet: Feb 27 7:30 PM 19:30 Baithak , New York , Online Taalaya - a Jugalbandi Concert
+    of Carnatic and Hindustani music Saturday, February 27, 2027 7:30 PM 9:00 PM 19:30 21:00 Chhandayan
+    Center for Indian Music (map) Google Calendar ICS Mridangam - Siddharth Ragavan Tabla - Kushal Sahabir
+    Veena - Krishna Palya Sitar - Kavindra Sahabir Come join us at the Chhandayan Center for a performance
+    combining the two main Indian classical traditions, performed by a talented group of young musicians.
+    The performance will also be streamed live. Purchase Tickets/Streaming Access Siddharth Ragavan Siddharth
+    Ragava
+  content_hash: 2e78064db464758f
+  sources:
+  - source_id: chhandayan
+    url: https://chhandayan.org/calendar/2027/2/27/taalaya-a-jugalbandi-concert-of-carnatic-and-hindustani-music
+    first_seen: '2026-12-30'
+    last_seen: '2026-12-30'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://chhandayan.org/calendar/2027/2/27/taalaya-a-jugalbandi-concert-of-carnatic-and-hindustani-music
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-30T17:22:28.167074-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2026-12-30T17:22:28.167062-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

@@ -49,9 +49,9 @@ validation:
   - url: https://chhandayan.org/calendar/2025/7/26/sitar-concert-kalyanjit-das-lgsd8
     ok: true
     status_code: 200
-    checked_at: '2026-12-28T16:08:17.284741-05:00'
+    checked_at: '2026-12-30T17:22:11.707806-05:00'
   problems: []
-  validated_at: '2026-12-28T16:08:17.284733-05:00'
+  validated_at: '2026-12-30T17:22:11.707804-05:00'
 curated:
   forms: []
   traditions: []

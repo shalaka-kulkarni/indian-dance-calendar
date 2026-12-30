@@ -22,7 +22,7 @@ scraped:
   - source_id: sulekha
     url: https://events.sulekha.com/bollywood-royale-desi-new-years-eve-balldrop-nexo-times-square_event-in_new-york-ny_403406
     first_seen: '2026-12-28'
-    last_seen: '2026-12-28'
+    last_seen: '2026-12-30'
 ai:
   relevant: false
   kind: other

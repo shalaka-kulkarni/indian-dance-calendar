@@ -46,9 +46,9 @@ validation:
   - url: https://events.sulekha.com/grand-qawwali-night-by-ali-zaman-zaki-taji_event-in_westbury-ny_402833
     ok: true
     status_code: 200
-    checked_at: '2026-12-28T16:08:25.547111-05:00'
+    checked_at: '2026-12-30T17:22:25.150829-05:00'
   problems: []
-  validated_at: '2026-12-28T16:08:25.547103-05:00'
+  validated_at: '2026-12-30T17:22:25.150826-05:00'
 curated:
   forms: []
   traditions: []

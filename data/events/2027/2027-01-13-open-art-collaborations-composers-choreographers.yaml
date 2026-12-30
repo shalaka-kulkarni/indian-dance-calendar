@@ -1,0 +1,49 @@
+id: 2027-01-13-open-art-collaborations-composers-choreographers
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 'COLLABORATIONS: Composers + Choreographers'
+  start: '2027-01-13T00:00:00-05:00'
+  additional_dates: []
+  venue: Open Art Studio, 605A
+  address: ''
+  region: unknown
+  is_free: false
+  price_note: ''
+  info_url: https://www.openartsstudio.org/605a-music-series
+  ticket_url: ''
+  description_snippet: 'COLLABORATIONS: Composers + Choreographers Open Art Studio, 605A Wed. January,
+    13 2027 @ 8:00pm'
+  content_hash: 03cbffb9e966bf81
+  sources:
+  - source_id: dance_enthusiast
+    url: https://www.dance-enthusiast.com/dance-listings/events/view/COLLABORATIONS-Composers-Choreographers-2027-01-13
+    first_seen: '2026-12-30'
+    last_seen: '2026-12-30'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: false
+    classified: false
+  link_checks:
+  - url: https://www.openartsstudio.org/605a-music-series
+    ok: true
+    status_code: 200
+    checked_at: '2026-12-30T17:22:27.568995-05:00'
+  problems:
+  - no price information
+  - region unknown — can't confirm NYC metro
+  - not yet classified (no API key run)
+  validated_at: '2026-12-30T17:22:27.568982-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}
