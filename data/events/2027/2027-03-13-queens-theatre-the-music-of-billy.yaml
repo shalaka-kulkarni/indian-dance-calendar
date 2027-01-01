@@ -21,7 +21,7 @@ scraped:
   - source_id: queens_theatre
     url: https://queenstheatre.org/events/the-music-of-billy-joel-dc89
     first_seen: '2026-12-30'
-    last_seen: '2026-12-30'
+    last_seen: '2027-01-01'
 ai:
   relevant: false
   kind: performance

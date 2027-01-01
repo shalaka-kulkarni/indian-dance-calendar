@@ -4,7 +4,7 @@ was_published: false
 needs_recheck: false
 scraped:
   title: 2027 Out-FRONT! Festival presents Jordan Demetrious Lloyd, Pioneers Go East Collective, and slowdanger
-  start: '2027-01-09T00:00:00-05:00'
+  start: '2027-01-09T17:00:00-05:00'
   additional_dates: []
   venue: Danspace Project at St. Mark’s Church
   address: ''
@@ -15,12 +15,12 @@ scraped:
   ticket_url: ''
   description_snippet: 2027 Out-FRONT! Festival presents Jordan Demetrious Lloyd, Pioneers Go East Collective,
     and slowdanger Danspace Project at St. Mark’s Church Sat. January, 9 2027 @ 5:00pm
-  content_hash: 55b5ec69fe08c40f
+  content_hash: c9810b936f7867b9
   sources:
   - source_id: dance_enthusiast
     url: https://www.dance-enthusiast.com/dance-listings/events/view/2027-Out-FRONT-Festival-presents-Jordan-Demetrious-Lloyd-Pioneers-Go-East-Collective-and-slowdanger-2027-01-09
     first_seen: '2026-12-28'
-    last_seen: '2026-12-30'
+    last_seen: '2027-01-01'
 ai:
   relevant: false
   kind: performance

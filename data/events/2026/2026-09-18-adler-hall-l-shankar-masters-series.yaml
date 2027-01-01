@@ -46,9 +46,9 @@ validation:
   - url: https://worldmusiccentral.org/l-shankar-to-present-decades-of-violin-innovation-in-manhattan/
     ok: true
     status_code: 403
-    checked_at: '2026-12-30T17:24:23.298295-05:00'
+    checked_at: '2027-01-01T13:27:01.424402-05:00'
   problems: []
-  validated_at: '2026-12-30T17:24:23.298290-05:00'
+  validated_at: '2027-01-01T13:27:01.424396-05:00'
 curated:
   forms: []
   art_form: music

@@ -43,9 +43,9 @@ validation:
   - url: https://www.cmana.org/etn/vignesh-ishwar/
     ok: true
     status_code: 200
-    checked_at: '2026-12-30T17:24:31.006034-05:00'
+    checked_at: '2027-01-01T13:27:06.351509-05:00'
   problems: []
-  validated_at: '2026-12-30T17:24:31.006028-05:00'
+  validated_at: '2027-01-01T13:27:06.351502-05:00'
 curated:
   forms: []
   traditions: []

@@ -23,7 +23,7 @@ scraped:
   - source_id: ninety_second_y
     url: https://www.92ny.org/event/the-radical-practice-of-self-empathy
     first_seen: '2026-12-21'
-    last_seen: '2026-12-30'
+    last_seen: '2027-01-01'
 ai:
   relevant: false
   kind: workshop

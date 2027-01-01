@@ -1,0 +1,51 @@
+id: 2027-06-26--2026-chhandayan-annual-students
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 2026 Chhandayan Annual Students Day Concert
+  start: '2027-06-26T00:00:00-04:00'
+  additional_dates: []
+  venue: ''
+  address: ''
+  region: manhattan
+  is_free: false
+  price_note: ''
+  info_url: https://chhandayan.org/calendar/2024/6/22/chhandayan-annual-students-day-concert-live-e9afp-xkrhy-l35sh
+  ticket_url: ''
+  description_snippet: Jun 26 10:00 AM 10:00 Youth Concert , New York , Online 2026 Chhandayan Annual
+    Students Day Concert Saturday, June 26, 2027 10:00 AM 5:00 PM 10:00 17:00 Chhandayan Center For Indian
+    Music (map) Google Calendar ICS Chhandayan Annual Students Day Concert This is an annual event of
+    Chhandayan, in which all students and their parents participate. Purchase Tickets and Streaming Access
+    The program will start be announced closer to the event. View Event →
+  content_hash: 1695d5e930afa580
+  sources:
+  - source_id: chhandayan
+    url: https://chhandayan.org/calendar/2024/6/22/chhandayan-annual-students-day-concert-live-e9afp-xkrhy-l35sh
+    first_seen: '2027-01-01'
+    last_seen: '2027-01-01'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://chhandayan.org/calendar/2024/6/22/chhandayan-annual-students-day-concert-live-e9afp-xkrhy-l35sh
+    ok: true
+    status_code: 200
+    checked_at: '2027-01-01T13:27:25.268852-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2027-01-01T13:27:25.268830-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

@@ -1,0 +1,52 @@
+id: 2027-01-30-the-sanctuary-2027-cwp-inclusion-concert
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 2027 CWP Inclusion Concert — The Center at West Park
+  start: '2027-01-30T16:00:00-05:00'
+  end: '2027-01-30T18:00:00-05:00'
+  additional_dates: []
+  venue: The Sanctuary at St. Paul & St. Andrew
+  address: '263 West 86th Street
+
+    New York, NY, 10024
+
+    United States'
+  region: manhattan
+  is_free: false
+  price_note: ''
+  info_url: https://www.centeratwestpark.org/calendar/2027/1/30/2027-cwp-inclusion-concert-1
+  ticket_url: ''
+  description_snippet: ''
+  content_hash: 6f5011f6297bdbe4
+  sources:
+  - source_id: center_at_west_park
+    url: https://www.centeratwestpark.org/calendar/2027/1/30/2027-cwp-inclusion-concert-1
+    first_seen: '2027-01-01'
+    last_seen: '2027-01-01'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.centeratwestpark.org/calendar/2027/1/30/2027-cwp-inclusion-concert-1
+    ok: true
+    status_code: 200
+    checked_at: '2027-01-01T13:27:24.065093-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2027-01-01T13:27:24.065071-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

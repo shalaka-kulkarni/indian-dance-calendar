@@ -22,7 +22,7 @@ scraped:
   - source_id: ninety_second_y
     url: https://www.92ny.org/event/is-democratic-socialism-good-for-the-democratic-party
     first_seen: '2026-12-23'
-    last_seen: '2026-12-30'
+    last_seen: '2027-01-01'
 ai:
   relevant: false
   kind: talk

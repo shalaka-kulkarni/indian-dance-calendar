@@ -4,7 +4,7 @@ was_published: false
 needs_recheck: false
 scraped:
   title: 'COLLABORATIONS: Composers + Choreographers'
-  start: '2027-01-13T00:00:00-05:00'
+  start: '2027-01-13T20:00:00-05:00'
   additional_dates: []
   venue: Open Art Studio, 605A
   address: ''
@@ -15,12 +15,12 @@ scraped:
   ticket_url: ''
   description_snippet: 'COLLABORATIONS: Composers + Choreographers Open Art Studio, 605A Wed. January,
     13 2027 @ 8:00pm'
-  content_hash: 03cbffb9e966bf81
+  content_hash: 1483f3df374ea22d
   sources:
   - source_id: dance_enthusiast
     url: https://www.dance-enthusiast.com/dance-listings/events/view/COLLABORATIONS-Composers-Choreographers-2027-01-13
     first_seen: '2026-12-30'
-    last_seen: '2026-12-30'
+    last_seen: '2027-01-01'
 ai:
   relevant: false
   kind: performance

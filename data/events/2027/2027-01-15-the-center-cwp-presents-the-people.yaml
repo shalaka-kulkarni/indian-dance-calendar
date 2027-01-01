@@ -1,0 +1,52 @@
+id: 2027-01-15-the-center-cwp-presents-the-people
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 'CWP Presents: The People Speak — The Center at West Park'
+  start: '2027-01-15T19:00:00-05:00'
+  end: '2027-01-15T21:00:00-05:00'
+  additional_dates: []
+  venue: The Center at West Park
+  address: '263 West 86th Street
+
+    New York, NY, 10024
+
+    United States'
+  region: manhattan
+  is_free: false
+  price_note: ''
+  info_url: https://www.centeratwestpark.org/calendar/2027/1/15/cwp-presents-the-people-speak
+  ticket_url: ''
+  description_snippet: ''
+  content_hash: 754e42240038901e
+  sources:
+  - source_id: center_at_west_park
+    url: https://www.centeratwestpark.org/calendar/2027/1/15/cwp-presents-the-people-speak
+    first_seen: '2027-01-01'
+    last_seen: '2027-01-01'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.centeratwestpark.org/calendar/2027/1/15/cwp-presents-the-people-speak
+    ok: true
+    status_code: 200
+    checked_at: '2027-01-01T13:27:23.747244-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2027-01-01T13:27:23.747224-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

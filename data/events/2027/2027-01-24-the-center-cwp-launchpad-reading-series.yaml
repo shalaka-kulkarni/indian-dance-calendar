@@ -1,0 +1,53 @@
+id: 2027-01-24-the-center-cwp-launchpad-reading-series
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: 'CWP Launchpad Reading Series Presents: Sävë thë Whälës, Etc by David L. Caruso In Partnership
+    with 1319 Press — The Center at West Park'
+  start: '2027-01-24T19:00:00-05:00'
+  end: '2027-01-24T20:30:00-05:00'
+  additional_dates: []
+  venue: The Center at West Park
+  address: '263 West 86th Street
+
+    New York, NY, 10024
+
+    United States'
+  region: manhattan
+  is_free: false
+  price_note: ''
+  info_url: https://www.centeratwestpark.org/calendar/2027/1/12/cwp-launchpad-reading-series-in-partnership-with-1319-press-7chyl-9x3bm-wwdxf
+  ticket_url: ''
+  description_snippet: ''
+  content_hash: 2e1cf27835d63e39
+  sources:
+  - source_id: center_at_west_park
+    url: https://www.centeratwestpark.org/calendar/2027/1/12/cwp-launchpad-reading-series-in-partnership-with-1319-press-7chyl-9x3bm-wwdxf
+    first_seen: '2027-01-01'
+    last_seen: '2027-01-01'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: false
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.centeratwestpark.org/calendar/2027/1/12/cwp-launchpad-reading-series-in-partnership-with-1319-press-7chyl-9x3bm-wwdxf
+    ok: true
+    status_code: 200
+    checked_at: '2027-01-01T13:27:23.857620-05:00'
+  problems:
+  - no price information
+  - not yet classified (no API key run)
+  validated_at: '2027-01-01T13:27:23.857596-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}

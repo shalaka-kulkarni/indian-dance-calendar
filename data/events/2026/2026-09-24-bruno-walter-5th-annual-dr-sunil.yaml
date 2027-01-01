@@ -50,9 +50,9 @@ validation:
   - url: https://www.amnewscurtainraiser.com/2026/08/erasing-borders-dance-festival-returns.html
     ok: true
     status_code: 204
-    checked_at: '2026-12-30T17:24:31.401402-05:00'
+    checked_at: '2027-01-01T13:27:06.879321-05:00'
   problems: []
-  validated_at: '2026-12-30T17:24:31.401395-05:00'
+  validated_at: '2027-01-01T13:27:06.879314-05:00'
 curated:
   forms:
   - bharatanatyam

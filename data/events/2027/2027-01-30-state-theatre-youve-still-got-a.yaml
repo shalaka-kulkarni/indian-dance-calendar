@@ -1,0 +1,58 @@
+id: 2027-01-30-state-theatre-youve-still-got-a
+status: needs_attention
+was_published: false
+needs_recheck: false
+scraped:
+  title: You've Still Got a Friend
+  start: '2027-01-30T15:00:00-05:00'
+  end: '2027-01-30T15:00:00-05:00'
+  additional_dates: []
+  venue: State Theatre New Jersey
+  address: 15 Livingston Avenue, New Brunswick
+  region: new_jersey
+  price_min: 46.0
+  price_max: 46.0
+  is_free: false
+  price_note: ''
+  info_url: https://www.stnj.org/events/detail/youve-still-got-a-friend-2027
+  ticket_url: https://my.stnj.org/25229/25230
+  description_snippet: This concert event weaves together iconic songs and heartfelt performances with
+    the stories behind the music, and celebrates the friendship and collaboration of Carole King and James
+    Taylor. This nostalgic, feel-good journey through the lives of two legendary artists features beloved
+    favorites like “Fire and Rain,” “Beautiful,” “Sweet Baby James,” and “I Feel the Earth Move.” Audiences
+    are invited into an evening of timeless songwriting and storytelling, highlighting the joy, warmth,
+    and tenderness of a remarkable friendship, and the music it inspired.
+  content_hash: 8a927be8fda5ac92
+  sources:
+  - source_id: state_theatre_nj
+    url: https://www.stnj.org/events/detail/youve-still-got-a-friend-2027
+    first_seen: '2027-01-01'
+    last_seen: '2027-01-01'
+validation:
+  passed: false
+  checks:
+    has_info_url: true
+    specific_url: true
+    links_live: true
+    date_valid: true
+    price_known: true
+    in_metro: true
+    classified: false
+  link_checks:
+  - url: https://www.stnj.org/events/detail/youve-still-got-a-friend-2027
+    ok: true
+    status_code: 406
+    checked_at: '2027-01-01T13:27:23.879917-05:00'
+  - url: https://my.stnj.org/25229/25230
+    ok: true
+    status_code: 200
+    checked_at: '2027-01-01T13:27:24.000971-05:00'
+  problems:
+  - not yet classified (no API key run)
+  validated_at: '2027-01-01T13:27:23.879897-05:00'
+curated:
+  forms: []
+  traditions: []
+  music_styles: []
+  editor_note: ''
+  overrides: {}
