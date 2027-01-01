@@ -1,5 +1,5 @@
 id: 2027-01-14-judson-church-2027-out-front-festival-presents
-status: needs_attention
+status: rejected
 was_published: false
 needs_recheck: false
 scraped:
@@ -22,25 +22,35 @@ scraped:
     url: https://www.dance-enthusiast.com/dance-listings/events/view/2027-Out-FRONT-Festival-presents-Alex-Romania-Stacy-Lynn-Smith-and-Same-As-Sister-Hilary-Brown-Istrefi-and-Briana-Brown-Tip-2027
     first_seen: '2027-01-01'
     last_seen: '2027-01-01'
+ai:
+  relevant: false
+  kind: performance
+  art_form: dance
+  traditions: []
+  forms: []
+  music_styles: []
+  presenter_type: unknown
+  confidence: high
+  reasoning: Out-FRONT! contemporary dance festival programme at Judson Church; no Indian dance or music
+    named.
+  model: claude-opus-5-5
+  classified_at: '2027-01-01'
 validation:
   passed: false
   checks:
     has_info_url: true
     specific_url: true
-    links_live: true
+    links_live: false
     date_valid: true
     price_known: false
     in_metro: true
     classified: false
-  link_checks:
-  - url: https://pioneersgoeast.org/out-front/out-frontfest2027judsonchurch
-    ok: true
-    status_code: 200
-    checked_at: '2027-01-01T13:27:23.369022-05:00'
+  link_checks: []
   problems:
+  - links not yet verified (offline run)
   - no price information
-  - not yet classified (no API key run)
-  validated_at: '2027-01-01T13:27:23.369000-05:00'
+  - classified not-relevant
+  validated_at: '2027-01-01T15:52:17.851976-05:00'
 curated:
   forms: []
   traditions: []

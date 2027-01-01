@@ -1,5 +1,5 @@
 id: 2027-01-15-apapnyc-2027-spanish-dance-takes-center
-status: needs_attention
+status: rejected
 was_published: false
 needs_recheck: false
 scraped:
@@ -21,25 +21,34 @@ scraped:
     url: https://www.dance-enthusiast.com/dance-listings/events/view/Spanish-Dance-Takes-Center-Stage-at-APAPNYC-2027-with-Two-Acclaimed-Companies-2027-01-15_17
     first_seen: '2027-01-01'
     last_seen: '2027-01-01'
+ai:
+  relevant: false
+  kind: performance
+  art_form: dance
+  traditions: []
+  forms: []
+  music_styles: []
+  presenter_type: unknown
+  confidence: high
+  reasoning: Spanish dance companies showcased at APAP|NYC; not Indian dance.
+  model: claude-opus-5-5
+  classified_at: '2027-01-01'
 validation:
   passed: false
   checks:
     has_info_url: true
     specific_url: true
-    links_live: true
+    links_live: false
     date_valid: true
     price_known: false
     in_metro: true
     classified: false
-  link_checks:
-  - url: https://linktr.ee/DanceSpain
-    ok: true
-    status_code: 200
-    checked_at: '2027-01-01T13:27:23.499321-05:00'
+  link_checks: []
   problems:
+  - links not yet verified (offline run)
   - no price information
-  - not yet classified (no API key run)
-  validated_at: '2027-01-01T13:27:23.499300-05:00'
+  - classified not-relevant
+  validated_at: '2027-01-01T15:52:17.859263-05:00'
 curated:
   forms: []
   traditions: []
