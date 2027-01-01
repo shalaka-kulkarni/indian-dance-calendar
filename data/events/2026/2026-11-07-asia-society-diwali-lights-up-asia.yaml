@@ -48,9 +48,9 @@ validation:
   - url: https://asiasociety.org/new-york/events/diwali-lights-asia-society-2026
     ok: true
     status_code: 200
-    checked_at: '2027-01-01T13:27:18.548999-05:00'
+    checked_at: '2027-01-01T15:53:20.521464-05:00'
   problems: []
-  validated_at: '2027-01-01T13:27:18.548993-05:00'
+  validated_at: '2027-01-01T15:53:20.521457-05:00'
 curated:
   forms:
   - folk

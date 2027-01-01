@@ -45,9 +45,9 @@ validation:
   - url: https://www.khnj.us/post/khnj-mega-onam-2026
     ok: true
     status_code: 200
-    checked_at: '2027-01-01T13:27:00.460758-05:00'
+    checked_at: '2027-01-01T15:53:01.816235-05:00'
   problems: []
-  validated_at: '2027-01-01T13:27:00.460752-05:00'
+  validated_at: '2027-01-01T15:53:01.816227-05:00'
 curated:
   forms:
   - folk

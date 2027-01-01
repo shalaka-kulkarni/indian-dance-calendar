@@ -52,11 +52,11 @@ validation:
   - url: https://chhandayan.org/calendar/2024/6/22/chhandayan-annual-students-day-concert-live-e9afp-xkrhy-l35sh
     ok: true
     status_code: 200
-    checked_at: '2027-01-01T13:27:25.268852-05:00'
+    checked_at: '2027-01-01T15:53:28.924545-05:00'
   problems:
   - no price information
-  - not yet classified (no API key run)
-  validated_at: '2027-01-01T13:27:25.268830-05:00'
+  - relevance confidence too low for auto-publish
+  validated_at: '2027-01-01T15:53:28.924525-05:00'
 curated:
   forms: []
   traditions: []

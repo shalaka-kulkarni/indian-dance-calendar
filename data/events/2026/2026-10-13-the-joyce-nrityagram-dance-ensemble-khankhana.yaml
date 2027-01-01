@@ -51,9 +51,9 @@ validation:
   - url: https://www.joyce.org/performances/nrityagram-dance-ensemble-clk1
     ok: true
     status_code: 200
-    checked_at: '2027-01-01T13:27:11.630651-05:00'
+    checked_at: '2027-01-01T15:53:12.377851-05:00'
   problems: []
-  validated_at: '2027-01-01T13:27:11.630644-05:00'
+  validated_at: '2027-01-01T15:53:12.377843-05:00'
 curated:
   forms:
   - odissi

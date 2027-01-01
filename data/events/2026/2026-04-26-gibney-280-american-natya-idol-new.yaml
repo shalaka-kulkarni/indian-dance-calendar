@@ -48,9 +48,9 @@ validation:
   - url: https://natya.org/new-york-natya-idol-2026/
     ok: true
     status_code: 200
-    checked_at: '2027-01-01T13:26:53.838577-05:00'
+    checked_at: '2027-01-01T15:52:51.362283-05:00'
   problems: []
-  validated_at: '2027-01-01T13:26:53.838571-05:00'
+  validated_at: '2027-01-01T15:52:51.362275-05:00'
 curated:
   forms:
   - bharatanatyam
